@@ -1,0 +1,9 @@
+# Ghi chú riêng của gia đình, không đưa lên GitHub
+KE-HOACH.md
+.claude/
+
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
