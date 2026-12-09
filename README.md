@@ -12,7 +12,7 @@ Mọi cài đặt và tiến độ chỉ lưu trên máy, không gửi đi đâu
 
 ## Cài lên iPhone
 
-Mở trang bằng Safari, bấm nút Chia sẻ, chọn **Thêm vào Màn hình chính**. Mở app một lần khi có mạng để app tải đủ hình và giọng đọc (khoảng 16 MB), sau đó chơi được khi tắt mạng.
+Mở trang bằng Safari, bấm nút Chia sẻ, chọn **Thêm vào Màn hình chính**. Mở app từ màn hình chính khi có mạng và giữ app mở đến khi màn hình đầu hiện "Đã sẵn sàng chơi khi không có mạng" (app tải khoảng 16 MB hình và giọng đọc, tắt giữa chừng thì lần sau tải tiếp). Sau đó chơi được khi tắt mạng.
 
 ## Sửa app
 
@@ -22,7 +22,9 @@ App là HTML và JavaScript thuần, không cần bước build. Thư mục `app
 python -m http.server 5173 --directory app
 ```
 
-Sau mỗi lần sửa file trong `app/`, chạy `node tools/build-sw.mjs` để cập nhật danh sách file chạy offline. Trên máy tính (localhost) bộ nhớ offline tắt sẵn; thêm `?sw=1` vào địa chỉ để thử.
+Sau mỗi lần sửa file trong `app/`, chạy `node tools/build-sw.mjs` để cập nhật danh sách file chạy offline. Trên máy tính (localhost) bộ nhớ offline tắt sẵn; thêm `?sw=1` vào địa chỉ để thử, thử xong nhớ gỡ service worker trong công cụ trình duyệt kẻo nó tiếp tục trả bản cũ.
+
+Chơi offline: `sw.js` lưu phần khung (HTML, JS, dữ liệu) khi cài; `js/offline.js` tải dần hình và mp3 theo `offline.json` vào bộ nhớ riêng, từng file một.
 
 Giọng đọc: mỗi chủ đề là một file mp3 đọc liền các câu. `tools/voice/manifest.json` ghi mốc thời gian từng câu, `tools/build-sw.mjs` sinh ra `app/audio/index.json`. Cách làm lại một file giọng: xem đầu các file `tools/voice/fetch-audio.mjs` và `tools/voice/split-lines.mjs`.
 

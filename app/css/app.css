@@ -469,6 +469,21 @@ button {
 .splash .hero { width: min(56vw, 280px); animation: bounce 1.6s ease-in-out infinite; }
 .splash .name { font-size: 30px; font-weight: 900; text-align: center; }
 
+/* Dòng nhỏ cho bố mẹ ở màn mở đầu: đã lưu đủ để chơi khi không có mạng chưa. */
+.offline-note {
+  min-height: 2.8em;
+  max-width: 320px;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 700;
+  text-align: center;
+  color: var(--ink-soft);
+}
+.offline-note[data-status="ready"] { color: var(--mint-d); }
+.offline-note[data-status="ready"]::before { content: "✓ "; }
+
+[hidden] { display: none !important; }
+
 .big-play {
   width: 132px;
   height: 132px;

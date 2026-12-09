@@ -1,4 +1,4 @@
-// Tạo app/sw.js (danh sách mọi file để chơi offline) và app/audio/index.json (các file giọng thu sẵn đang có).
+// Tạo app/sw.js, app/offline.json (danh sách file để chơi offline) và app/audio/index.json (các file giọng thu sẵn đang có).
 // Chạy lại mỗi khi sửa app:  node tools/build-sw.mjs
 
 import { createHash } from 'node:crypto';
@@ -44,7 +44,10 @@ for (const b of manifest.batches) {
 mkdirSync(join(APP, 'audio'), { recursive: true });
 writeFileSync(join(APP, 'audio', 'index.json'), JSON.stringify(audio) + '\n');
 
-// 2. Mọi file của app
+// 2. Mọi file của app, chia hai phần:
+//    - khung (HTML, JS, CSS, dữ liệu, biểu tượng, khoảng 0,3 MB): sw.js lưu trọn khi cài;
+//    - hình và giọng (img/e/*.webp, audio/*.mp3, khoảng 16 MB): app/js/offline.js tải dần từng file
+//      theo app/offline.json, nên tắt app giữa chừng thì lần sau tải tiếp phần còn thiếu.
 function walk(dir) {
   return readdirSync(dir).flatMap((name) => {
     if (name.startsWith('.')) return [];
@@ -53,38 +56,57 @@ function walk(dir) {
   });
 }
 
-const files = walk(APP)
+const isMedia = (f) => /^img\/e\/.+\.webp$/.test(f) || /^audio\/.+\.mp3$/.test(f);
+const all = walk(APP)
   .map((f) => relative(APP, f).split(sep).join('/'))
-  .filter((f) => f !== 'sw.js')
+  .filter((f) => f !== 'sw.js' && f !== 'offline.json')
   .sort();
 
-const hash = createHash('sha256');
-let bytes = 0;
-for (const f of files) {
+const media = {};
+let mediaBytes = 0;
+for (const f of all.filter(isMedia)) {
   const buf = readFileSync(join(APP, f));
-  bytes += buf.length;
+  media[f] = [createHash('sha256').update(buf).digest('hex').slice(0, 10), buf.length];
+  mediaBytes += buf.length;
+}
+writeFileSync(join(APP, 'offline.json'), JSON.stringify({ media }) + '\n');
+
+const shellFiles = [...all.filter((f) => !isMedia(f)), 'offline.json'].sort();
+const hash = createHash('sha256');
+let shellBytes = 0;
+for (const f of shellFiles) {
+  const buf = readFileSync(join(APP, f));
+  shellBytes += buf.length;
   hash.update(f).update(buf);
 }
+// offline.json nằm trong phần khung và chứa mã băm từng hình, từng mp3: đổi bất kỳ file nào cũng ra phiên bản mới.
 const version = 'be-hoc-' + hash.digest('hex').slice(0, 12);
-const assets = ['./', ...files.map((f) => './' + f)];
+const shell = ['./', ...shellFiles.map((f) => './' + f)];
 
 const sw = `// TỰ SINH bởi tools/build-sw.mjs — đừng sửa tay.
 const VERSION = '${version}';
-const ASSETS = ${JSON.stringify(assets, null, 0)};
+const MEDIA_CACHE = 'be-hoc-media'; // hình và giọng, do js/offline.js tải dần vào
+const SHELL = ${JSON.stringify(shell, null, 0)};
+const MATCH = { ignoreSearch: true, ignoreVary: true };
 
+// Khi cài chỉ lưu phần khung (nhẹ) nên xong trong vài giây, kể cả mạng chậm.
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+  e.waitUntil(
+    caches.open(VERSION)
+      .then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: 'reload' }))))
+      .then(() => self.skipWaiting()),
+  );
 });
 
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== VERSION).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k !== VERSION && k !== MEDIA_CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim()),
   );
 });
 
-// Safari trên iPhone đòi phản hồi từng đoạn (206) khi phát âm thanh.
+// Safari trên iPhone đòi phản hồi từng đoạn (206) khi phát âm thanh thẳng từ địa chỉ file.
 async function partial(req, res) {
   const buf = await res.arrayBuffer();
   const m = /bytes=(\\d*)-(\\d*)/.exec(req.headers.get('range') || '');
@@ -108,18 +130,14 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
   e.respondWith((async () => {
-    const hit = await caches.match(req, { ignoreSearch: true });
+    let hit = await caches.match(req, MATCH);
+    if (!hit && req.mode === 'navigate') hit = await caches.match('./', MATCH);
     if (hit) return req.headers.has('range') ? partial(req, hit) : hit;
-    try {
-      return await fetch(req);
-    } catch {
-      if (req.mode === 'navigate') return (await caches.match('./')) || Response.error();
-      return Response.error();
-    }
+    return fetch(req);
   })());
 });
 `;
 
 writeFileSync(join(APP, 'sw.js'), sw);
-console.log(`sw.js: ${assets.length} file, ${(bytes / 1024 / 1024).toFixed(2)} MB, phiên bản ${version}`);
+console.log(`sw.js: khung ${shell.length} file (${Math.round(shellBytes / 1024)} KB), hình và giọng ${Object.keys(media).length} file (${(mediaBytes / 1024 / 1024).toFixed(2)} MB), phiên bản ${version}`);
 console.log(`audio/index.json: ${Object.keys(audio.clips.en).length} câu tiếng Anh, ${Object.keys(audio.clips.vi).length} câu tiếng Việt, ${Object.keys(audio.alt).length} bản thử`);

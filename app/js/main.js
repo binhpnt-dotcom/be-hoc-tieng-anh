@@ -3,6 +3,7 @@
 import { initAudio } from './audio.js';
 import { loadData } from './data.js';
 import { currentName, initNav, reset } from './nav.js';
+import { startOffline } from './offline.js';
 import { bye } from './screens/bye.js';
 import { find } from './screens/find.js';
 import { home, splash } from './screens/home.js';
@@ -39,15 +40,16 @@ async function boot() {
     }
   });
 
-  registerServiceWorker();
+  if (registerServiceWorker()) startOffline();
 }
 
 function registerServiceWorker() {
-  if (!('serviceWorker' in navigator)) return;
+  if (!('serviceWorker' in navigator)) return false;
   const local = ['localhost', '127.0.0.1'].includes(location.hostname);
   // Khi đang sửa app trên máy tính thì không bật bộ nhớ offline (trừ khi thêm ?sw=1 để thử).
-  if (local && !new URLSearchParams(location.search).has('sw')) return;
+  if (local && !new URLSearchParams(location.search).has('sw')) return false;
   navigator.serviceWorker.register('sw.js').catch(() => {});
+  return true;
 }
 
 boot().catch((err) => {

@@ -3,6 +3,7 @@
 import { say, stop, voiceInfo } from '../audio.js';
 import { data, PHRASES } from '../data.js';
 import { home } from '../nav.js';
+import { checkOffline, offlineText, onOffline } from '../offline.js';
 import { startNewSession, store, today } from '../store.js';
 import { h, onTap, pic, toast, topicIcon } from '../ui.js';
 
@@ -48,6 +49,21 @@ export function parent() {
     h('h2', {}, 'Tên bé'),
     nameInput,
     h('div', { class: 'help' }, 'App chào bé bằng tên này. Tên chỉ lưu trên máy này.'),
+  );
+
+  // ---------- Chơi khi không có mạng ----------
+  const offLine = h('p', { role: 'status' });
+  const recheck = h('button', { class: 'btn' }, 'Kiểm tra lại');
+  onTap(recheck, () => checkOffline());
+  const unwatch = onOffline((st) => {
+    offLine.textContent = offlineText(st, true)
+      || 'App chỉ lưu để chơi offline khi mở từ màn hình chính iPhone (trên máy tính đang sửa app thì tắt).';
+    recheck.hidden = !['paused', 'ready'].includes(st.status);
+  });
+  const secOffline = h('div', { class: 'sec' },
+    h('h2', {}, 'Chơi khi không có mạng'),
+    offLine,
+    recheck,
   );
 
   // ---------- Giọng đọc ----------
@@ -181,7 +197,7 @@ export function parent() {
       'Mở trang app bằng Safari.',
       'Bấm nút Chia sẻ (ô vuông có mũi tên chỉ lên).',
       'Chọn “Thêm vào MH chính”, rồi bấm Thêm.',
-      'Mở app từ màn hình chính một lần khi có mạng để máy tải đủ hình và tiếng. Sau đó chơi được cả khi không có mạng.',
+      'Mở app từ màn hình chính khi có mạng và giữ app mở khoảng 1 phút, đến khi màn hình đầu hiện “Đã sẵn sàng chơi khi không có mạng”. Sau đó chơi được cả khi không có mạng.',
     ]),
     guide('Khóa bé trong app (Truy cập được hướng dẫn)', [
       'Vào Cài đặt → Trợ năng → Truy cập được hướng dẫn. Bật lên và đặt mật mã.',
@@ -229,11 +245,11 @@ export function parent() {
   el.append(
     h('header', { class: 'bar' }, h('div', { class: 'spacer' }), h('div', { class: 'title' }, 'Khu phụ huynh'), done),
     h('div', { class: 'scroll' },
-      secName, secVoice, secTimer, secReport, secTopics, secGuide, secReset,
+      secName, secOffline, secVoice, secTimer, secReport, secTopics, secGuide, secReset,
       h('p', { class: 'help', style: { textAlign: 'center', padding: '4px 10px 10px' } },
         `Bé học tiếng Anh ${VERSION} · Hình: Microsoft Fluent Emoji (giấy phép MIT) · Giọng đọc: ElevenLabs (elevenlabs.io) · Mọi dữ liệu chỉ lưu trên máy này.`),
     ),
   );
 
-  return { el, cleanup: () => stop() };
+  return { el, cleanup: () => { stop(); unwatch(); } };
 }

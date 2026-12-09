@@ -3,12 +3,19 @@
 import { say, sfx } from '../audio.js';
 import { data } from '../data.js';
 import { go, reset } from '../nav.js';
+import { offlineText, onOffline } from '../offline.js';
 import { sayHello } from '../speech.js';
 import { store, timeIsUp } from '../store.js';
 import { h, holdButton, icon, img, onTap, replayAnim, toast, topicIcon } from '../ui.js';
 
 export function splash() {
   const name = store.s.name.trim();
+  // Dòng nhỏ cho bố mẹ: app đã lưu đủ để chơi khi không có mạng chưa.
+  const note = h('div', { class: 'offline-note', role: 'status' });
+  const unwatch = onOffline((st) => {
+    note.textContent = offlineText(st);
+    note.dataset.status = st.status;
+  });
   const el = h('section', { class: 'screen splash' },
     img('ui-chick', 'hero'),
     h('div', { class: 'name' }, name ? `Hi, ${name}!` : 'Hello!'),
@@ -23,8 +30,9 @@ export function splash() {
         reset('home');
       },
     }),
+    note,
   );
-  return { el };
+  return { el, cleanup: unwatch };
 }
 
 export function home() {
