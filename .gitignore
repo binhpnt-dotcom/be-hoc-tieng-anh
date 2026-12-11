@@ -7,3 +7,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Ảnh sticker riêng của nhà mình: chỉ dùng trên iPhone của bé, không đưa lên mạng
+sticker-rieng/
