@@ -172,6 +172,7 @@ button {
 }
 
 .pic img { filter: drop-shadow(0 6px 5px rgba(61, 44, 94, 0.16)); }
+.pic img.mine { border-radius: 18%; } /* ảnh bố mẹ tự chọn thường có nền vuông */
 
 /* ---------- Ô chủ đề / thẻ từ ---------- */
 .tile {
@@ -587,6 +588,29 @@ button {
 }
 
 .field:focus { outline: none; border-color: var(--sky); }
+
+/* Sticker riêng của nhà mình (khu phụ huynh) */
+.my-stickers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 10px 0 12px; }
+.my-item { position: relative; background: var(--card); border-radius: 18px; box-shadow: var(--lift-sm); padding: 10px 6px 8px; text-align: center; }
+.my-item .pic { width: 72%; margin: 0 auto; }
+.my-item .my-name { font-weight: 800; font-size: 14px; margin-top: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.my-item .help { margin-top: 2px; font-size: 12px; }
+.my-del {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #FFE8E3;
+  color: #C2381B;
+  font-size: 22px;
+  font-weight: 900;
+  line-height: 1;
+  box-shadow: var(--lift-sm);
+}
+.sec .field + input[type="file"] + .btn,
+.sec .field + .btn { margin-top: 10px; }
 
 .row-between { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; }
 .row-between + .row-between { border-top: 1px solid var(--line); }

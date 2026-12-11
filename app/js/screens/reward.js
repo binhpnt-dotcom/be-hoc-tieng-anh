@@ -4,14 +4,22 @@
 import { sfx, stop } from '../audio.js';
 import { data, pickOne } from '../data.js';
 import { save, store } from '../store.js';
-import { sayPhrase, sayWord } from '../speech.js';
+import { myStickers } from '../mystickers.js';
+import { sayPhrase, saySticker } from '../speech.js';
 import { confetti, h, icon, img, onTap, pic } from '../ui.js';
 
+/** Mọi sticker trong sổ: sticker riêng của nhà mình trước, rồi đến 48 con vật. */
+export function allStickers() {
+  return [...myStickers(), ...data.stickerPool];
+}
+
+// Sticker riêng của nhà mình được tặng trước, lần lượt theo thứ tự bố mẹ thêm; hết mới tới con vật (ngẫu nhiên).
 export function earnSticker() {
   const got = new Set(store.p.stickers);
+  const mine = myStickers().filter((w) => !got.has(w.id));
   const left = data.stickerPool.filter((w) => !got.has(w.id));
-  if (!left.length) return null;
-  const w = pickOne(left);
+  const w = mine[0] ?? (left.length ? pickOne(left) : null);
+  if (!w) return null;
   store.p.stickers.push(w.id);
   save(true);
   return w;
@@ -56,9 +64,9 @@ export function celebrate(root, { onAgain, onDone, sticker: earned = true }) {
       hint.textContent = '';
       msg.textContent = sticker.en;
       const big = pic(sticker, 'pic hero sticker');
-      onTap(big, () => sayWord(sticker));
+      onTap(big, () => saySticker(sticker));
       showButtons(big);
-      sayWord(sticker);
+      saySticker(sticker);
     });
   }, 1900);
 

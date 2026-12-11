@@ -17,6 +17,12 @@ export function sayWord(w, { twice = false } = {}) {
   return say(seq);
 }
 
+// Đọc tên sticker. Sticker riêng của nhà mình đọc tên bố mẹ đặt bằng giọng của máy (không có file thu sẵn).
+export function saySticker(w) {
+  if (!w.mine) return sayWord(w);
+  return w.en ? say([en(null, w.en)]) : Promise.resolve();
+}
+
 export function askFor(w) {
   return say([en(`q-${w.id}`, questionFor(w))]);
 }

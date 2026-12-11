@@ -2,6 +2,7 @@
 
 import { initAudio } from './audio.js';
 import { loadData } from './data.js';
+import { loadMyStickers } from './mystickers.js';
 import { currentName, initNav, reset } from './nav.js';
 import { startOffline } from './offline.js';
 import { bye } from './screens/bye.js';
@@ -17,7 +18,7 @@ const NOT_COUNTED = new Set(['splash', 'parent', 'bye']);
 
 async function boot() {
   const root = document.getElementById('app');
-  await Promise.all([loadData(), initAudio()]);
+  await Promise.all([loadData(), initAudio(), loadMyStickers()]);
   initNav(root, { splash, home, topic, find, memory, stickers, parent, bye });
   reset('splash');
 

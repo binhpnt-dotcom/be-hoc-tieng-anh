@@ -1,10 +1,11 @@
-// Khu phụ huynh (tiếng Việt, cho người lớn): tên bé, giọng đọc, hẹn giờ, chủ đề, báo cáo, hướng dẫn, xóa tiến độ.
+// Khu phụ huynh (tiếng Việt, cho người lớn): tên bé, chơi offline, sticker riêng, giọng đọc, hẹn giờ, chủ đề, báo cáo, hướng dẫn, xóa tiến độ.
 
 import { say, stop, voiceInfo } from '../audio.js';
 import { data, PHRASES } from '../data.js';
 import { home } from '../nav.js';
+import { addMySticker, myStickers, removeMySticker } from '../mystickers.js';
 import { checkOffline, offlineText, onOffline } from '../offline.js';
-import { startNewSession, store, today } from '../store.js';
+import { save, startNewSession, store, today } from '../store.js';
 import { h, onTap, pic, toast, topicIcon } from '../ui.js';
 
 const VERSION = '1.0';
@@ -64,6 +65,70 @@ export function parent() {
     h('h2', {}, 'Chơi khi không có mạng'),
     offLine,
     recheck,
+  );
+
+  // ---------- Sticker riêng của nhà mình ----------
+  const myGrid = h('div', { class: 'my-stickers' });
+  const myName = h('input', { class: 'field', type: 'text', maxlength: '24', placeholder: 'Tên sticker (không bắt buộc), ví dụ: Gấu bông', 'aria-label': 'Tên sticker', autocomplete: 'off' });
+  const myFile = h('input', { type: 'file', accept: 'image/*', multiple: true, hidden: true });
+  const myAdd = h('button', { class: 'btn primary' }, 'Thêm ảnh');
+  onTap(myAdd, () => myFile.click());
+  myFile.addEventListener('change', async () => {
+    const files = [...myFile.files];
+    myFile.value = '';
+    if (!files.length) return;
+    let added = 0;
+    for (const f of files) {
+      try { await addMySticker(f, myName.value); added += 1; } catch { /* ảnh hỏng: bỏ qua */ }
+    }
+    myName.value = '';
+    drawMine();
+    toast(el, added ? `Đã thêm ${added} sticker` : 'Không mở được ảnh này. Hãy chọn ảnh khác.');
+  });
+
+  function askRemove(x) {
+    const keep = h('button', { class: 'btn' }, 'Giữ lại');
+    const del = h('button', { class: 'btn danger' }, 'Xóa sticker');
+    const modal = h('div', { class: 'modal-back' },
+      h('div', { class: 'modal', role: 'alertdialog', 'aria-modal': 'true' },
+        h('h3', {}, 'Xóa sticker này?'),
+        h('p', {}, 'Ảnh bị xóa khỏi máy và khỏi sổ sticker của bé.'),
+        h('div', { class: 'acts' }, keep, del)));
+    onTap(keep, () => modal.remove());
+    onTap(del, async () => {
+      modal.remove();
+      try { await removeMySticker(x.id); } catch { toast(el, 'Chưa xóa được, thử lại nhé.'); return; }
+      store.p.stickers = store.p.stickers.filter((id) => id !== x.id);
+      save(true);
+      drawMine();
+    });
+    el.append(modal);
+  }
+
+  function drawMine() {
+    const got = new Set(store.p.stickers);
+    const items = myStickers();
+    myGrid.hidden = !items.length;
+    myGrid.replaceChildren(...items.map((x) => {
+      const del = h('button', { class: 'my-del', 'aria-label': `Xóa sticker ${x.en}`.trim() }, '×');
+      onTap(del, () => askRemove(x));
+      return h('div', { class: 'my-item' },
+        pic(x),
+        h('div', { class: 'my-name' }, x.en || 'Không tên'),
+        h('div', { class: 'help' }, got.has(x.id) ? 'Bé đã nhận' : 'Chưa nhận'),
+        del);
+    }));
+  }
+  drawMine();
+
+  const secMine = h('div', { class: 'sec' },
+    h('h2', {}, 'Sticker riêng của nhà mình'),
+    h('p', {}, 'Chọn ảnh trong máy để làm sticker, ví dụ ảnh đồ chơi hay nhân vật bé thích. Bé được tặng các sticker này trước, theo thứ tự thêm vào, rồi mới đến sticker con vật.'),
+    myGrid,
+    myName,
+    myFile,
+    myAdd,
+    h('div', { class: 'help' }, 'Ảnh chỉ lưu trên máy này, không gửi đi đâu và không có trong mã nguồn app. Xóa app khỏi màn hình chính thì ảnh cũng mất.'),
   );
 
   // ---------- Giọng đọc ----------
@@ -250,7 +315,7 @@ export function parent() {
   el.append(
     h('header', { class: 'bar' }, h('div', { class: 'spacer' }), h('div', { class: 'title' }, 'Khu phụ huynh'), done),
     h('div', { class: 'scroll' },
-      secName, secOffline, secVoice, secTimer, secReport, secTopics, secGuide, secReset,
+      secName, secOffline, secMine, secVoice, secTimer, secReport, secTopics, secGuide, secReset,
       h('p', { class: 'help', style: { textAlign: 'center', padding: '4px 10px 10px' } },
         `Bé học tiếng Anh ${VERSION} · Hình: Microsoft Fluent Emoji (giấy phép MIT) · Giọng đọc: ElevenLabs (elevenlabs.io) · Mọi dữ liệu chỉ lưu trên máy này.`),
     ),

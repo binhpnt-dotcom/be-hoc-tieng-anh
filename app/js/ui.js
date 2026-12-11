@@ -65,6 +65,7 @@ export function img(key, cls) {
 export function pic(word, cls = 'pic') {
   const box = h('div', { class: cls });
   if (word.draw) box.innerHTML = drawSvg(word.draw);
+  else if (word.url) box.append(h('img', { class: 'mine', src: word.url, alt: '', draggable: 'false', decoding: 'async' })); // sticker riêng
   else box.append(img(word.id));
   return box;
 }
