@@ -1,10 +1,12 @@
 // Tìm hình: app hỏi "Where is the cow?", bé chạm vào đúng hình. Mỗi lượt 5 câu.
-// Số hình tự điều chỉnh từ 2 đến 4: đúng liền 3 câu thì thêm 1 hình, nhầm nhiều thì bớt 1 hình.
+// Mỗi câu bé chỉ được chạm một lần: nhầm thì app chỉ hình đúng rồi sang câu sau.
+// Đúng cả 5 câu ngay lần chạm đầu mới được sticker.
+// Số hình tự điều chỉnh từ 2 đến 4: đúng liền 3 câu thì thêm 1 hình, nhầm 2 câu trong một lượt thì bớt 1 hình.
 
 import { say, sfx, stop } from '../audio.js';
 import { data, PHRASES, questionFor, shuffle } from '../data.js';
 import { back, go } from '../nav.js';
-import { askFor, praise, sayWrongThenAsk } from '../speech.js';
+import { askFor, praise, sayMiss } from '../speech.js';
 import { save, store } from '../store.js';
 import { confetti, h, icon, img, onTap, pic } from '../ui.js';
 import { celebrate } from './reward.js';
@@ -19,7 +21,7 @@ export function find({ params }) {
   let alive = true;
   let qn = 0;
   let target = null;
-  let wrongs = 0;
+  let misses = 0; // số câu nhầm trong lượt này
   let locked = false;
   const used = new Set();
   let stopCelebrate = null;
@@ -67,7 +69,6 @@ export function find({ params }) {
     const n = Math.max(2, Math.min(4, p.findChoices || 3));
     target = pickTarget();
     used.add(target.id);
-    wrongs = 0;
     locked = false;
     const others = shuffle(t.words.filter((w) => w.id !== target.id)).slice(0, n - 1);
     const options = shuffle([target, ...others]);
@@ -75,11 +76,11 @@ export function find({ params }) {
     grid.className = `choices n${n}`;
     grid.replaceChildren(...options.map((w) => {
       const b = h('button', { class: 'choice', 'aria-label': w.en }, pic(w));
+      b.word = w;
       onTap(b, () => choose(w, b));
       return b;
     }));
     qText.textContent = questionFor(target);
-    [...dots.children].forEach((d, i) => d.classList.toggle('on', i < qn));
 
     if (first) {
       talk(say([{ id: 'p-find', text: PHRASES.find, lang: 'en' }, { pause: 300 }, { id: `q-${target.id}`, text: questionFor(target), lang: 'en' }]));
@@ -89,39 +90,38 @@ export function find({ params }) {
   }
 
   async function choose(w, btn) {
-    if (locked || btn.disabled) return;
-    if (w.id === target.id) {
-      locked = true;
-      grid.classList.add('locked');
+    if (locked) return;
+    locked = true; // mỗi câu chỉ chạm một lần
+    grid.classList.add('locked');
+    const right = w.id === target.id;
+    if (right) {
       btn.classList.add('good');
       sfx('good');
       confetti(el, 18);
-      if (wrongs === 0) {
-        store.bump('right', w.id);
-        p.findStreak = (p.findStreak || 0) + 1;
-        if (p.findStreak >= 3 && p.findChoices < 4) { p.findChoices += 1; p.findStreak = 0; }
-      } else {
-        p.findStreak = 0;
-        if (wrongs >= 2 && p.findChoices > 2) p.findChoices -= 1;
-      }
-      save();
-      qn += 1;
-      [...dots.children].forEach((d, i) => d.classList.toggle('on', i < qn));
-      await Promise.race([praise(target), wait(3500)]);
-      await wait(250);
-      next();
+      store.bump('right', w.id);
+      p.findStreak = (p.findStreak || 0) + 1;
+      if (p.findStreak >= 3 && p.findChoices < 4) { p.findChoices += 1; p.findStreak = 0; }
     } else {
-      wrongs += 1;
+      misses += 1;
       store.bump('wrong', target.id);
       btn.classList.add('bad');
-      btn.disabled = true;
+      [...grid.children].find((b) => b.word === target)?.classList.add('reveal');
       sfx('boop');
-      talk(sayWrongThenAsk(w, target));
+      p.findStreak = 0;
+      if (misses === 2 && p.findChoices > 2) p.findChoices -= 1;
     }
+    save();
+    dots.children[qn].classList.add(right ? 'on' : 'miss');
+    qn += 1;
+    // Đúng: đọc từ rồi khen. Nhầm: đọc tên hình bé chạm, rồi tên hình đúng (đang sáng lên).
+    await Promise.race([right ? praise(target) : talk(sayMiss(w, target)), wait(right ? 3500 : 4500)]);
+    await wait(right ? 250 : 600);
+    next();
   }
 
   function finish() {
     stopCelebrate = celebrate(el, {
+      sticker: misses === 0,
       onAgain: () => go('find', params, true),
       onDone: () => back(),
     });

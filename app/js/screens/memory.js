@@ -1,11 +1,14 @@
 // Lật thẻ ghép đôi: 6 thẻ (3 cặp), thắng 2 ván thì lên 8 thẻ (4 cặp). Lật thẻ nào app đọc từ đó.
+// Mỗi ván có số sao bằng số cặp + 2 (5 sao với 6 thẻ, 6 sao với 8 thẻ). Lật hai thẻ không giống nhau
+// thì mất một sao. Xong ván mà còn sao thì được sticker; hết sao bé vẫn chơi nốt cho xong ván nhưng
+// không có sticker. Tức là được lật tối đa 14 lần (6 thẻ) hoặc 18 lần (8 thẻ) để có sticker.
 
 import { sfx, stop } from '../audio.js';
 import { data, shuffle } from '../data.js';
 import { back, go } from '../nav.js';
 import { sayPhrase, sayWord } from '../speech.js';
 import { save, store } from '../store.js';
-import { h, icon, onTap, pic } from '../ui.js';
+import { h, icon, img, onTap, pic } from '../ui.js';
 import { celebrate } from './reward.js';
 
 export function memory({ params }) {
@@ -14,8 +17,10 @@ export function memory({ params }) {
   const picks = shuffle(t.words).slice(0, pairs);
   const deck = shuffle([...picks, ...picks]);
   const el = h('section', { class: 'screen tinted', '--tint': t.tint });
+  const stars = pairs + 2;
   let open = [];
   let matched = 0;
+  let misses = 0;
   let busy = false;
   let alive = true;
   let stopCelebrate = null;
@@ -25,6 +30,7 @@ export function memory({ params }) {
   const backBtn = h('button', { class: 'btn-round pressable', 'aria-label': 'Quay lại', html: icon.back, onTap: () => { sfx('tap'); back(); } });
   const dots = h('div', { class: 'dots' }, Array.from({ length: pairs }, () => h('i')));
   const grid = h('div', { class: 'mem' });
+  const lives = h('div', { class: 'lives', 'aria-hidden': 'true' }, Array.from({ length: stars }, () => img('ui-star')));
 
   grid.append(...deck.map((w) => {
     const card = h('button', { class: 'mcard', 'aria-label': 'Thẻ úp' },
@@ -38,7 +44,7 @@ export function memory({ params }) {
     return card;
   }));
 
-  el.append(h('header', { class: 'bar' }, backBtn, dots, h('div', { class: 'spacer' })), grid);
+  el.append(h('header', { class: 'bar' }, backBtn, dots, h('div', { class: 'spacer' })), lives, grid);
 
   function flip(card) {
     if (busy || card.classList.contains('up')) return;
@@ -63,6 +69,8 @@ export function memory({ params }) {
         if (matched === pairs) later(win, 800);
       }, 450);
     } else {
+      misses += 1;
+      lives.children[stars - misses]?.classList.add('lost');
       later(() => {
         a.classList.remove('up');
         b.classList.remove('up');
@@ -74,9 +82,13 @@ export function memory({ params }) {
   }
 
   function win() {
-    store.p.memoryWins = (store.p.memoryWins || 0) + 1;
-    save();
+    const earned = misses < stars;
+    if (earned) {
+      store.p.memoryWins = (store.p.memoryWins || 0) + 1;
+      save();
+    }
     stopCelebrate = celebrate(el, {
+      sticker: earned,
       onAgain: () => go('memory', params, true),
       onDone: () => back(),
     });

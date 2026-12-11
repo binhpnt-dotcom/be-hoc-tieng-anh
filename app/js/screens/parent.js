@@ -204,6 +204,11 @@ export function parent() {
       'Mở app, bấm nhanh 3 lần nút sườn, chọn Bắt đầu. Bé sẽ không thoát ra ngoài được.',
       'Muốn thoát: bấm nhanh 3 lần nút sườn rồi nhập mật mã.',
     ]),
+    guide('Cách bé nhận sticker', [
+      'Tìm hình: mỗi câu bé chỉ được chạm một lần. Chạm nhầm thì app đọc tên hình bé chạm, chỉ hình đúng rồi sang câu sau. Đúng cả 5 câu mới được sticker.',
+      'Lật thẻ: mỗi ván có một hàng sao (5 sao với 6 thẻ, 6 sao với 8 thẻ). Lật hai thẻ không giống nhau thì mất một sao. Xong ván mà còn sao thì được sticker.',
+      'Không được sticker thì app mời bé chơi lại, không chê. Sticker đã nhận vẫn giữ nguyên.',
+    ], false),
     guide('Không nghe thấy tiếng', [
       'Tăng âm lượng bằng nút bên sườn.',
       'Gạt nút im lặng bên sườn iPhone về phía không có vạch màu cam.',

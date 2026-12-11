@@ -33,9 +33,9 @@ export function praise(w) {
   return say(seq);
 }
 
-// Chọn nhầm: đọc tên hình bé vừa chạm, rồi hỏi lại.
-export function sayWrongThenAsk(tapped, target) {
-  return say([en(tapped.id, tapped.en), { pause: 500 }, en(`q-${target.id}`, questionFor(target))]);
+// Chọn nhầm: đọc tên hình bé vừa chạm, rồi tên hình đúng.
+export function sayMiss(tapped, target) {
+  return say([en(tapped.id, tapped.en), { pause: 600 }, en(target.id, target.en)]);
 }
 
 export function sayHello() {

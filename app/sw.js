@@ -1,5 +1,5 @@
 // TỰ SINH bởi tools/build-sw.mjs — đừng sửa tay.
-const VERSION = 'be-hoc-9f13981e1ebd';
+const VERSION = 'be-hoc-c015f817278f';
 const MEDIA_CACHE = 'be-hoc-media'; // hình và giọng, do js/offline.js tải dần vào
 const SHELL = ["./","./THIRD-PARTY-NOTICES.txt","./audio/index.json","./css/app.css","./data/words.json","./img/e/LICENSE-fluent-emoji.txt","./img/icons/apple-touch-icon.png","./img/icons/icon-192.png","./img/icons/icon-512.png","./index.html","./js/audio.js","./js/data.js","./js/main.js","./js/nav.js","./js/offline.js","./js/screens/bye.js","./js/screens/find.js","./js/screens/home.js","./js/screens/memory.js","./js/screens/parent.js","./js/screens/reward.js","./js/screens/stickers.js","./js/screens/topic.js","./js/speech.js","./js/store.js","./js/ui.js","./manifest.webmanifest","./offline.json"];
 const MATCH = { ignoreSearch: true, ignoreVary: true };

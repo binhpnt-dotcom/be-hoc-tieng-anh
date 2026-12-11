@@ -1,4 +1,5 @@
 // Ăn mừng khi xong một lượt chơi và tặng sticker.
+// sticker: false khi bé có nhầm trong lượt: khen nhẹ, không có quà, nút Chơi lại nhún nhảy mời chơi tiếp.
 
 import { sfx, stop } from '../audio.js';
 import { data, pickOne } from '../data.js';
@@ -16,7 +17,7 @@ export function earnSticker() {
   return w;
 }
 
-export function celebrate(root, { onAgain, onDone }) {
+export function celebrate(root, { onAgain, onDone, sticker: earned = true }) {
   let alive = true;
   const timers = [];
   const later = (fn, ms) => timers.push(setTimeout(() => alive && fn(), ms));
@@ -27,6 +28,14 @@ export function celebrate(root, { onAgain, onDone }) {
   const row = h('div', { class: 'row' });
   const ov = h('div', { class: 'overlay' }, hero, msg, hint, row);
   root.append(ov);
+
+  if (!earned) {
+    sfx('good');
+    msg.textContent = 'Let’s play!';
+    showButtons(img('ui-star', 'hero'), true);
+    sayPhrase('play');
+    return () => { alive = false; timers.forEach(clearTimeout); };
+  }
 
   sfx('win');
   confetti(ov);
@@ -53,9 +62,9 @@ export function celebrate(root, { onAgain, onDone }) {
     });
   }, 1900);
 
-  function showButtons(heroEl) {
+  function showButtons(heroEl, nudge = false) {
     hero.replaceChildren(heroEl);
-    const again = h('button', { class: 'btn-round pressable', 'aria-label': 'Chơi lại', html: icon.replay });
+    const again = h('button', { class: `btn-round pressable${nudge ? ' nudge' : ''}`, 'aria-label': 'Chơi lại', html: icon.replay });
     onTap(again, () => { sfx('tap'); finish(onAgain); });
     const done = h('button', { class: 'btn-round go pressable', 'aria-label': 'Xong', html: icon.check });
     onTap(done, () => { sfx('tap'); finish(onDone); });
