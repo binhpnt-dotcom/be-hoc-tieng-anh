@@ -17,7 +17,15 @@
         { "id": "cat", "en": "cat", "vi": "con mèo", "fluent": "Cat face" },
         { "id": "rabbit", "en": "rabbit", "vi": "con thỏ", "fluent": "Rabbit face" },
         { "id": "donkey", "en": "donkey", "vi": "con lừa", "fluent": "Donkey" },
-        { "id": "turkey", "en": "turkey", "vi": "con gà tây", "fluent": "Turkey" }
+        { "id": "turkey", "en": "turkey", "vi": "con gà tây", "fluent": "Turkey" },
+        { "id": "rooster", "en": "rooster", "vi": "con gà trống", "fluent": "Rooster" },
+        { "id": "chick", "en": "chick", "vi": "gà con", "fluent": "Baby chick" },
+        { "id": "goose", "en": "goose", "vi": "con ngỗng", "fluent": "Goose" },
+        { "id": "buffalo", "en": "buffalo", "vi": "con trâu", "fluent": "Water buffalo" },
+        { "id": "llama", "en": "llama", "vi": "lạc đà không bướu", "fluent": "Llama" },
+        { "id": "mouse", "en": "mouse", "vi": "con chuột", "fluent": "Mouse face" },
+        { "id": "hamster", "en": "hamster", "vi": "chuột hamster", "fluent": "Hamster" },
+        { "id": "parrot", "en": "parrot", "vi": "con vẹt", "fluent": "Parrot" }
       ]
     },
     {
@@ -35,7 +43,15 @@
         { "id": "hippo", "en": "hippo", "vi": "con hà mã", "fluent": "Hippopotamus" },
         { "id": "kangaroo", "en": "kangaroo", "vi": "con chuột túi", "fluent": "Kangaroo" },
         { "id": "fox", "en": "fox", "vi": "con cáo", "fluent": "Fox" },
-        { "id": "deer", "en": "deer", "vi": "con hươu", "fluent": "Deer" }
+        { "id": "deer", "en": "deer", "vi": "con hươu", "fluent": "Deer" },
+        { "id": "rhino", "en": "rhino", "vi": "con tê giác", "fluent": "Rhinoceros" },
+        { "id": "camel", "en": "camel", "vi": "con lạc đà", "fluent": "Two-hump camel" },
+        { "id": "koala", "en": "koala", "vi": "gấu túi", "fluent": "Koala" },
+        { "id": "gorilla", "en": "gorilla", "vi": "khỉ đột", "fluent": "Gorilla" },
+        { "id": "crocodile", "en": "crocodile", "vi": "cá sấu", "fluent": "Crocodile" },
+        { "id": "owl", "en": "owl", "vi": "cú mèo", "fluent": "Owl" },
+        { "id": "squirrel", "en": "squirrel", "vi": "con sóc", "fluent": "Chipmunk" },
+        { "id": "polarbear", "en": "polar bear", "vi": "gấu Bắc Cực", "fluent": "Polar bear" }
       ]
     },
     {
@@ -53,7 +69,13 @@
         { "id": "jellyfish", "en": "jellyfish", "vi": "con sứa", "fluent": "Jellyfish" },
         { "id": "seal", "en": "seal", "vi": "hải cẩu", "fluent": "Seal" },
         { "id": "squid", "en": "squid", "vi": "con mực", "fluent": "Squid" },
-        { "id": "lobster", "en": "lobster", "vi": "tôm hùm", "fluent": "Lobster" }
+        { "id": "lobster", "en": "lobster", "vi": "tôm hùm", "fluent": "Lobster" },
+        { "id": "penguin", "en": "penguin", "vi": "chim cánh cụt", "fluent": "Penguin" },
+        { "id": "pufferfish", "en": "pufferfish", "vi": "cá nóc", "fluent": "Blowfish" },
+        { "id": "shell", "en": "shell", "vi": "vỏ ốc", "fluent": "Spiral shell" },
+        { "id": "coral", "en": "coral", "vi": "san hô", "fluent": "Coral" },
+        { "id": "oyster", "en": "oyster", "vi": "con hàu", "fluent": "Oyster" },
+        { "id": "otter", "en": "otter", "vi": "rái cá", "fluent": "Otter" }
       ]
     },
     {
@@ -71,7 +93,15 @@
         { "id": "beetle", "en": "beetle", "vi": "con bọ cánh cứng", "fluent": "Beetle" },
         { "id": "cricket", "en": "cricket", "vi": "con dế", "fluent": "Cricket" },
         { "id": "frog", "en": "frog", "vi": "con ếch", "fluent": "Frog" },
-        { "id": "snake", "en": "snake", "vi": "con rắn", "fluent": "Snake" }
+        { "id": "snake", "en": "snake", "vi": "con rắn", "fluent": "Snake" },
+        { "id": "fly", "en": "fly", "vi": "con ruồi", "fluent": "Fly" },
+        { "id": "mosquito", "en": "mosquito", "vi": "con muỗi", "fluent": "Mosquito" },
+        { "id": "lizard", "en": "lizard", "vi": "thằn lằn", "fluent": "Lizard" },
+        { "id": "scorpion", "en": "scorpion", "vi": "bọ cạp", "fluent": "Scorpion" },
+        { "id": "hedgehog", "en": "hedgehog", "vi": "con nhím", "fluent": "Hedgehog" },
+        { "id": "cockroach", "en": "cockroach", "vi": "con gián", "fluent": "Cockroach" },
+        { "id": "bat", "en": "bat", "vi": "con dơi", "fluent": "Bat" },
+        { "id": "germ", "en": "germ", "vi": "vi khuẩn", "fluent": "Microbe" }
       ]
     },
     {
@@ -89,7 +119,14 @@
         { "id": "cherry", "en": "cherry", "vi": "quả anh đào", "fluent": "Cherries" },
         { "id": "pear", "en": "pear", "vi": "quả lê", "fluent": "Pear" },
         { "id": "lemon", "en": "lemon", "vi": "quả chanh", "fluent": "Lemon" },
-        { "id": "coconut", "en": "coconut", "vi": "quả dừa", "fluent": "Coconut" }
+        { "id": "coconut", "en": "coconut", "vi": "quả dừa", "fluent": "Coconut" },
+        { "id": "peach", "en": "peach", "vi": "quả đào", "fluent": "Peach" },
+        { "id": "kiwi", "en": "kiwi", "vi": "quả kiwi", "fluent": "Kiwi fruit" },
+        { "id": "melon", "en": "melon", "vi": "dưa lưới", "fluent": "Melon" },
+        { "id": "blueberries", "en": "blueberries", "vi": "quả việt quất", "fluent": "Blueberries", "q": "Where are the blueberries?" },
+        { "id": "avocado", "en": "avocado", "vi": "quả bơ", "fluent": "Avocado" },
+        { "id": "greenapple", "en": "green apple", "vi": "táo xanh", "fluent": "Green apple" },
+        { "id": "olive", "en": "olive", "vi": "quả ô liu", "fluent": "Olive" }
       ]
     },
     {
@@ -107,7 +144,15 @@
         { "id": "mushroom", "en": "mushroom", "vi": "cây nấm", "fluent": "Mushroom" },
         { "id": "pepper", "en": "pepper", "vi": "quả ớt chuông", "fluent": "Bell pepper" },
         { "id": "eggplant", "en": "eggplant", "vi": "quả cà tím", "fluent": "Eggplant" },
-        { "id": "pumpkin", "en": "pumpkin", "vi": "quả bí ngô", "fluent": "Jack-o-lantern" }
+        { "id": "pumpkin", "en": "pumpkin", "vi": "quả bí ngô", "fluent": "Jack-o-lantern" },
+        { "id": "chili", "en": "chili", "vi": "quả ớt", "fluent": "Hot pepper" },
+        { "id": "sweetpotato", "en": "sweet potato", "vi": "khoai lang", "fluent": "Roasted sweet potato" },
+        { "id": "lettuce", "en": "lettuce", "vi": "rau xà lách", "fluent": "Leafy green" },
+        { "id": "peas", "en": "peas", "vi": "đậu Hà Lan", "fluent": "Pea pod", "q": "Where are the peas?" },
+        { "id": "beans", "en": "beans", "vi": "hạt đậu", "fluent": "Beans", "q": "Where are the beans?" },
+        { "id": "ginger", "en": "ginger", "vi": "củ gừng", "fluent": "Ginger root" },
+        { "id": "peanuts", "en": "peanuts", "vi": "đậu phộng", "fluent": "Peanuts", "q": "Where are the peanuts?" },
+        { "id": "chestnut", "en": "chestnut", "vi": "hạt dẻ", "fluent": "Chestnut" }
       ]
     },
     {
@@ -125,7 +170,15 @@
         { "id": "noodles", "en": "noodles", "vi": "mì, phở", "fluent": "Steaming bowl", "q": "Where are the noodles?" },
         { "id": "soup", "en": "soup", "vi": "canh, súp", "fluent": "Pot of food" },
         { "id": "cheese", "en": "cheese", "vi": "phô mai", "fluent": "Cheese wedge" },
-        { "id": "juice", "en": "juice", "vi": "nước ép", "fluent": "Beverage box" }
+        { "id": "juice", "en": "juice", "vi": "nước ép", "fluent": "Beverage box" },
+        { "id": "pizza", "en": "pizza", "vi": "bánh pizza", "fluent": "Pizza" },
+        { "id": "hamburger", "en": "hamburger", "vi": "bánh hamburger", "fluent": "Hamburger" },
+        { "id": "fries", "en": "french fries", "vi": "khoai tây chiên", "fluent": "French fries", "q": "Where are the french fries?" },
+        { "id": "candy", "en": "candy", "vi": "cái kẹo", "fluent": "Candy" },
+        { "id": "chocolate", "en": "chocolate", "vi": "sô cô la", "fluent": "Chocolate bar" },
+        { "id": "honey", "en": "honey", "vi": "mật ong", "fluent": "Honey pot" },
+        { "id": "donut", "en": "donut", "vi": "bánh vòng", "fluent": "Doughnut" },
+        { "id": "meat", "en": "meat", "vi": "thịt", "fluent": "Cut of meat" }
       ]
     },
     {
@@ -143,7 +196,11 @@
         { "id": "c-black", "en": "black", "vi": "màu đen", "draw": { "type": "color", "value": "#1F2937" } },
         { "id": "c-white", "en": "white", "vi": "màu trắng", "draw": { "type": "color", "value": "#FFFFFF" } },
         { "id": "c-gray", "en": "gray", "vi": "màu xám", "draw": { "type": "color", "value": "#9CA3AF" } },
-        { "id": "c-gold", "en": "gold", "vi": "màu vàng kim", "draw": { "type": "color", "value": "#D4A017" } }
+        { "id": "c-gold", "en": "gold", "vi": "màu vàng kim", "draw": { "type": "color", "value": "#D4A017" } },
+        { "id": "c-silver", "en": "silver", "vi": "màu bạc", "draw": { "type": "color", "value": "#C0C0C0" } },
+        { "id": "c-lightblue", "en": "light blue", "vi": "màu xanh dương nhạt", "draw": { "type": "color", "value": "#7DD3FC" } },
+        { "id": "c-darkblue", "en": "dark blue", "vi": "màu xanh dương đậm", "draw": { "type": "color", "value": "#1E3A8A" } },
+        { "id": "c-beige", "en": "beige", "vi": "màu be", "draw": { "type": "color", "value": "#E8D5B0" } }
       ]
     },
     {
@@ -161,7 +218,15 @@
         { "id": "n-9", "en": "nine", "vi": "số chín", "draw": { "type": "number", "n": 9 } },
         { "id": "n-10", "en": "ten", "vi": "số mười", "draw": { "type": "number", "n": 10 } },
         { "id": "n-11", "en": "eleven", "vi": "số mười một", "draw": { "type": "number", "n": 11 } },
-        { "id": "n-12", "en": "twelve", "vi": "số mười hai", "draw": { "type": "number", "n": 12 } }
+        { "id": "n-12", "en": "twelve", "vi": "số mười hai", "draw": { "type": "number", "n": 12 } },
+        { "id": "n-13", "en": "thirteen", "vi": "số mười ba", "draw": { "type": "number", "n": 13 } },
+        { "id": "n-14", "en": "fourteen", "vi": "số mười bốn", "draw": { "type": "number", "n": 14 } },
+        { "id": "n-15", "en": "fifteen", "vi": "số mười lăm", "draw": { "type": "number", "n": 15 } },
+        { "id": "n-16", "en": "sixteen", "vi": "số mười sáu", "draw": { "type": "number", "n": 16 } },
+        { "id": "n-17", "en": "seventeen", "vi": "số mười bảy", "draw": { "type": "number", "n": 17 } },
+        { "id": "n-18", "en": "eighteen", "vi": "số mười tám", "draw": { "type": "number", "n": 18 } },
+        { "id": "n-19", "en": "nineteen", "vi": "số mười chín", "draw": { "type": "number", "n": 19 } },
+        { "id": "n-20", "en": "twenty", "vi": "số hai mươi", "draw": { "type": "number", "n": 20 } }
       ]
     },
     {
@@ -179,7 +244,11 @@
         { "id": "s-cross", "en": "cross", "vi": "hình chữ thập", "draw": { "type": "shape", "shape": "cross", "value": "#FB923C" } },
         { "id": "s-arrow", "en": "arrow", "vi": "mũi tên", "draw": { "type": "shape", "shape": "arrow", "value": "#4ADE80" } },
         { "id": "s-pentagon", "en": "pentagon", "vi": "hình ngũ giác", "draw": { "type": "shape", "shape": "pentagon", "value": "#818CF8" } },
-        { "id": "s-hexagon", "en": "hexagon", "vi": "hình lục giác", "draw": { "type": "shape", "shape": "hexagon", "value": "#F59E0B" } }
+        { "id": "s-hexagon", "en": "hexagon", "vi": "hình lục giác", "draw": { "type": "shape", "shape": "hexagon", "value": "#F59E0B" } },
+        { "id": "s-octagon", "en": "octagon", "vi": "hình bát giác", "draw": { "type": "shape", "shape": "octagon", "value": "#F87171" } },
+        { "id": "s-crescent", "en": "crescent", "vi": "hình lưỡi liềm", "draw": { "type": "shape", "shape": "crescent", "value": "#FACC15" } },
+        { "id": "s-semicircle", "en": "semicircle", "vi": "hình bán nguyệt", "draw": { "type": "shape", "shape": "semicircle", "value": "#38BDF8" } },
+        { "id": "s-trapezoid", "en": "trapezoid", "vi": "hình thang", "draw": { "type": "shape", "shape": "trapezoid", "value": "#A3E635" } }
       ]
     },
     {
@@ -197,7 +266,13 @@
         { "id": "thumb", "en": "thumb", "vi": "ngón cái", "fluent": "Thumbs up" },
         { "id": "arm", "en": "arm", "vi": "cánh tay", "fluent": "Flexed biceps" },
         { "id": "leg", "en": "leg", "vi": "cái chân", "fluent": "Leg" },
-        { "id": "foot", "en": "foot", "vi": "bàn chân", "fluent": "Foot" }
+        { "id": "foot", "en": "foot", "vi": "bàn chân", "fluent": "Foot" },
+        { "id": "brain", "en": "brain", "vi": "bộ não", "fluent": "Brain" },
+        { "id": "heart", "en": "heart", "vi": "trái tim", "fluent": "Anatomical heart" },
+        { "id": "bone", "en": "bone", "vi": "khúc xương", "fluent": "Bone" },
+        { "id": "lungs", "en": "lungs", "vi": "lá phổi", "fluent": "Lungs", "q": "Where are the lungs?" },
+        { "id": "nails", "en": "nails", "vi": "móng tay", "fluent": "Nail polish", "q": "Where are the nails?" },
+        { "id": "hair", "en": "hair", "vi": "mái tóc", "fluent": "Person curly hair" }
       ]
     },
     {
@@ -215,7 +290,15 @@
         { "id": "firefighter", "en": "firefighter", "vi": "chú lính cứu hỏa", "fluent": "Firefighter", "q": "Where is the firefighter?" },
         { "id": "teacher", "en": "teacher", "vi": "cô giáo", "fluent": "Teacher", "q": "Where is the teacher?" },
         { "id": "doctor", "en": "doctor", "vi": "bác sĩ", "fluent": "Health worker", "q": "Where is the doctor?" },
-        { "id": "police", "en": "police officer", "vi": "chú công an", "fluent": "Police officer", "q": "Where is the police officer?" }
+        { "id": "police", "en": "police officer", "vi": "chú công an", "fluent": "Police officer", "q": "Where is the police officer?" },
+        { "id": "farmer", "en": "farmer", "vi": "bác nông dân", "fluent": "Farmer", "q": "Where is the farmer?" },
+        { "id": "cook", "en": "cook", "vi": "đầu bếp", "fluent": "Cook", "q": "Where is the cook?" },
+        { "id": "pilot", "en": "pilot", "vi": "phi công", "fluent": "Pilot", "q": "Where is the pilot?" },
+        { "id": "astronaut", "en": "astronaut", "vi": "phi hành gia", "fluent": "Astronaut", "q": "Where is the astronaut?" },
+        { "id": "builder", "en": "builder", "vi": "chú thợ xây", "fluent": "Construction worker", "q": "Where is the builder?" },
+        { "id": "artist", "en": "artist", "vi": "họa sĩ", "fluent": "Artist", "q": "Where is the artist?" },
+        { "id": "student", "en": "student", "vi": "học sinh", "fluent": "Student", "q": "Where is the student?" },
+        { "id": "princess", "en": "princess", "vi": "công chúa", "fluent": "Princess", "q": "Where is the princess?" }
       ]
     },
     {
@@ -233,7 +316,15 @@
         { "id": "gloves", "en": "gloves", "vi": "găng tay", "fluent": "Gloves", "q": "Where are the gloves?" },
         { "id": "glasses", "en": "glasses", "vi": "cái kính", "fluent": "Glasses", "q": "Where are the glasses?" },
         { "id": "bag", "en": "bag", "vi": "cái cặp", "fluent": "Backpack" },
-        { "id": "swimsuit", "en": "swimsuit", "vi": "đồ bơi", "fluent": "One-piece swimsuit" }
+        { "id": "swimsuit", "en": "swimsuit", "vi": "đồ bơi", "fluent": "One-piece swimsuit" },
+        { "id": "boots", "en": "boots", "vi": "đôi ủng", "fluent": "Womans boot", "q": "Where are the boots?" },
+        { "id": "sandals", "en": "sandals", "vi": "đôi dép", "fluent": "Thong sandal", "q": "Where are the sandals?" },
+        { "id": "shorts", "en": "shorts", "vi": "quần đùi", "fluent": "Shorts", "q": "Where are the shorts?" },
+        { "id": "tie", "en": "tie", "vi": "cà vạt", "fluent": "Necktie" },
+        { "id": "sunglasses", "en": "sunglasses", "vi": "kính râm", "fluent": "Sunglasses", "q": "Where are the sunglasses?" },
+        { "id": "crown", "en": "crown", "vi": "vương miện", "fluent": "Crown" },
+        { "id": "ribbon", "en": "ribbon", "vi": "cái nơ", "fluent": "Ribbon" },
+        { "id": "watch", "en": "watch", "vi": "đồng hồ đeo tay", "fluent": "Watch" }
       ]
     },
     {
@@ -251,7 +342,15 @@
         { "id": "robot", "en": "robot", "vi": "người máy", "fluent": "Robot" },
         { "id": "yoyo", "en": "yo-yo", "vi": "con quay yo-yo", "fluent": "Yo-yo" },
         { "id": "crayon", "en": "crayon", "vi": "bút sáp màu", "fluent": "Crayon" },
-        { "id": "bubbles", "en": "bubbles", "vi": "bong bóng xà phòng", "fluent": "Bubbles", "q": "Where are the bubbles?" }
+        { "id": "bubbles", "en": "bubbles", "vi": "bong bóng xà phòng", "fluent": "Bubbles", "q": "Where are the bubbles?" },
+        { "id": "dice", "en": "dice", "vi": "xúc xắc", "fluent": "Game die", "q": "Where are the dice?" },
+        { "id": "guitar", "en": "guitar", "vi": "đàn ghi ta", "fluent": "Guitar" },
+        { "id": "piano", "en": "piano", "vi": "đàn piano", "fluent": "Musical keyboard" },
+        { "id": "trumpet", "en": "trumpet", "vi": "kèn trumpet", "fluent": "Trumpet" },
+        { "id": "scooter", "en": "scooter", "vi": "xe trượt scooter", "fluent": "Kick scooter" },
+        { "id": "skateboard", "en": "skateboard", "vi": "ván trượt", "fluent": "Skateboard" },
+        { "id": "wand", "en": "magic wand", "vi": "đũa phép", "fluent": "Magic wand" },
+        { "id": "basketball", "en": "basketball", "vi": "bóng rổ", "fluent": "Basketball" }
       ]
     },
     {
@@ -269,7 +368,15 @@
         { "id": "helicopter", "en": "helicopter", "vi": "trực thăng", "fluent": "Helicopter" },
         { "id": "rocket", "en": "rocket", "vi": "tên lửa", "fluent": "Rocket" },
         { "id": "ambulance", "en": "ambulance", "vi": "xe cứu thương", "fluent": "Ambulance" },
-        { "id": "firetruck", "en": "fire truck", "vi": "xe cứu hỏa", "fluent": "Fire engine" }
+        { "id": "firetruck", "en": "fire truck", "vi": "xe cứu hỏa", "fluent": "Fire engine" },
+        { "id": "policecar", "en": "police car", "vi": "xe cảnh sát", "fluent": "Police car" },
+        { "id": "taxi", "en": "taxi", "vi": "xe taxi", "fluent": "Taxi" },
+        { "id": "tractor", "en": "tractor", "vi": "máy cày", "fluent": "Tractor" },
+        { "id": "ship", "en": "ship", "vi": "con tàu", "fluent": "Ship" },
+        { "id": "racecar", "en": "race car", "vi": "xe đua", "fluent": "Racing car" },
+        { "id": "speedboat", "en": "speedboat", "vi": "ca nô", "fluent": "Speedboat" },
+        { "id": "cablecar", "en": "cable car", "vi": "cáp treo", "fluent": "Aerial tramway" },
+        { "id": "ufo", "en": "flying saucer", "vi": "đĩa bay", "fluent": "Flying saucer" }
       ]
     },
     {
@@ -287,7 +394,15 @@
         { "id": "clock", "en": "clock", "vi": "đồng hồ", "fluent": "Alarm clock" },
         { "id": "bathtub", "en": "bathtub", "vi": "bồn tắm", "fluent": "Bathtub" },
         { "id": "toilet", "en": "toilet", "vi": "bồn cầu", "fluent": "Toilet" },
-        { "id": "mirror", "en": "mirror", "vi": "cái gương", "fluent": "Mirror" }
+        { "id": "mirror", "en": "mirror", "vi": "cái gương", "fluent": "Mirror" },
+        { "id": "shower", "en": "shower", "vi": "vòi sen", "fluent": "Shower" },
+        { "id": "ladder", "en": "ladder", "vi": "cái thang", "fluent": "Ladder" },
+        { "id": "broom", "en": "broom", "vi": "cái chổi", "fluent": "Broom" },
+        { "id": "bucket", "en": "bucket", "vi": "cái xô", "fluent": "Bucket" },
+        { "id": "trashcan", "en": "trash can", "vi": "thùng rác", "fluent": "Wastebasket" },
+        { "id": "picture", "en": "picture", "vi": "bức tranh", "fluent": "Framed picture" },
+        { "id": "computer", "en": "computer", "vi": "máy tính", "fluent": "Laptop" },
+        { "id": "basket", "en": "basket", "vi": "cái giỏ", "fluent": "Basket" }
       ]
     },
     {
@@ -305,7 +420,15 @@
         { "id": "phone", "en": "phone", "vi": "điện thoại", "fluent": "Mobile phone" },
         { "id": "book", "en": "book", "vi": "quyển sách", "fluent": "Open book" },
         { "id": "umbrella", "en": "umbrella", "vi": "cái ô", "fluent": "Umbrella" },
-        { "id": "pencil", "en": "pencil", "vi": "bút chì", "fluent": "Pencil" }
+        { "id": "pencil", "en": "pencil", "vi": "bút chì", "fluent": "Pencil" },
+        { "id": "chopsticks", "en": "chopsticks", "vi": "đôi đũa", "fluent": "Chopsticks", "q": "Where are the chopsticks?" },
+        { "id": "fork", "en": "fork", "vi": "cái nĩa", "fluent": "Fork and knife" },
+        { "id": "scissors", "en": "scissors", "vi": "cái kéo", "fluent": "Scissors", "q": "Where are the scissors?" },
+        { "id": "paintbrush", "en": "paintbrush", "vi": "cây cọ vẽ", "fluent": "Paintbrush" },
+        { "id": "ruler", "en": "ruler", "vi": "cái thước", "fluent": "Straight ruler" },
+        { "id": "hammer", "en": "hammer", "vi": "cái búa", "fluent": "Hammer" },
+        { "id": "box", "en": "box", "vi": "cái hộp", "fluent": "Package" },
+        { "id": "bell", "en": "bell", "vi": "cái chuông", "fluent": "Bell" }
       ]
     },
     {
@@ -323,7 +446,15 @@
         { "id": "flower", "en": "flower", "vi": "bông hoa", "fluent": "Tulip" },
         { "id": "leaf", "en": "leaf", "vi": "chiếc lá", "fluent": "Maple leaf" },
         { "id": "mountain", "en": "mountain", "vi": "ngọn núi", "fluent": "Mountain" },
-        { "id": "sea", "en": "sea", "vi": "biển", "fluent": "Water wave" }
+        { "id": "sea", "en": "sea", "vi": "biển", "fluent": "Water wave" },
+        { "id": "wind", "en": "wind", "vi": "gió", "fluent": "Wind face" },
+        { "id": "lightning", "en": "lightning", "vi": "tia chớp", "fluent": "High voltage" },
+        { "id": "fire", "en": "fire", "vi": "ngọn lửa", "fluent": "Fire" },
+        { "id": "rock", "en": "rock", "vi": "hòn đá", "fluent": "Rock" },
+        { "id": "cactus", "en": "cactus", "vi": "cây xương rồng", "fluent": "Cactus" },
+        { "id": "volcano", "en": "volcano", "vi": "núi lửa", "fluent": "Volcano" },
+        { "id": "earth", "en": "earth", "vi": "trái đất", "fluent": "Globe showing asia-australia", "q": "Where is the earth?" },
+        { "id": "beach", "en": "beach", "vi": "bãi biển", "fluent": "Beach with umbrella" }
       ]
     },
     {
@@ -341,7 +472,15 @@
         { "id": "wave", "en": "wave", "vi": "vẫy tay", "fluent": "Waving hand", "q": "Who is waving?" },
         { "id": "climb", "en": "climb", "vi": "leo trèo", "fluent": "Person climbing", "q": "Who is climbing?" },
         { "id": "ride", "en": "ride a bike", "vi": "đạp xe", "fluent": "Person biking", "q": "Who is riding a bike?" },
-        { "id": "kiss", "en": "kiss", "vi": "hôn", "fluent": "Face blowing a kiss", "q": "Who is kissing?" }
+        { "id": "kiss", "en": "kiss", "vi": "hôn", "fluent": "Face blowing a kiss", "q": "Who is kissing?" },
+        { "id": "drink", "en": "drink", "vi": "uống", "fluent": "Cup with straw", "q": "Who is drinking?" },
+        { "id": "bath", "en": "take a bath", "vi": "tắm", "fluent": "Person taking bath", "q": "Who is taking a bath?" },
+        { "id": "write", "en": "write", "vi": "viết", "fluent": "Writing hand", "q": "Who is writing?" },
+        { "id": "laugh", "en": "laugh", "vi": "cười", "fluent": "Face with tears of joy", "q": "Who is laughing?" },
+        { "id": "hug", "en": "hug", "vi": "ôm", "fluent": "Hugging face", "q": "Who is hugging?" },
+        { "id": "think", "en": "think", "vi": "suy nghĩ", "fluent": "Thinking face", "q": "Who is thinking?" },
+        { "id": "sneeze", "en": "sneeze", "vi": "hắt xì", "fluent": "Sneezing face", "q": "Who is sneezing?" },
+        { "id": "shake", "en": "shake hands", "vi": "bắt tay", "fluent": "Handshake", "q": "Who is shaking hands?" }
       ]
     },
     {
@@ -359,7 +498,15 @@
         { "id": "cold", "en": "cold", "vi": "lạnh", "fluent": "Cold face" },
         { "id": "hot", "en": "hot", "vi": "nóng", "fluent": "Hot face" },
         { "id": "shy", "en": "shy", "vi": "xấu hổ", "fluent": "Flushed face" },
-        { "id": "tired", "en": "tired", "vi": "mệt", "fluent": "Tired face" }
+        { "id": "tired", "en": "tired", "vi": "mệt", "fluent": "Tired face" },
+        { "id": "hungry", "en": "hungry", "vi": "đói", "fluent": "Drooling face" },
+        { "id": "excited", "en": "excited", "vi": "háo hức", "fluent": "Star-struck" },
+        { "id": "worried", "en": "worried", "vi": "lo lắng", "fluent": "Worried face" },
+        { "id": "confused", "en": "confused", "vi": "bối rối", "fluent": "Confused face" },
+        { "id": "bored", "en": "bored", "vi": "chán", "fluent": "Expressionless face" },
+        { "id": "hurt", "en": "hurt", "vi": "bị đau", "fluent": "Face with head-bandage" },
+        { "id": "cool", "en": "cool", "vi": "thật ngầu", "fluent": "Smiling face with sunglasses" },
+        { "id": "calm", "en": "calm", "vi": "bình tĩnh", "fluent": "Relieved face" }
       ]
     }
   ],

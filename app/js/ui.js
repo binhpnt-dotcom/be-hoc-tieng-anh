@@ -119,6 +119,10 @@ const SHAPES = {
   arrow: poly([[6, 38], [52, 38], [52, 18], [94, 50], [52, 82], [52, 62], [6, 62]]),
   pentagon: regular(5, 44, 50, 54),
   hexagon: regular(6, 44, 50, 50, -90),
+  octagon: regular(8, 44, 50, 50, -67.5),
+  crescent: 'M77 10A42 42 0 1 0 77 90A50 50 0 0 1 77 10Z',
+  semicircle: 'M8 68A42 42 0 0 1 92 68Z',
+  trapezoid: poly([[28, 24], [72, 24], [94, 78], [6, 78]]),
 };
 
 const BLOB = 'M50 7C73 5 93 21 91 45C97 69 77 93 52 91C27 96 6 78 9 53C3 29 25 9 50 7Z';
@@ -128,22 +132,26 @@ export function drawSvg(d) {
   if (d.type === 'color') {
     const white = d.value.toUpperCase() === '#FFFFFF';
     const gold = d.value.toUpperCase() === '#D4A017';
-    const fill = gold ? `url(#${id}gold)` : d.value;
+    const silver = d.value.toUpperCase() === '#C0C0C0';
+    const fill = gold ? `url(#${id}gold)` : silver ? `url(#${id}silver)` : d.value;
     return `<svg viewBox="0 0 100 100" aria-hidden="true"><defs>
       <radialGradient id="${id}" cx="32%" cy="26%" r="70%"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/></radialGradient>
-      <linearGradient id="${id}gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FCE38A"/><stop offset=".5" stop-color="#E0AE2C"/><stop offset="1" stop-color="#B98510"/></linearGradient></defs>
+      <linearGradient id="${id}gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FCE38A"/><stop offset=".5" stop-color="#E0AE2C"/><stop offset="1" stop-color="#B98510"/></linearGradient>
+      <linearGradient id="${id}silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F5F7"/><stop offset=".5" stop-color="#C3C7CE"/><stop offset="1" stop-color="#8B9099"/></linearGradient></defs>
       <path d="${BLOB}" fill="${fill}" stroke="${white ? '#A99CC0' : 'rgba(0,0,0,.10)'}" stroke-width="${white ? 3.5 : 2}"/>
       <path d="${BLOB}" fill="url(#${id})"/></svg>`;
   }
   if (d.type === 'number') {
     const n = d.n;
     const color = NUM_COLORS[(n - 1) % NUM_COLORS.length];
-    const rows = n <= 6 ? [n] : [Math.ceil(n / 2), Math.floor(n / 2)];
+    // Trên 10: hàng trên đủ 10 chấm, hàng dưới là phần lẻ (13 = 10 và 3), chấm nhỏ lại cho vừa.
+    const rows = n <= 6 ? [n] : n <= 10 ? [Math.ceil(n / 2), Math.floor(n / 2)] : [10, n - 10];
+    const big = n > 10;
     const dots = rows.map((count, ri) => {
       const y = rows.length === 1 ? 82 : 76 + ri * 14;
-      const gap = 13;
-      const x0 = 50 - ((count - 1) * gap) / 2;
-      return Array.from({ length: count }, (_, i) => `<circle cx="${x0 + i * gap}" cy="${y}" r="5.2" fill="${color}"/>`).join('');
+      const gap = big ? 9 : 13;
+      const x0 = big ? 50 - 4.5 * gap : 50 - ((count - 1) * gap) / 2;
+      return Array.from({ length: count }, (_, i) => `<circle cx="${x0 + i * gap}" cy="${y}" r="${big ? 3.8 : 5.2}" fill="${color}"/>`).join('');
     }).join('');
     return `<svg viewBox="0 0 100 100" aria-hidden="true">
       <text x="50" y="${rows.length === 1 ? 58 : 52}" text-anchor="middle" font-size="${n >= 10 ? 50 : 58}" font-weight="900"

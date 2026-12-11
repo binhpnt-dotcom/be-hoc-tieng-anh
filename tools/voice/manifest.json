@@ -1,5 +1,5 @@
 {
-  "note": "Danh mục file giọng thu sẵn. Mỗi lô là một file mp3 đọc nhiều câu liền nhau; t là mốc [bắt đầu, kết thúc] (giây) của từng câu, do ElevenLabs trả về. kind: word = từ trong chủ đề, q = câu hỏi của từ, topic = tên chủ đề, phrase = câu khen/nhắc (cần ids). use: false = bản thử, không dùng trong app. session = mã lần tạo trên ElevenLabs. Tải lại/ghi mốc: node tools/voice/fetch-audio.mjs <kết quả get_flow_run_status>.json. Sửa xong chạy: node tools/build-sw.mjs",
+  "note": "Danh mục file giọng thu sẵn. Mỗi lô là một file mp3 đọc nhiều câu liền nhau; t là mốc [bắt đầu, kết thúc] (giây) của từng câu, do ElevenLabs trả về. kind: word = từ trong chủ đề, q = câu hỏi của từ, topic = tên chủ đề, phrase = câu khen/nhắc (cần ids). use: false = bản thử, không dùng trong app. session = mã lần tạo trên ElevenLabs. Tải lại/ghi mốc: node tools/voice/fetch-audio.mjs <kết quả get_flow_run_status>.json. Sửa xong chạy: node tools/build-sw.mjs Lô kind word/q ghi sẵn ids (danh sách từ được đọc trong file), nên thêm từ mới vào chủ đề không làm lệch giọng đã thu; từ chưa thu giọng thì app đọc bằng giọng của máy.",
   "voices": {
     "en": {
       "name": "Gift - Bright, Crystal-Clear & Friendly",
@@ -70,7 +70,21 @@
           11.96
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "cow",
+        "pig",
+        "horse",
+        "sheep",
+        "goat",
+        "chicken",
+        "duck",
+        "dog",
+        "cat",
+        "rabbit",
+        "donkey",
+        "turkey"
+      ]
     },
     {
       "file": "en/q-farm.mp3",
@@ -130,7 +144,21 @@
           18.37
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-cow",
+        "q-pig",
+        "q-horse",
+        "q-sheep",
+        "q-goat",
+        "q-chicken",
+        "q-duck",
+        "q-dog",
+        "q-cat",
+        "q-rabbit",
+        "q-donkey",
+        "q-turkey"
+      ]
     },
     {
       "file": "en/wild.mp3",
@@ -190,7 +218,21 @@
           12.58
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "lion",
+        "tiger",
+        "elephant",
+        "monkey",
+        "giraffe",
+        "zebra",
+        "bear",
+        "panda",
+        "hippo",
+        "kangaroo",
+        "fox",
+        "deer"
+      ]
     },
     {
       "file": "en/q-wild.mp3",
@@ -250,7 +292,21 @@
           19.12
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-lion",
+        "q-tiger",
+        "q-elephant",
+        "q-monkey",
+        "q-giraffe",
+        "q-zebra",
+        "q-bear",
+        "q-panda",
+        "q-hippo",
+        "q-kangaroo",
+        "q-fox",
+        "q-deer"
+      ]
     },
     {
       "file": "en/sea.mp3",
@@ -310,7 +366,21 @@
           12.94
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "fish",
+        "whale",
+        "dolphin",
+        "shark",
+        "octopus",
+        "crab",
+        "turtle",
+        "shrimp",
+        "jellyfish",
+        "seal",
+        "squid",
+        "lobster"
+      ]
     },
     {
       "file": "en/q-sea.mp3",
@@ -370,7 +440,21 @@
           18.97
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-fish",
+        "q-whale",
+        "q-dolphin",
+        "q-shark",
+        "q-octopus",
+        "q-crab",
+        "q-turtle",
+        "q-shrimp",
+        "q-jellyfish",
+        "q-seal",
+        "q-squid",
+        "q-lobster"
+      ]
     },
     {
       "file": "en/bugs.mp3",
@@ -430,7 +514,21 @@
           12.77
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "bee",
+        "butterfly",
+        "ant",
+        "ladybug",
+        "snail",
+        "spider",
+        "worm",
+        "caterpillar",
+        "beetle",
+        "cricket",
+        "frog",
+        "snake"
+      ]
     },
     {
       "file": "en/q-bugs.mp3",
@@ -490,7 +588,21 @@
           18.79
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-bee",
+        "q-butterfly",
+        "q-ant",
+        "q-ladybug",
+        "q-snail",
+        "q-spider",
+        "q-worm",
+        "q-caterpillar",
+        "q-beetle",
+        "q-cricket",
+        "q-frog",
+        "q-snake"
+      ]
     },
     {
       "file": "en/fruits.mp3",
@@ -550,7 +662,21 @@
           12.22
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "apple",
+        "banana",
+        "orange",
+        "grapes",
+        "watermelon",
+        "strawberry",
+        "mango",
+        "pineapple",
+        "cherry",
+        "pear",
+        "lemon",
+        "coconut"
+      ]
     },
     {
       "file": "en/q-fruits.mp3",
@@ -610,7 +736,21 @@
           19.06
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-apple",
+        "q-banana",
+        "q-orange",
+        "q-grapes",
+        "q-watermelon",
+        "q-strawberry",
+        "q-mango",
+        "q-pineapple",
+        "q-cherry",
+        "q-pear",
+        "q-lemon",
+        "q-coconut"
+      ]
     },
     {
       "file": "en/veg.mp3",
@@ -670,7 +810,21 @@
           12.62
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "carrot",
+        "corn",
+        "tomato",
+        "potato",
+        "broccoli",
+        "cucumber",
+        "onion",
+        "garlic",
+        "mushroom",
+        "pepper",
+        "eggplant",
+        "pumpkin"
+      ]
     },
     {
       "file": "en/q-veg.mp3",
@@ -730,7 +884,21 @@
           18.74
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-carrot",
+        "q-corn",
+        "q-tomato",
+        "q-potato",
+        "q-broccoli",
+        "q-cucumber",
+        "q-onion",
+        "q-garlic",
+        "q-mushroom",
+        "q-pepper",
+        "q-eggplant",
+        "q-pumpkin"
+      ]
     },
     {
       "file": "en/food.mp3",
@@ -790,7 +958,21 @@
           11.88
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "rice",
+        "bread",
+        "egg",
+        "milk",
+        "water",
+        "cake",
+        "cookie",
+        "icecream",
+        "noodles",
+        "soup",
+        "cheese",
+        "juice"
+      ]
     },
     {
       "file": "en/q-food.mp3",
@@ -850,7 +1032,21 @@
           17.79
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-rice",
+        "q-bread",
+        "q-egg",
+        "q-milk",
+        "q-water",
+        "q-cake",
+        "q-cookie",
+        "q-icecream",
+        "q-noodles",
+        "q-soup",
+        "q-cheese",
+        "q-juice"
+      ]
     },
     {
       "file": "en/colors.mp3",
@@ -910,7 +1106,21 @@
           12.03
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "c-red",
+        "c-blue",
+        "c-yellow",
+        "c-green",
+        "c-orange",
+        "c-purple",
+        "c-pink",
+        "c-brown",
+        "c-black",
+        "c-white",
+        "c-gray",
+        "c-gold"
+      ]
     },
     {
       "file": "en/q-colors.mp3",
@@ -970,7 +1180,21 @@
           18.76
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-c-red",
+        "q-c-blue",
+        "q-c-yellow",
+        "q-c-green",
+        "q-c-orange",
+        "q-c-purple",
+        "q-c-pink",
+        "q-c-brown",
+        "q-c-black",
+        "q-c-white",
+        "q-c-gray",
+        "q-c-gold"
+      ]
     },
     {
       "file": "en/numbers.mp3",
@@ -1030,7 +1254,21 @@
           11.23
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "n-1",
+        "n-2",
+        "n-3",
+        "n-4",
+        "n-5",
+        "n-6",
+        "n-7",
+        "n-8",
+        "n-9",
+        "n-10",
+        "n-11",
+        "n-12"
+      ]
     },
     {
       "file": "en/q-numbers.mp3",
@@ -1090,7 +1328,21 @@
           18.99
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-n-1",
+        "q-n-2",
+        "q-n-3",
+        "q-n-4",
+        "q-n-5",
+        "q-n-6",
+        "q-n-7",
+        "q-n-8",
+        "q-n-9",
+        "q-n-10",
+        "q-n-11",
+        "q-n-12"
+      ]
     },
     {
       "file": "en/shapes.mp3",
@@ -1150,7 +1402,21 @@
           12.76
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "s-circle",
+        "s-square",
+        "s-triangle",
+        "s-rectangle",
+        "s-star",
+        "s-heart",
+        "s-oval",
+        "s-diamond",
+        "s-cross",
+        "s-arrow",
+        "s-pentagon",
+        "s-hexagon"
+      ]
     },
     {
       "file": "en/q-shapes.mp3",
@@ -1210,7 +1476,21 @@
           19.92
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-s-circle",
+        "q-s-square",
+        "q-s-triangle",
+        "q-s-rectangle",
+        "q-s-star",
+        "q-s-heart",
+        "q-s-oval",
+        "q-s-diamond",
+        "q-s-cross",
+        "q-s-arrow",
+        "q-s-pentagon",
+        "q-s-hexagon"
+      ]
     },
     {
       "file": "en/body.mp3",
@@ -1270,7 +1550,21 @@
           11.72
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "eye",
+        "ear",
+        "nose",
+        "mouth",
+        "tooth",
+        "tongue",
+        "hand",
+        "finger",
+        "thumb",
+        "arm",
+        "leg",
+        "foot"
+      ]
     },
     {
       "file": "en/q-body.mp3",
@@ -1330,7 +1624,21 @@
           18.33
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-eye",
+        "q-ear",
+        "q-nose",
+        "q-mouth",
+        "q-tooth",
+        "q-tongue",
+        "q-hand",
+        "q-finger",
+        "q-thumb",
+        "q-arm",
+        "q-leg",
+        "q-foot"
+      ]
     },
     {
       "file": "en/people.mp3",
@@ -1390,7 +1698,21 @@
           12.51
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "mommy",
+        "daddy",
+        "baby",
+        "brother",
+        "sister",
+        "grandma",
+        "grandpa",
+        "family",
+        "firefighter",
+        "teacher",
+        "doctor",
+        "police"
+      ]
     },
     {
       "file": "en/q-people.mp3",
@@ -1450,7 +1772,21 @@
           18.17
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-mommy",
+        "q-daddy",
+        "q-baby",
+        "q-brother",
+        "q-sister",
+        "q-grandma",
+        "q-grandpa",
+        "q-family",
+        "q-firefighter",
+        "q-teacher",
+        "q-doctor",
+        "q-police"
+      ]
     },
     {
       "file": "en/clothes.mp3",
@@ -1510,7 +1846,21 @@
           13.21
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "shirt",
+        "pants",
+        "dress",
+        "shoes",
+        "socks",
+        "hat",
+        "coat",
+        "scarf",
+        "gloves",
+        "glasses",
+        "bag",
+        "swimsuit"
+      ]
     },
     {
       "file": "en/q-clothes.mp3",
@@ -1570,7 +1920,21 @@
           18.22
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-shirt",
+        "q-pants",
+        "q-dress",
+        "q-shoes",
+        "q-socks",
+        "q-hat",
+        "q-coat",
+        "q-scarf",
+        "q-gloves",
+        "q-glasses",
+        "q-bag",
+        "q-swimsuit"
+      ]
     },
     {
       "file": "en/toys.mp3",
@@ -1630,7 +1994,21 @@
           12.8
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "ball",
+        "teddy",
+        "doll",
+        "kite",
+        "balloon",
+        "slide",
+        "puzzle",
+        "drum",
+        "robot",
+        "yoyo",
+        "crayon",
+        "bubbles"
+      ]
     },
     {
       "file": "en/q-toys.mp3",
@@ -1690,7 +2068,21 @@
           18.48
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-ball",
+        "q-teddy",
+        "q-doll",
+        "q-kite",
+        "q-balloon",
+        "q-slide",
+        "q-puzzle",
+        "q-drum",
+        "q-robot",
+        "q-yoyo",
+        "q-crayon",
+        "q-bubbles"
+      ]
     },
     {
       "file": "en/vehicles.mp3",
@@ -1750,7 +2142,21 @@
           12.33
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "car",
+        "bus",
+        "truck",
+        "train",
+        "plane",
+        "boat",
+        "bike",
+        "motorbike",
+        "helicopter",
+        "rocket",
+        "ambulance",
+        "firetruck"
+      ]
     },
     {
       "file": "en/q-vehicles.mp3",
@@ -1810,7 +2216,21 @@
           18.76
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-car",
+        "q-bus",
+        "q-truck",
+        "q-train",
+        "q-plane",
+        "q-boat",
+        "q-bike",
+        "q-motorbike",
+        "q-helicopter",
+        "q-rocket",
+        "q-ambulance",
+        "q-firetruck"
+      ]
     },
     {
       "file": "en/house.mp3",
@@ -1870,7 +2290,21 @@
           12.2
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "house",
+        "door",
+        "window",
+        "bed",
+        "chair",
+        "sofa",
+        "light",
+        "tv",
+        "clock",
+        "bathtub",
+        "toilet",
+        "mirror"
+      ]
     },
     {
       "file": "en/q-house.mp3",
@@ -1930,7 +2364,21 @@
           18.16
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-house",
+        "q-door",
+        "q-window",
+        "q-bed",
+        "q-chair",
+        "q-sofa",
+        "q-light",
+        "q-tv",
+        "q-clock",
+        "q-bathtub",
+        "q-toilet",
+        "q-mirror"
+      ]
     },
     {
       "file": "en/things.mp3",
@@ -1990,7 +2438,21 @@
           12.26
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "cup",
+        "plate",
+        "spoon",
+        "bowl",
+        "bottle",
+        "toothbrush",
+        "soap",
+        "key",
+        "phone",
+        "book",
+        "umbrella",
+        "pencil"
+      ]
     },
     {
       "file": "en/q-things.mp3",
@@ -2050,7 +2512,21 @@
           17.48
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-cup",
+        "q-plate",
+        "q-spoon",
+        "q-bowl",
+        "q-bottle",
+        "q-toothbrush",
+        "q-soap",
+        "q-key",
+        "q-phone",
+        "q-book",
+        "q-umbrella",
+        "q-pencil"
+      ]
     },
     {
       "file": "en/nature.mp3",
@@ -2110,7 +2586,21 @@
           12.07
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "sun",
+        "moon",
+        "star",
+        "cloud",
+        "rain",
+        "snow",
+        "rainbow",
+        "tree",
+        "flower",
+        "leaf",
+        "mountain",
+        "sea"
+      ]
     },
     {
       "file": "en/q-nature.mp3",
@@ -2170,7 +2660,21 @@
           18.49
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-sun",
+        "q-moon",
+        "q-star",
+        "q-cloud",
+        "q-rain",
+        "q-snow",
+        "q-rainbow",
+        "q-tree",
+        "q-flower",
+        "q-leaf",
+        "q-mountain",
+        "q-sea"
+      ]
     },
     {
       "file": "en/actions.mp3",
@@ -2230,7 +2734,21 @@
           11.51
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "eat",
+        "sleep",
+        "run",
+        "walk",
+        "swim",
+        "dance",
+        "sing",
+        "clap",
+        "wave",
+        "climb",
+        "ride",
+        "kiss"
+      ]
     },
     {
       "file": "en/q-actions.mp3",
@@ -2290,7 +2808,21 @@
           17.15
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-eat",
+        "q-sleep",
+        "q-run",
+        "q-walk",
+        "q-swim",
+        "q-dance",
+        "q-sing",
+        "q-clap",
+        "q-wave",
+        "q-climb",
+        "q-ride",
+        "q-kiss"
+      ]
     },
     {
       "file": "en/feelings.mp3",
@@ -2350,7 +2882,21 @@
           12.58
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "happy",
+        "sad",
+        "angry",
+        "scared",
+        "surprised",
+        "sleepy",
+        "sick",
+        "silly",
+        "cold",
+        "hot",
+        "shy",
+        "tired"
+      ]
     },
     {
       "file": "en/q-feelings.mp3",
@@ -2410,7 +2956,21 @@
           16.84
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "q-happy",
+        "q-sad",
+        "q-angry",
+        "q-scared",
+        "q-surprised",
+        "q-sleepy",
+        "q-sick",
+        "q-silly",
+        "q-cold",
+        "q-hot",
+        "q-shy",
+        "q-tired"
+      ]
     },
     {
       "file": "en/topics.mp3",
@@ -2629,7 +3189,21 @@
           11.24
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "cow",
+        "pig",
+        "horse",
+        "sheep",
+        "goat",
+        "chicken",
+        "duck",
+        "dog",
+        "cat",
+        "rabbit",
+        "donkey",
+        "turkey"
+      ]
     },
     {
       "file": "vi/wild.mp3",
@@ -2689,7 +3263,21 @@
           12.05
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "lion",
+        "tiger",
+        "elephant",
+        "monkey",
+        "giraffe",
+        "zebra",
+        "bear",
+        "panda",
+        "hippo",
+        "kangaroo",
+        "fox",
+        "deer"
+      ]
     },
     {
       "file": "vi/sea.mp3",
@@ -2749,7 +3337,21 @@
           10.72
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "fish",
+        "whale",
+        "dolphin",
+        "shark",
+        "octopus",
+        "crab",
+        "turtle",
+        "shrimp",
+        "jellyfish",
+        "seal",
+        "squid",
+        "lobster"
+      ]
     },
     {
       "file": "vi/bugs.mp3",
@@ -2809,7 +3411,21 @@
           11.42
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "bee",
+        "butterfly",
+        "ant",
+        "ladybug",
+        "snail",
+        "spider",
+        "worm",
+        "caterpillar",
+        "beetle",
+        "cricket",
+        "frog",
+        "snake"
+      ]
     },
     {
       "file": "vi/fruits.mp3",
@@ -2869,7 +3485,21 @@
           11.64
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "apple",
+        "banana",
+        "orange",
+        "grapes",
+        "watermelon",
+        "strawberry",
+        "mango",
+        "pineapple",
+        "cherry",
+        "pear",
+        "lemon",
+        "coconut"
+      ]
     },
     {
       "file": "vi/veg.mp3",
@@ -2929,7 +3559,21 @@
           12.16
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "carrot",
+        "corn",
+        "tomato",
+        "potato",
+        "broccoli",
+        "cucumber",
+        "onion",
+        "garlic",
+        "mushroom",
+        "pepper",
+        "eggplant",
+        "pumpkin"
+      ]
     },
     {
       "file": "vi/food.mp3",
@@ -2989,7 +3633,21 @@
           11.36
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "rice",
+        "bread",
+        "egg",
+        "milk",
+        "water",
+        "cake",
+        "cookie",
+        "icecream",
+        "noodles",
+        "soup",
+        "cheese",
+        "juice"
+      ]
     },
     {
       "file": "vi/colors.mp3",
@@ -3049,7 +3707,21 @@
           12.47
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "c-red",
+        "c-blue",
+        "c-yellow",
+        "c-green",
+        "c-orange",
+        "c-purple",
+        "c-pink",
+        "c-brown",
+        "c-black",
+        "c-white",
+        "c-gray",
+        "c-gold"
+      ]
     },
     {
       "file": "vi/numbers.mp3",
@@ -3109,7 +3781,21 @@
           12.21
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "n-1",
+        "n-2",
+        "n-3",
+        "n-4",
+        "n-5",
+        "n-6",
+        "n-7",
+        "n-8",
+        "n-9",
+        "n-10",
+        "n-11",
+        "n-12"
+      ]
     },
     {
       "file": "vi/shapes.mp3",
@@ -3169,7 +3855,21 @@
           11.81
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "s-circle",
+        "s-square",
+        "s-triangle",
+        "s-rectangle",
+        "s-star",
+        "s-heart",
+        "s-oval",
+        "s-diamond",
+        "s-cross",
+        "s-arrow",
+        "s-pentagon",
+        "s-hexagon"
+      ]
     },
     {
       "file": "vi/body.mp3",
@@ -3229,7 +3929,21 @@
           11.66
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "eye",
+        "ear",
+        "nose",
+        "mouth",
+        "tooth",
+        "tongue",
+        "hand",
+        "finger",
+        "thumb",
+        "arm",
+        "leg",
+        "foot"
+      ]
     },
     {
       "file": "vi/people.mp3",
@@ -3289,7 +4003,21 @@
           11.63
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "mommy",
+        "daddy",
+        "baby",
+        "brother",
+        "sister",
+        "grandma",
+        "grandpa",
+        "family",
+        "firefighter",
+        "teacher",
+        "doctor",
+        "police"
+      ]
     },
     {
       "file": "vi/clothes.mp3",
@@ -3349,7 +4077,21 @@
           10.74
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "shirt",
+        "pants",
+        "dress",
+        "shoes",
+        "socks",
+        "hat",
+        "coat",
+        "scarf",
+        "gloves",
+        "glasses",
+        "bag",
+        "swimsuit"
+      ]
     },
     {
       "file": "vi/toys.mp3",
@@ -3409,7 +4151,21 @@
           11.54
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "ball",
+        "teddy",
+        "doll",
+        "kite",
+        "balloon",
+        "slide",
+        "puzzle",
+        "drum",
+        "robot",
+        "yoyo",
+        "crayon",
+        "bubbles"
+      ]
     },
     {
       "file": "vi/vehicles.mp3",
@@ -3469,7 +4225,21 @@
           11.15
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "car",
+        "bus",
+        "truck",
+        "train",
+        "plane",
+        "boat",
+        "bike",
+        "motorbike",
+        "helicopter",
+        "rocket",
+        "ambulance",
+        "firetruck"
+      ]
     },
     {
       "file": "vi/house.mp3",
@@ -3529,7 +4299,21 @@
           11.6
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "house",
+        "door",
+        "window",
+        "bed",
+        "chair",
+        "sofa",
+        "light",
+        "tv",
+        "clock",
+        "bathtub",
+        "toilet",
+        "mirror"
+      ]
     },
     {
       "file": "vi/things.mp3",
@@ -3589,7 +4373,21 @@
           10.72
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "cup",
+        "plate",
+        "spoon",
+        "bowl",
+        "bottle",
+        "toothbrush",
+        "soap",
+        "key",
+        "phone",
+        "book",
+        "umbrella",
+        "pencil"
+      ]
     },
     {
       "file": "vi/nature.mp3",
@@ -3649,7 +4447,21 @@
           10.96
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "sun",
+        "moon",
+        "star",
+        "cloud",
+        "rain",
+        "snow",
+        "rainbow",
+        "tree",
+        "flower",
+        "leaf",
+        "mountain",
+        "sea"
+      ]
     },
     {
       "file": "vi/feelings.mp3",
@@ -3709,7 +4521,21 @@
           9.82
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "happy",
+        "sad",
+        "angry",
+        "scared",
+        "surprised",
+        "sleepy",
+        "sick",
+        "silly",
+        "cold",
+        "hot",
+        "shy",
+        "tired"
+      ]
     },
     {
       "file": "vi/actions.mp3",
@@ -3769,7 +4595,21 @@
           9.49
         ]
       ],
-      "cut": "silence"
+      "cut": "silence",
+      "ids": [
+        "eat",
+        "sleep",
+        "run",
+        "walk",
+        "swim",
+        "dance",
+        "sing",
+        "clap",
+        "wave",
+        "climb",
+        "ride",
+        "kiss"
+      ]
     }
   ]
 }

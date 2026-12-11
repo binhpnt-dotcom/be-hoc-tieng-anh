@@ -1,8 +1,9 @@
 """Tải hình emoji 3D (Microsoft Fluent Emoji, giấy phép MIT) cho mọi từ trong app/data/words.json.
 
-Cách chạy:  python -I tools/fetch_emoji.py <thư mục tải tạm> <thư mục app>
+Cách chạy:  python tools/fetch_emoji.py <thư mục tải tạm> <thư mục app> [--lai]
 - Tải PNG gốc 256x256 qua jsDelivr (bản sao của GitHub) vào thư mục tải tạm.
 - Chuyển sang WebP (nhẹ hơn) và lưu vào <app>/img/e/<id>.webp.
+- Chỉ tải hình còn thiếu; --lai thì tải và chuyển lại tất cả.
 - In ra danh sách từ không tìm thấy hình để chọn hình khác.
 """
 import json
@@ -57,6 +58,9 @@ def main():
             if "fluent" in w:
                 items[w["id"]] = w["fluent"]
     items.update(data.get("ui", {}))
+    # Hình đã có thì giữ nguyên (mã hóa lại sẽ đổi file, iPhone phải tải lại cả bộ). Thêm --lai để làm lại hết.
+    if "--lai" not in sys.argv:
+        items = {k: f for k, f in items.items() if not (out_dir / f"{k}.webp").exists()}
 
     with ThreadPoolExecutor(max_workers=8) as ex:
         results = list(ex.map(lambda it: fetch(it, dl_dir), items.items()))

@@ -1,1322 +1,1544 @@
 [
  {
-  "file": "en/farm.mp3",
+  "file": "en/farm-2.mp3",
   "lang": "en",
   "kind": "word",
   "topic": "farm",
-  "lines": [
-   "Cow.",
-   "Pig.",
-   "Horse.",
-   "Sheep.",
-   "Goat.",
-   "Chicken.",
-   "Duck.",
-   "Dog.",
-   "Cat.",
-   "Rabbit.",
-   "Donkey.",
-   "Turkey."
-  ],
-  "prompt": "Cow.\nPig.\nHorse.\nSheep.\nGoat.\nChicken.\nDuck.\nDog.\nCat.\nRabbit.\nDonkey.\nTurkey."
- },
- {
-  "file": "en/q-farm.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "farm",
-  "lines": [
-   "Where is the cow?",
-   "Where is the pig?",
-   "Where is the horse?",
-   "Where is the sheep?",
-   "Where is the goat?",
-   "Where is the chicken?",
-   "Where is the duck?",
-   "Where is the dog?",
-   "Where is the cat?",
-   "Where is the rabbit?",
-   "Where is the donkey?",
-   "Where is the turkey?"
-  ],
-  "prompt": "Where is the cow?\nWhere is the pig?\nWhere is the horse?\nWhere is the sheep?\nWhere is the goat?\nWhere is the chicken?\nWhere is the duck?\nWhere is the dog?\nWhere is the cat?\nWhere is the rabbit?\nWhere is the donkey?\nWhere is the turkey?"
- },
- {
-  "file": "en/wild.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "wild",
-  "lines": [
-   "Lion.",
-   "Tiger.",
-   "Elephant.",
-   "Monkey.",
-   "Giraffe.",
-   "Zebra.",
-   "Bear.",
-   "Panda.",
-   "Hippo.",
-   "Kangaroo.",
-   "Fox.",
-   "Deer."
-  ],
-  "prompt": "Lion.\nTiger.\nElephant.\nMonkey.\nGiraffe.\nZebra.\nBear.\nPanda.\nHippo.\nKangaroo.\nFox.\nDeer."
- },
- {
-  "file": "en/q-wild.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "wild",
-  "lines": [
-   "Where is the lion?",
-   "Where is the tiger?",
-   "Where is the elephant?",
-   "Where is the monkey?",
-   "Where is the giraffe?",
-   "Where is the zebra?",
-   "Where is the bear?",
-   "Where is the panda?",
-   "Where is the hippo?",
-   "Where is the kangaroo?",
-   "Where is the fox?",
-   "Where is the deer?"
-  ],
-  "prompt": "Where is the lion?\nWhere is the tiger?\nWhere is the elephant?\nWhere is the monkey?\nWhere is the giraffe?\nWhere is the zebra?\nWhere is the bear?\nWhere is the panda?\nWhere is the hippo?\nWhere is the kangaroo?\nWhere is the fox?\nWhere is the deer?"
- },
- {
-  "file": "en/sea.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "sea",
-  "lines": [
-   "Fish.",
-   "Whale.",
-   "Dolphin.",
-   "Shark.",
-   "Octopus.",
-   "Crab.",
-   "Turtle.",
-   "Shrimp.",
-   "Jellyfish.",
-   "Seal.",
-   "Squid.",
-   "Lobster."
-  ],
-  "prompt": "Fish.\nWhale.\nDolphin.\nShark.\nOctopus.\nCrab.\nTurtle.\nShrimp.\nJellyfish.\nSeal.\nSquid.\nLobster."
- },
- {
-  "file": "en/q-sea.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "sea",
-  "lines": [
-   "Where is the fish?",
-   "Where is the whale?",
-   "Where is the dolphin?",
-   "Where is the shark?",
-   "Where is the octopus?",
-   "Where is the crab?",
-   "Where is the turtle?",
-   "Where is the shrimp?",
-   "Where is the jellyfish?",
-   "Where is the seal?",
-   "Where is the squid?",
-   "Where is the lobster?"
-  ],
-  "prompt": "Where is the fish?\nWhere is the whale?\nWhere is the dolphin?\nWhere is the shark?\nWhere is the octopus?\nWhere is the crab?\nWhere is the turtle?\nWhere is the shrimp?\nWhere is the jellyfish?\nWhere is the seal?\nWhere is the squid?\nWhere is the lobster?"
- },
- {
-  "file": "en/bugs.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "bugs",
-  "lines": [
-   "Bee.",
-   "Butterfly.",
-   "Ant.",
-   "Ladybug.",
-   "Snail.",
-   "Spider.",
-   "Worm.",
-   "Caterpillar.",
-   "Beetle.",
-   "Cricket.",
-   "Frog.",
-   "Snake."
-  ],
-  "prompt": "Bee.\nButterfly.\nAnt.\nLadybug.\nSnail.\nSpider.\nWorm.\nCaterpillar.\nBeetle.\nCricket.\nFrog.\nSnake."
- },
- {
-  "file": "en/q-bugs.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "bugs",
-  "lines": [
-   "Where is the bee?",
-   "Where is the butterfly?",
-   "Where is the ant?",
-   "Where is the ladybug?",
-   "Where is the snail?",
-   "Where is the spider?",
-   "Where is the worm?",
-   "Where is the caterpillar?",
-   "Where is the beetle?",
-   "Where is the cricket?",
-   "Where is the frog?",
-   "Where is the snake?"
-  ],
-  "prompt": "Where is the bee?\nWhere is the butterfly?\nWhere is the ant?\nWhere is the ladybug?\nWhere is the snail?\nWhere is the spider?\nWhere is the worm?\nWhere is the caterpillar?\nWhere is the beetle?\nWhere is the cricket?\nWhere is the frog?\nWhere is the snake?"
- },
- {
-  "file": "en/fruits.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "fruits",
-  "lines": [
-   "Apple.",
-   "Banana.",
-   "Orange.",
-   "Grapes.",
-   "Watermelon.",
-   "Strawberry.",
-   "Mango.",
-   "Pineapple.",
-   "Cherry.",
-   "Pear.",
-   "Lemon.",
-   "Coconut."
-  ],
-  "prompt": "Apple.\nBanana.\nOrange.\nGrapes.\nWatermelon.\nStrawberry.\nMango.\nPineapple.\nCherry.\nPear.\nLemon.\nCoconut."
- },
- {
-  "file": "en/q-fruits.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "fruits",
-  "lines": [
-   "Where is the apple?",
-   "Where is the banana?",
-   "Where is the orange?",
-   "Where are the grapes?",
-   "Where is the watermelon?",
-   "Where is the strawberry?",
-   "Where is the mango?",
-   "Where is the pineapple?",
-   "Where is the cherry?",
-   "Where is the pear?",
-   "Where is the lemon?",
-   "Where is the coconut?"
-  ],
-  "prompt": "Where is the apple?\nWhere is the banana?\nWhere is the orange?\nWhere are the grapes?\nWhere is the watermelon?\nWhere is the strawberry?\nWhere is the mango?\nWhere is the pineapple?\nWhere is the cherry?\nWhere is the pear?\nWhere is the lemon?\nWhere is the coconut?"
- },
- {
-  "file": "en/veg.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "veg",
-  "lines": [
-   "Carrot.",
-   "Corn.",
-   "Tomato.",
-   "Potato.",
-   "Broccoli.",
-   "Cucumber.",
-   "Onion.",
-   "Garlic.",
-   "Mushroom.",
-   "Pepper.",
-   "Eggplant.",
-   "Pumpkin."
-  ],
-  "prompt": "Carrot.\nCorn.\nTomato.\nPotato.\nBroccoli.\nCucumber.\nOnion.\nGarlic.\nMushroom.\nPepper.\nEggplant.\nPumpkin."
- },
- {
-  "file": "en/q-veg.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "veg",
-  "lines": [
-   "Where is the carrot?",
-   "Where is the corn?",
-   "Where is the tomato?",
-   "Where is the potato?",
-   "Where is the broccoli?",
-   "Where is the cucumber?",
-   "Where is the onion?",
-   "Where is the garlic?",
-   "Where is the mushroom?",
-   "Where is the pepper?",
-   "Where is the eggplant?",
-   "Where is the pumpkin?"
-  ],
-  "prompt": "Where is the carrot?\nWhere is the corn?\nWhere is the tomato?\nWhere is the potato?\nWhere is the broccoli?\nWhere is the cucumber?\nWhere is the onion?\nWhere is the garlic?\nWhere is the mushroom?\nWhere is the pepper?\nWhere is the eggplant?\nWhere is the pumpkin?"
- },
- {
-  "file": "en/food.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "food",
-  "lines": [
-   "Rice.",
-   "Bread.",
-   "Egg.",
-   "Milk.",
-   "Water.",
-   "Cake.",
-   "Cookie.",
-   "Ice cream.",
-   "Noodles.",
-   "Soup.",
-   "Cheese.",
-   "Juice."
-  ],
-  "prompt": "Rice.\nBread.\nEgg.\nMilk.\nWater.\nCake.\nCookie.\nIce cream.\nNoodles.\nSoup.\nCheese.\nJuice."
- },
- {
-  "file": "en/q-food.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "food",
-  "lines": [
-   "Where is the rice?",
-   "Where is the bread?",
-   "Where is the egg?",
-   "Where is the milk?",
-   "Where is the water?",
-   "Where is the cake?",
-   "Where is the cookie?",
-   "Where is the ice cream?",
-   "Where are the noodles?",
-   "Where is the soup?",
-   "Where is the cheese?",
-   "Where is the juice?"
-  ],
-  "prompt": "Where is the rice?\nWhere is the bread?\nWhere is the egg?\nWhere is the milk?\nWhere is the water?\nWhere is the cake?\nWhere is the cookie?\nWhere is the ice cream?\nWhere are the noodles?\nWhere is the soup?\nWhere is the cheese?\nWhere is the juice?"
- },
- {
-  "file": "en/colors.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "colors",
-  "lines": [
-   "Red.",
-   "Blue.",
-   "Yellow.",
-   "Green.",
-   "Orange.",
-   "Purple.",
-   "Pink.",
-   "Brown.",
-   "Black.",
-   "White.",
-   "Gray.",
-   "Gold."
-  ],
-  "prompt": "Red.\nBlue.\nYellow.\nGreen.\nOrange.\nPurple.\nPink.\nBrown.\nBlack.\nWhite.\nGray.\nGold."
- },
- {
-  "file": "en/q-colors.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "colors",
-  "lines": [
-   "Which one is red?",
-   "Which one is blue?",
-   "Which one is yellow?",
-   "Which one is green?",
-   "Which one is orange?",
-   "Which one is purple?",
-   "Which one is pink?",
-   "Which one is brown?",
-   "Which one is black?",
-   "Which one is white?",
-   "Which one is gray?",
-   "Which one is gold?"
-  ],
-  "prompt": "Which one is red?\nWhich one is blue?\nWhich one is yellow?\nWhich one is green?\nWhich one is orange?\nWhich one is purple?\nWhich one is pink?\nWhich one is brown?\nWhich one is black?\nWhich one is white?\nWhich one is gray?\nWhich one is gold?"
- },
- {
-  "file": "en/numbers.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "numbers",
-  "lines": [
-   "One.",
-   "Two.",
-   "Three.",
-   "Four.",
-   "Five.",
-   "Six.",
-   "Seven.",
-   "Eight.",
-   "Nine.",
-   "Ten.",
-   "Eleven.",
-   "Twelve."
-  ],
-  "prompt": "One.\nTwo.\nThree.\nFour.\nFive.\nSix.\nSeven.\nEight.\nNine.\nTen.\nEleven.\nTwelve."
- },
- {
-  "file": "en/q-numbers.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "numbers",
-  "lines": [
-   "Which one is one?",
-   "Which one is two?",
-   "Which one is three?",
-   "Which one is four?",
-   "Which one is five?",
-   "Which one is six?",
-   "Which one is seven?",
-   "Which one is eight?",
-   "Which one is nine?",
-   "Which one is ten?",
-   "Which one is eleven?",
-   "Which one is twelve?"
-  ],
-  "prompt": "Which one is one?\nWhich one is two?\nWhich one is three?\nWhich one is four?\nWhich one is five?\nWhich one is six?\nWhich one is seven?\nWhich one is eight?\nWhich one is nine?\nWhich one is ten?\nWhich one is eleven?\nWhich one is twelve?"
- },
- {
-  "file": "en/shapes.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "shapes",
-  "lines": [
-   "Circle.",
-   "Square.",
-   "Triangle.",
-   "Rectangle.",
-   "Star.",
-   "Heart.",
-   "Oval.",
-   "Diamond.",
-   "Cross.",
-   "Arrow.",
-   "Pentagon.",
-   "Hexagon."
-  ],
-  "prompt": "Circle.\nSquare.\nTriangle.\nRectangle.\nStar.\nHeart.\nOval.\nDiamond.\nCross.\nArrow.\nPentagon.\nHexagon."
- },
- {
-  "file": "en/q-shapes.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "shapes",
-  "lines": [
-   "Where is the circle?",
-   "Where is the square?",
-   "Where is the triangle?",
-   "Where is the rectangle?",
-   "Where is the star?",
-   "Where is the heart?",
-   "Where is the oval?",
-   "Where is the diamond?",
-   "Where is the cross?",
-   "Where is the arrow?",
-   "Where is the pentagon?",
-   "Where is the hexagon?"
-  ],
-  "prompt": "Where is the circle?\nWhere is the square?\nWhere is the triangle?\nWhere is the rectangle?\nWhere is the star?\nWhere is the heart?\nWhere is the oval?\nWhere is the diamond?\nWhere is the cross?\nWhere is the arrow?\nWhere is the pentagon?\nWhere is the hexagon?"
- },
- {
-  "file": "en/body.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "body",
-  "lines": [
-   "Eye.",
-   "Ear.",
-   "Nose.",
-   "Mouth.",
-   "Tooth.",
-   "Tongue.",
-   "Hand.",
-   "Finger.",
-   "Thumb.",
-   "Arm.",
-   "Leg.",
-   "Foot."
-  ],
-  "prompt": "Eye.\nEar.\nNose.\nMouth.\nTooth.\nTongue.\nHand.\nFinger.\nThumb.\nArm.\nLeg.\nFoot."
- },
- {
-  "file": "en/q-body.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "body",
-  "lines": [
-   "Where is the eye?",
-   "Where is the ear?",
-   "Where is the nose?",
-   "Where is the mouth?",
-   "Where is the tooth?",
-   "Where is the tongue?",
-   "Where is the hand?",
-   "Where is the finger?",
-   "Where is the thumb?",
-   "Where is the arm?",
-   "Where is the leg?",
-   "Where is the foot?"
-  ],
-  "prompt": "Where is the eye?\nWhere is the ear?\nWhere is the nose?\nWhere is the mouth?\nWhere is the tooth?\nWhere is the tongue?\nWhere is the hand?\nWhere is the finger?\nWhere is the thumb?\nWhere is the arm?\nWhere is the leg?\nWhere is the foot?"
- },
- {
-  "file": "en/people.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "people",
-  "lines": [
-   "Mommy.",
-   "Daddy.",
-   "Baby.",
-   "Brother.",
-   "Sister.",
-   "Grandma.",
-   "Grandpa.",
-   "Family.",
-   "Firefighter.",
-   "Teacher.",
-   "Doctor.",
-   "Police officer."
-  ],
-  "prompt": "Mommy.\nDaddy.\nBaby.\nBrother.\nSister.\nGrandma.\nGrandpa.\nFamily.\nFirefighter.\nTeacher.\nDoctor.\nPolice officer."
- },
- {
-  "file": "en/q-people.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "people",
-  "lines": [
-   "Where is mommy?",
-   "Where is daddy?",
-   "Where is the baby?",
-   "Where is brother?",
-   "Where is sister?",
-   "Where is grandma?",
-   "Where is grandpa?",
-   "Where is the family?",
-   "Where is the firefighter?",
-   "Where is the teacher?",
-   "Where is the doctor?",
-   "Where is the police officer?"
-  ],
-  "prompt": "Where is mommy?\nWhere is daddy?\nWhere is the baby?\nWhere is brother?\nWhere is sister?\nWhere is grandma?\nWhere is grandpa?\nWhere is the family?\nWhere is the firefighter?\nWhere is the teacher?\nWhere is the doctor?\nWhere is the police officer?"
- },
- {
-  "file": "en/clothes.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "clothes",
-  "lines": [
-   "Shirt.",
-   "Pants.",
-   "Dress.",
-   "Shoes.",
-   "Socks.",
-   "Hat.",
-   "Coat.",
-   "Scarf.",
-   "Gloves.",
-   "Glasses.",
-   "Bag.",
-   "Swimsuit."
-  ],
-  "prompt": "Shirt.\nPants.\nDress.\nShoes.\nSocks.\nHat.\nCoat.\nScarf.\nGloves.\nGlasses.\nBag.\nSwimsuit."
- },
- {
-  "file": "en/q-clothes.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "clothes",
-  "lines": [
-   "Where is the shirt?",
-   "Where are the pants?",
-   "Where is the dress?",
-   "Where are the shoes?",
-   "Where are the socks?",
-   "Where is the hat?",
-   "Where is the coat?",
-   "Where is the scarf?",
-   "Where are the gloves?",
-   "Where are the glasses?",
-   "Where is the bag?",
-   "Where is the swimsuit?"
-  ],
-  "prompt": "Where is the shirt?\nWhere are the pants?\nWhere is the dress?\nWhere are the shoes?\nWhere are the socks?\nWhere is the hat?\nWhere is the coat?\nWhere is the scarf?\nWhere are the gloves?\nWhere are the glasses?\nWhere is the bag?\nWhere is the swimsuit?"
- },
- {
-  "file": "en/toys.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "toys",
-  "lines": [
-   "Ball.",
-   "Teddy bear.",
-   "Doll.",
-   "Kite.",
-   "Balloon.",
-   "Slide.",
-   "Puzzle.",
-   "Drum.",
-   "Robot.",
-   "Yo-yo.",
-   "Crayon.",
-   "Bubbles."
-  ],
-  "prompt": "Ball.\nTeddy bear.\nDoll.\nKite.\nBalloon.\nSlide.\nPuzzle.\nDrum.\nRobot.\nYo-yo.\nCrayon.\nBubbles."
- },
- {
-  "file": "en/q-toys.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "toys",
-  "lines": [
-   "Where is the ball?",
-   "Where is the teddy bear?",
-   "Where is the doll?",
-   "Where is the kite?",
-   "Where is the balloon?",
-   "Where is the slide?",
-   "Where is the puzzle?",
-   "Where is the drum?",
-   "Where is the robot?",
-   "Where is the yo-yo?",
-   "Where is the crayon?",
-   "Where are the bubbles?"
-  ],
-  "prompt": "Where is the ball?\nWhere is the teddy bear?\nWhere is the doll?\nWhere is the kite?\nWhere is the balloon?\nWhere is the slide?\nWhere is the puzzle?\nWhere is the drum?\nWhere is the robot?\nWhere is the yo-yo?\nWhere is the crayon?\nWhere are the bubbles?"
- },
- {
-  "file": "en/vehicles.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "vehicles",
-  "lines": [
-   "Car.",
-   "Bus.",
-   "Truck.",
-   "Train.",
-   "Plane.",
-   "Boat.",
-   "Bike.",
-   "Motorbike.",
-   "Helicopter.",
-   "Rocket.",
-   "Ambulance.",
-   "Fire truck."
-  ],
-  "prompt": "Car.\nBus.\nTruck.\nTrain.\nPlane.\nBoat.\nBike.\nMotorbike.\nHelicopter.\nRocket.\nAmbulance.\nFire truck."
- },
- {
-  "file": "en/q-vehicles.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "vehicles",
-  "lines": [
-   "Where is the car?",
-   "Where is the bus?",
-   "Where is the truck?",
-   "Where is the train?",
-   "Where is the plane?",
-   "Where is the boat?",
-   "Where is the bike?",
-   "Where is the motorbike?",
-   "Where is the helicopter?",
-   "Where is the rocket?",
-   "Where is the ambulance?",
-   "Where is the fire truck?"
-  ],
-  "prompt": "Where is the car?\nWhere is the bus?\nWhere is the truck?\nWhere is the train?\nWhere is the plane?\nWhere is the boat?\nWhere is the bike?\nWhere is the motorbike?\nWhere is the helicopter?\nWhere is the rocket?\nWhere is the ambulance?\nWhere is the fire truck?"
- },
- {
-  "file": "en/house.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "house",
-  "lines": [
-   "House.",
-   "Door.",
-   "Window.",
-   "Bed.",
-   "Chair.",
-   "Sofa.",
-   "Light.",
-   "TV.",
-   "Clock.",
-   "Bathtub.",
-   "Toilet.",
-   "Mirror."
-  ],
-  "prompt": "House.\nDoor.\nWindow.\nBed.\nChair.\nSofa.\nLight.\nTV.\nClock.\nBathtub.\nToilet.\nMirror."
- },
- {
-  "file": "en/q-house.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "house",
-  "lines": [
-   "Where is the house?",
-   "Where is the door?",
-   "Where is the window?",
-   "Where is the bed?",
-   "Where is the chair?",
-   "Where is the sofa?",
-   "Where is the light?",
-   "Where is the TV?",
-   "Where is the clock?",
-   "Where is the bathtub?",
-   "Where is the toilet?",
-   "Where is the mirror?"
-  ],
-  "prompt": "Where is the house?\nWhere is the door?\nWhere is the window?\nWhere is the bed?\nWhere is the chair?\nWhere is the sofa?\nWhere is the light?\nWhere is the TV?\nWhere is the clock?\nWhere is the bathtub?\nWhere is the toilet?\nWhere is the mirror?"
- },
- {
-  "file": "en/things.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "things",
-  "lines": [
-   "Cup.",
-   "Plate.",
-   "Spoon.",
-   "Bowl.",
-   "Bottle.",
-   "Toothbrush.",
-   "Soap.",
-   "Key.",
-   "Phone.",
-   "Book.",
-   "Umbrella.",
-   "Pencil."
-  ],
-  "prompt": "Cup.\nPlate.\nSpoon.\nBowl.\nBottle.\nToothbrush.\nSoap.\nKey.\nPhone.\nBook.\nUmbrella.\nPencil."
- },
- {
-  "file": "en/q-things.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "things",
-  "lines": [
-   "Where is the cup?",
-   "Where is the plate?",
-   "Where is the spoon?",
-   "Where is the bowl?",
-   "Where is the bottle?",
-   "Where is the toothbrush?",
-   "Where is the soap?",
-   "Where is the key?",
-   "Where is the phone?",
-   "Where is the book?",
-   "Where is the umbrella?",
-   "Where is the pencil?"
-  ],
-  "prompt": "Where is the cup?\nWhere is the plate?\nWhere is the spoon?\nWhere is the bowl?\nWhere is the bottle?\nWhere is the toothbrush?\nWhere is the soap?\nWhere is the key?\nWhere is the phone?\nWhere is the book?\nWhere is the umbrella?\nWhere is the pencil?"
- },
- {
-  "file": "en/nature.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "nature",
-  "lines": [
-   "Sun.",
-   "Moon.",
-   "Star.",
-   "Cloud.",
-   "Rain.",
-   "Snow.",
-   "Rainbow.",
-   "Tree.",
-   "Flower.",
-   "Leaf.",
-   "Mountain.",
-   "Sea."
-  ],
-  "prompt": "Sun.\nMoon.\nStar.\nCloud.\nRain.\nSnow.\nRainbow.\nTree.\nFlower.\nLeaf.\nMountain.\nSea."
- },
- {
-  "file": "en/q-nature.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "nature",
-  "lines": [
-   "Where is the sun?",
-   "Where is the moon?",
-   "Where is the star?",
-   "Where is the cloud?",
-   "Where is the rain?",
-   "Where is the snow?",
-   "Where is the rainbow?",
-   "Where is the tree?",
-   "Where is the flower?",
-   "Where is the leaf?",
-   "Where is the mountain?",
-   "Where is the sea?"
-  ],
-  "prompt": "Where is the sun?\nWhere is the moon?\nWhere is the star?\nWhere is the cloud?\nWhere is the rain?\nWhere is the snow?\nWhere is the rainbow?\nWhere is the tree?\nWhere is the flower?\nWhere is the leaf?\nWhere is the mountain?\nWhere is the sea?"
- },
- {
-  "file": "en/actions.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "actions",
-  "lines": [
-   "Eat.",
-   "Sleep.",
-   "Run.",
-   "Walk.",
-   "Swim.",
-   "Dance.",
-   "Sing.",
-   "Clap.",
-   "Wave.",
-   "Climb.",
-   "Ride a bike.",
-   "Kiss."
-  ],
-  "prompt": "Eat.\nSleep.\nRun.\nWalk.\nSwim.\nDance.\nSing.\nClap.\nWave.\nClimb.\nRide a bike.\nKiss."
- },
- {
-  "file": "en/q-actions.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "actions",
-  "lines": [
-   "Who is eating?",
-   "Who is sleeping?",
-   "Who is running?",
-   "Who is walking?",
-   "Who is swimming?",
-   "Who is dancing?",
-   "Who is singing?",
-   "Who is clapping?",
-   "Who is waving?",
-   "Who is climbing?",
-   "Who is riding a bike?",
-   "Who is kissing?"
-  ],
-  "prompt": "Who is eating?\nWho is sleeping?\nWho is running?\nWho is walking?\nWho is swimming?\nWho is dancing?\nWho is singing?\nWho is clapping?\nWho is waving?\nWho is climbing?\nWho is riding a bike?\nWho is kissing?"
- },
- {
-  "file": "en/feelings.mp3",
-  "lang": "en",
-  "kind": "word",
-  "topic": "feelings",
-  "lines": [
-   "Happy.",
-   "Sad.",
-   "Angry.",
-   "Scared.",
-   "Surprised.",
-   "Sleepy.",
-   "Sick.",
-   "Silly.",
-   "Cold.",
-   "Hot.",
-   "Shy.",
-   "Tired."
-  ],
-  "prompt": "Happy.\nSad.\nAngry.\nScared.\nSurprised.\nSleepy.\nSick.\nSilly.\nCold.\nHot.\nShy.\nTired."
- },
- {
-  "file": "en/q-feelings.mp3",
-  "lang": "en",
-  "kind": "q",
-  "topic": "feelings",
-  "lines": [
-   "Who is happy?",
-   "Who is sad?",
-   "Who is angry?",
-   "Who is scared?",
-   "Who is surprised?",
-   "Who is sleepy?",
-   "Who is sick?",
-   "Who is silly?",
-   "Who is cold?",
-   "Who is hot?",
-   "Who is shy?",
-   "Who is tired?"
-  ],
-  "prompt": "Who is happy?\nWho is sad?\nWho is angry?\nWho is scared?\nWho is surprised?\nWho is sleepy?\nWho is sick?\nWho is silly?\nWho is cold?\nWho is hot?\nWho is shy?\nWho is tired?"
- },
- {
-  "file": "en/topics.mp3",
-  "lang": "en",
-  "kind": "topic",
-  "lines": [
-   "Farm animals.",
-   "Wild animals.",
-   "Sea animals.",
-   "Little creatures.",
-   "Fruits.",
-   "Vegetables.",
-   "Food and drinks.",
-   "Colors.",
-   "Numbers.",
-   "Shapes.",
-   "My body.",
-   "Family and people.",
-   "Clothes.",
-   "Toys.",
-   "Vehicles.",
-   "My house.",
-   "Everyday things.",
-   "Nature and weather.",
-   "Actions.",
-   "Feelings."
-  ],
-  "prompt": "Farm animals.\nWild animals.\nSea animals.\nLittle creatures.\nFruits.\nVegetables.\nFood and drinks.\nColors.\nNumbers.\nShapes.\nMy body.\nFamily and people.\nClothes.\nToys.\nVehicles.\nMy house.\nEveryday things.\nNature and weather.\nActions.\nFeelings."
- },
- {
-  "file": "en/phrases.mp3",
-  "lang": "en",
-  "kind": "phrase",
   "ids": [
-   "p-hello",
-   "p-play",
-   "p-find",
-   "p-match",
-   "p-great",
-   "p-welldone",
-   "p-awesome",
-   "p-yay",
-   "p-sticker",
-   "p-rest",
-   "p-test"
+   "rooster",
+   "chick",
+   "goose",
+   "buffalo",
+   "llama",
+   "mouse",
+   "hamster",
+   "parrot"
   ],
   "lines": [
-   "Hello! Let’s play!",
-   "Let’s play!",
-   "Let’s find it!",
-   "Let’s match!",
-   "Great job!",
-   "Well done!",
-   "Awesome!",
-   "Yay! You did it!",
-   "You got a sticker!",
-   "Time to rest! Bye bye!",
-   "Hello! Let’s learn English!"
+   "Rooster.",
+   "Chick.",
+   "Goose.",
+   "Buffalo.",
+   "Llama.",
+   "Mouse.",
+   "Hamster.",
+   "Parrot."
   ],
-  "prompt": "Hello! Let’s play!\nLet’s play!\nLet’s find it!\nLet’s match!\nGreat job!\nWell done!\nAwesome!\nYay! You did it!\nYou got a sticker!\nTime to rest! Bye bye!\nHello! Let’s learn English!"
+  "prompt": "Rooster.\nChick.\nGoose.\nBuffalo.\nLlama.\nMouse.\nHamster.\nParrot."
  },
  {
-  "file": "vi/farm.mp3",
+  "file": "en/q-farm-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "farm",
+  "ids": [
+   "q-rooster",
+   "q-chick",
+   "q-goose",
+   "q-buffalo",
+   "q-llama",
+   "q-mouse",
+   "q-hamster",
+   "q-parrot"
+  ],
+  "lines": [
+   "Where is the rooster?",
+   "Where is the chick?",
+   "Where is the goose?",
+   "Where is the buffalo?",
+   "Where is the llama?",
+   "Where is the mouse?",
+   "Where is the hamster?",
+   "Where is the parrot?"
+  ],
+  "prompt": "Where is the rooster?\nWhere is the chick?\nWhere is the goose?\nWhere is the buffalo?\nWhere is the llama?\nWhere is the mouse?\nWhere is the hamster?\nWhere is the parrot?"
+ },
+ {
+  "file": "en/wild-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "wild",
+  "ids": [
+   "rhino",
+   "camel",
+   "koala",
+   "gorilla",
+   "crocodile",
+   "owl",
+   "squirrel",
+   "polarbear"
+  ],
+  "lines": [
+   "Rhino.",
+   "Camel.",
+   "Koala.",
+   "Gorilla.",
+   "Crocodile.",
+   "Owl.",
+   "Squirrel.",
+   "Polar bear."
+  ],
+  "prompt": "Rhino.\nCamel.\nKoala.\nGorilla.\nCrocodile.\nOwl.\nSquirrel.\nPolar bear."
+ },
+ {
+  "file": "en/q-wild-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "wild",
+  "ids": [
+   "q-rhino",
+   "q-camel",
+   "q-koala",
+   "q-gorilla",
+   "q-crocodile",
+   "q-owl",
+   "q-squirrel",
+   "q-polarbear"
+  ],
+  "lines": [
+   "Where is the rhino?",
+   "Where is the camel?",
+   "Where is the koala?",
+   "Where is the gorilla?",
+   "Where is the crocodile?",
+   "Where is the owl?",
+   "Where is the squirrel?",
+   "Where is the polar bear?"
+  ],
+  "prompt": "Where is the rhino?\nWhere is the camel?\nWhere is the koala?\nWhere is the gorilla?\nWhere is the crocodile?\nWhere is the owl?\nWhere is the squirrel?\nWhere is the polar bear?"
+ },
+ {
+  "file": "en/sea-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "sea",
+  "ids": [
+   "penguin",
+   "pufferfish",
+   "shell",
+   "coral",
+   "oyster",
+   "otter"
+  ],
+  "lines": [
+   "Penguin.",
+   "Pufferfish.",
+   "Shell.",
+   "Coral.",
+   "Oyster.",
+   "Otter."
+  ],
+  "prompt": "Penguin.\nPufferfish.\nShell.\nCoral.\nOyster.\nOtter."
+ },
+ {
+  "file": "en/q-sea-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "sea",
+  "ids": [
+   "q-penguin",
+   "q-pufferfish",
+   "q-shell",
+   "q-coral",
+   "q-oyster",
+   "q-otter"
+  ],
+  "lines": [
+   "Where is the penguin?",
+   "Where is the pufferfish?",
+   "Where is the shell?",
+   "Where is the coral?",
+   "Where is the oyster?",
+   "Where is the otter?"
+  ],
+  "prompt": "Where is the penguin?\nWhere is the pufferfish?\nWhere is the shell?\nWhere is the coral?\nWhere is the oyster?\nWhere is the otter?"
+ },
+ {
+  "file": "en/bugs-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "bugs",
+  "ids": [
+   "fly",
+   "mosquito",
+   "lizard",
+   "scorpion",
+   "hedgehog",
+   "cockroach",
+   "bat",
+   "germ"
+  ],
+  "lines": [
+   "Fly.",
+   "Mosquito.",
+   "Lizard.",
+   "Scorpion.",
+   "Hedgehog.",
+   "Cockroach.",
+   "Bat.",
+   "Germ."
+  ],
+  "prompt": "Fly.\nMosquito.\nLizard.\nScorpion.\nHedgehog.\nCockroach.\nBat.\nGerm."
+ },
+ {
+  "file": "en/q-bugs-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "bugs",
+  "ids": [
+   "q-fly",
+   "q-mosquito",
+   "q-lizard",
+   "q-scorpion",
+   "q-hedgehog",
+   "q-cockroach",
+   "q-bat",
+   "q-germ"
+  ],
+  "lines": [
+   "Where is the fly?",
+   "Where is the mosquito?",
+   "Where is the lizard?",
+   "Where is the scorpion?",
+   "Where is the hedgehog?",
+   "Where is the cockroach?",
+   "Where is the bat?",
+   "Where is the germ?"
+  ],
+  "prompt": "Where is the fly?\nWhere is the mosquito?\nWhere is the lizard?\nWhere is the scorpion?\nWhere is the hedgehog?\nWhere is the cockroach?\nWhere is the bat?\nWhere is the germ?"
+ },
+ {
+  "file": "en/fruits-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "fruits",
+  "ids": [
+   "peach",
+   "kiwi",
+   "melon",
+   "blueberries",
+   "avocado",
+   "greenapple",
+   "olive"
+  ],
+  "lines": [
+   "Peach.",
+   "Kiwi.",
+   "Melon.",
+   "Blueberries.",
+   "Avocado.",
+   "Green apple.",
+   "Olive."
+  ],
+  "prompt": "Peach.\nKiwi.\nMelon.\nBlueberries.\nAvocado.\nGreen apple.\nOlive."
+ },
+ {
+  "file": "en/q-fruits-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "fruits",
+  "ids": [
+   "q-peach",
+   "q-kiwi",
+   "q-melon",
+   "q-blueberries",
+   "q-avocado",
+   "q-greenapple",
+   "q-olive"
+  ],
+  "lines": [
+   "Where is the peach?",
+   "Where is the kiwi?",
+   "Where is the melon?",
+   "Where are the blueberries?",
+   "Where is the avocado?",
+   "Where is the green apple?",
+   "Where is the olive?"
+  ],
+  "prompt": "Where is the peach?\nWhere is the kiwi?\nWhere is the melon?\nWhere are the blueberries?\nWhere is the avocado?\nWhere is the green apple?\nWhere is the olive?"
+ },
+ {
+  "file": "en/veg-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "veg",
+  "ids": [
+   "chili",
+   "sweetpotato",
+   "lettuce",
+   "peas",
+   "beans",
+   "ginger",
+   "peanuts",
+   "chestnut"
+  ],
+  "lines": [
+   "Chili.",
+   "Sweet potato.",
+   "Lettuce.",
+   "Peas.",
+   "Beans.",
+   "Ginger.",
+   "Peanuts.",
+   "Chestnut."
+  ],
+  "prompt": "Chili.\nSweet potato.\nLettuce.\nPeas.\nBeans.\nGinger.\nPeanuts.\nChestnut."
+ },
+ {
+  "file": "en/q-veg-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "veg",
+  "ids": [
+   "q-chili",
+   "q-sweetpotato",
+   "q-lettuce",
+   "q-peas",
+   "q-beans",
+   "q-ginger",
+   "q-peanuts",
+   "q-chestnut"
+  ],
+  "lines": [
+   "Where is the chili?",
+   "Where is the sweet potato?",
+   "Where is the lettuce?",
+   "Where are the peas?",
+   "Where are the beans?",
+   "Where is the ginger?",
+   "Where are the peanuts?",
+   "Where is the chestnut?"
+  ],
+  "prompt": "Where is the chili?\nWhere is the sweet potato?\nWhere is the lettuce?\nWhere are the peas?\nWhere are the beans?\nWhere is the ginger?\nWhere are the peanuts?\nWhere is the chestnut?"
+ },
+ {
+  "file": "en/food-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "food",
+  "ids": [
+   "pizza",
+   "hamburger",
+   "fries",
+   "candy",
+   "chocolate",
+   "honey",
+   "donut",
+   "meat"
+  ],
+  "lines": [
+   "Pizza.",
+   "Hamburger.",
+   "French fries.",
+   "Candy.",
+   "Chocolate.",
+   "Honey.",
+   "Donut.",
+   "Meat."
+  ],
+  "prompt": "Pizza.\nHamburger.\nFrench fries.\nCandy.\nChocolate.\nHoney.\nDonut.\nMeat."
+ },
+ {
+  "file": "en/q-food-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "food",
+  "ids": [
+   "q-pizza",
+   "q-hamburger",
+   "q-fries",
+   "q-candy",
+   "q-chocolate",
+   "q-honey",
+   "q-donut",
+   "q-meat"
+  ],
+  "lines": [
+   "Where is the pizza?",
+   "Where is the hamburger?",
+   "Where are the french fries?",
+   "Where is the candy?",
+   "Where is the chocolate?",
+   "Where is the honey?",
+   "Where is the donut?",
+   "Where is the meat?"
+  ],
+  "prompt": "Where is the pizza?\nWhere is the hamburger?\nWhere are the french fries?\nWhere is the candy?\nWhere is the chocolate?\nWhere is the honey?\nWhere is the donut?\nWhere is the meat?"
+ },
+ {
+  "file": "en/colors-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "colors",
+  "ids": [
+   "c-silver",
+   "c-lightblue",
+   "c-darkblue",
+   "c-beige"
+  ],
+  "lines": [
+   "Silver.",
+   "Light blue.",
+   "Dark blue.",
+   "Beige."
+  ],
+  "prompt": "Silver.\nLight blue.\nDark blue.\nBeige."
+ },
+ {
+  "file": "en/q-colors-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "colors",
+  "ids": [
+   "q-c-silver",
+   "q-c-lightblue",
+   "q-c-darkblue",
+   "q-c-beige"
+  ],
+  "lines": [
+   "Which one is silver?",
+   "Which one is light blue?",
+   "Which one is dark blue?",
+   "Which one is beige?"
+  ],
+  "prompt": "Which one is silver?\nWhich one is light blue?\nWhich one is dark blue?\nWhich one is beige?"
+ },
+ {
+  "file": "en/numbers-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "numbers",
+  "ids": [
+   "n-13",
+   "n-14",
+   "n-15",
+   "n-16",
+   "n-17",
+   "n-18",
+   "n-19",
+   "n-20"
+  ],
+  "lines": [
+   "Thirteen.",
+   "Fourteen.",
+   "Fifteen.",
+   "Sixteen.",
+   "Seventeen.",
+   "Eighteen.",
+   "Nineteen.",
+   "Twenty."
+  ],
+  "prompt": "Thirteen.\nFourteen.\nFifteen.\nSixteen.\nSeventeen.\nEighteen.\nNineteen.\nTwenty."
+ },
+ {
+  "file": "en/q-numbers-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "numbers",
+  "ids": [
+   "q-n-13",
+   "q-n-14",
+   "q-n-15",
+   "q-n-16",
+   "q-n-17",
+   "q-n-18",
+   "q-n-19",
+   "q-n-20"
+  ],
+  "lines": [
+   "Which one is thirteen?",
+   "Which one is fourteen?",
+   "Which one is fifteen?",
+   "Which one is sixteen?",
+   "Which one is seventeen?",
+   "Which one is eighteen?",
+   "Which one is nineteen?",
+   "Which one is twenty?"
+  ],
+  "prompt": "Which one is thirteen?\nWhich one is fourteen?\nWhich one is fifteen?\nWhich one is sixteen?\nWhich one is seventeen?\nWhich one is eighteen?\nWhich one is nineteen?\nWhich one is twenty?"
+ },
+ {
+  "file": "en/shapes-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "shapes",
+  "ids": [
+   "s-octagon",
+   "s-crescent",
+   "s-semicircle",
+   "s-trapezoid"
+  ],
+  "lines": [
+   "Octagon.",
+   "Crescent.",
+   "Semicircle.",
+   "Trapezoid."
+  ],
+  "prompt": "Octagon.\nCrescent.\nSemicircle.\nTrapezoid."
+ },
+ {
+  "file": "en/q-shapes-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "shapes",
+  "ids": [
+   "q-s-octagon",
+   "q-s-crescent",
+   "q-s-semicircle",
+   "q-s-trapezoid"
+  ],
+  "lines": [
+   "Where is the octagon?",
+   "Where is the crescent?",
+   "Where is the semicircle?",
+   "Where is the trapezoid?"
+  ],
+  "prompt": "Where is the octagon?\nWhere is the crescent?\nWhere is the semicircle?\nWhere is the trapezoid?"
+ },
+ {
+  "file": "en/body-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "body",
+  "ids": [
+   "brain",
+   "heart",
+   "bone",
+   "lungs",
+   "nails",
+   "hair"
+  ],
+  "lines": [
+   "Brain.",
+   "Heart.",
+   "Bone.",
+   "Lungs.",
+   "Nails.",
+   "Hair."
+  ],
+  "prompt": "Brain.\nHeart.\nBone.\nLungs.\nNails.\nHair."
+ },
+ {
+  "file": "en/q-body-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "body",
+  "ids": [
+   "q-brain",
+   "q-heart",
+   "q-bone",
+   "q-lungs",
+   "q-nails",
+   "q-hair"
+  ],
+  "lines": [
+   "Where is the brain?",
+   "Where is the heart?",
+   "Where is the bone?",
+   "Where are the lungs?",
+   "Where are the nails?",
+   "Where is the hair?"
+  ],
+  "prompt": "Where is the brain?\nWhere is the heart?\nWhere is the bone?\nWhere are the lungs?\nWhere are the nails?\nWhere is the hair?"
+ },
+ {
+  "file": "en/people-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "people",
+  "ids": [
+   "farmer",
+   "cook",
+   "pilot",
+   "astronaut",
+   "builder",
+   "artist",
+   "student",
+   "princess"
+  ],
+  "lines": [
+   "Farmer.",
+   "Cook.",
+   "Pilot.",
+   "Astronaut.",
+   "Builder.",
+   "Artist.",
+   "Student.",
+   "Princess."
+  ],
+  "prompt": "Farmer.\nCook.\nPilot.\nAstronaut.\nBuilder.\nArtist.\nStudent.\nPrincess."
+ },
+ {
+  "file": "en/q-people-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "people",
+  "ids": [
+   "q-farmer",
+   "q-cook",
+   "q-pilot",
+   "q-astronaut",
+   "q-builder",
+   "q-artist",
+   "q-student",
+   "q-princess"
+  ],
+  "lines": [
+   "Where is the farmer?",
+   "Where is the cook?",
+   "Where is the pilot?",
+   "Where is the astronaut?",
+   "Where is the builder?",
+   "Where is the artist?",
+   "Where is the student?",
+   "Where is the princess?"
+  ],
+  "prompt": "Where is the farmer?\nWhere is the cook?\nWhere is the pilot?\nWhere is the astronaut?\nWhere is the builder?\nWhere is the artist?\nWhere is the student?\nWhere is the princess?"
+ },
+ {
+  "file": "en/clothes-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "clothes",
+  "ids": [
+   "boots",
+   "sandals",
+   "shorts",
+   "tie",
+   "sunglasses",
+   "crown",
+   "ribbon",
+   "watch"
+  ],
+  "lines": [
+   "Boots.",
+   "Sandals.",
+   "Shorts.",
+   "Tie.",
+   "Sunglasses.",
+   "Crown.",
+   "Ribbon.",
+   "Watch."
+  ],
+  "prompt": "Boots.\nSandals.\nShorts.\nTie.\nSunglasses.\nCrown.\nRibbon.\nWatch."
+ },
+ {
+  "file": "en/q-clothes-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "clothes",
+  "ids": [
+   "q-boots",
+   "q-sandals",
+   "q-shorts",
+   "q-tie",
+   "q-sunglasses",
+   "q-crown",
+   "q-ribbon",
+   "q-watch"
+  ],
+  "lines": [
+   "Where are the boots?",
+   "Where are the sandals?",
+   "Where are the shorts?",
+   "Where is the tie?",
+   "Where are the sunglasses?",
+   "Where is the crown?",
+   "Where is the ribbon?",
+   "Where is the watch?"
+  ],
+  "prompt": "Where are the boots?\nWhere are the sandals?\nWhere are the shorts?\nWhere is the tie?\nWhere are the sunglasses?\nWhere is the crown?\nWhere is the ribbon?\nWhere is the watch?"
+ },
+ {
+  "file": "en/toys-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "toys",
+  "ids": [
+   "dice",
+   "guitar",
+   "piano",
+   "trumpet",
+   "scooter",
+   "skateboard",
+   "wand",
+   "basketball"
+  ],
+  "lines": [
+   "Dice.",
+   "Guitar.",
+   "Piano.",
+   "Trumpet.",
+   "Scooter.",
+   "Skateboard.",
+   "Magic wand.",
+   "Basketball."
+  ],
+  "prompt": "Dice.\nGuitar.\nPiano.\nTrumpet.\nScooter.\nSkateboard.\nMagic wand.\nBasketball."
+ },
+ {
+  "file": "en/q-toys-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "toys",
+  "ids": [
+   "q-dice",
+   "q-guitar",
+   "q-piano",
+   "q-trumpet",
+   "q-scooter",
+   "q-skateboard",
+   "q-wand",
+   "q-basketball"
+  ],
+  "lines": [
+   "Where are the dice?",
+   "Where is the guitar?",
+   "Where is the piano?",
+   "Where is the trumpet?",
+   "Where is the scooter?",
+   "Where is the skateboard?",
+   "Where is the magic wand?",
+   "Where is the basketball?"
+  ],
+  "prompt": "Where are the dice?\nWhere is the guitar?\nWhere is the piano?\nWhere is the trumpet?\nWhere is the scooter?\nWhere is the skateboard?\nWhere is the magic wand?\nWhere is the basketball?"
+ },
+ {
+  "file": "en/vehicles-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "vehicles",
+  "ids": [
+   "policecar",
+   "taxi",
+   "tractor",
+   "ship",
+   "racecar",
+   "speedboat",
+   "cablecar",
+   "ufo"
+  ],
+  "lines": [
+   "Police car.",
+   "Taxi.",
+   "Tractor.",
+   "Ship.",
+   "Race car.",
+   "Speedboat.",
+   "Cable car.",
+   "Flying saucer."
+  ],
+  "prompt": "Police car.\nTaxi.\nTractor.\nShip.\nRace car.\nSpeedboat.\nCable car.\nFlying saucer."
+ },
+ {
+  "file": "en/q-vehicles-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "vehicles",
+  "ids": [
+   "q-policecar",
+   "q-taxi",
+   "q-tractor",
+   "q-ship",
+   "q-racecar",
+   "q-speedboat",
+   "q-cablecar",
+   "q-ufo"
+  ],
+  "lines": [
+   "Where is the police car?",
+   "Where is the taxi?",
+   "Where is the tractor?",
+   "Where is the ship?",
+   "Where is the race car?",
+   "Where is the speedboat?",
+   "Where is the cable car?",
+   "Where is the flying saucer?"
+  ],
+  "prompt": "Where is the police car?\nWhere is the taxi?\nWhere is the tractor?\nWhere is the ship?\nWhere is the race car?\nWhere is the speedboat?\nWhere is the cable car?\nWhere is the flying saucer?"
+ },
+ {
+  "file": "en/house-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "house",
+  "ids": [
+   "shower",
+   "ladder",
+   "broom",
+   "bucket",
+   "trashcan",
+   "picture",
+   "computer",
+   "basket"
+  ],
+  "lines": [
+   "Shower.",
+   "Ladder.",
+   "Broom.",
+   "Bucket.",
+   "Trash can.",
+   "Picture.",
+   "Computer.",
+   "Basket."
+  ],
+  "prompt": "Shower.\nLadder.\nBroom.\nBucket.\nTrash can.\nPicture.\nComputer.\nBasket."
+ },
+ {
+  "file": "en/q-house-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "house",
+  "ids": [
+   "q-shower",
+   "q-ladder",
+   "q-broom",
+   "q-bucket",
+   "q-trashcan",
+   "q-picture",
+   "q-computer",
+   "q-basket"
+  ],
+  "lines": [
+   "Where is the shower?",
+   "Where is the ladder?",
+   "Where is the broom?",
+   "Where is the bucket?",
+   "Where is the trash can?",
+   "Where is the picture?",
+   "Where is the computer?",
+   "Where is the basket?"
+  ],
+  "prompt": "Where is the shower?\nWhere is the ladder?\nWhere is the broom?\nWhere is the bucket?\nWhere is the trash can?\nWhere is the picture?\nWhere is the computer?\nWhere is the basket?"
+ },
+ {
+  "file": "en/things-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "things",
+  "ids": [
+   "chopsticks",
+   "fork",
+   "scissors",
+   "paintbrush",
+   "ruler",
+   "hammer",
+   "box",
+   "bell"
+  ],
+  "lines": [
+   "Chopsticks.",
+   "Fork.",
+   "Scissors.",
+   "Paintbrush.",
+   "Ruler.",
+   "Hammer.",
+   "Box.",
+   "Bell."
+  ],
+  "prompt": "Chopsticks.\nFork.\nScissors.\nPaintbrush.\nRuler.\nHammer.\nBox.\nBell."
+ },
+ {
+  "file": "en/q-things-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "things",
+  "ids": [
+   "q-chopsticks",
+   "q-fork",
+   "q-scissors",
+   "q-paintbrush",
+   "q-ruler",
+   "q-hammer",
+   "q-box",
+   "q-bell"
+  ],
+  "lines": [
+   "Where are the chopsticks?",
+   "Where is the fork?",
+   "Where are the scissors?",
+   "Where is the paintbrush?",
+   "Where is the ruler?",
+   "Where is the hammer?",
+   "Where is the box?",
+   "Where is the bell?"
+  ],
+  "prompt": "Where are the chopsticks?\nWhere is the fork?\nWhere are the scissors?\nWhere is the paintbrush?\nWhere is the ruler?\nWhere is the hammer?\nWhere is the box?\nWhere is the bell?"
+ },
+ {
+  "file": "en/nature-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "nature",
+  "ids": [
+   "wind",
+   "lightning",
+   "fire",
+   "rock",
+   "cactus",
+   "volcano",
+   "earth",
+   "beach"
+  ],
+  "lines": [
+   "Wind.",
+   "Lightning.",
+   "Fire.",
+   "Rock.",
+   "Cactus.",
+   "Volcano.",
+   "Earth.",
+   "Beach."
+  ],
+  "prompt": "Wind.\nLightning.\nFire.\nRock.\nCactus.\nVolcano.\nEarth.\nBeach."
+ },
+ {
+  "file": "en/q-nature-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "nature",
+  "ids": [
+   "q-wind",
+   "q-lightning",
+   "q-fire",
+   "q-rock",
+   "q-cactus",
+   "q-volcano",
+   "q-earth",
+   "q-beach"
+  ],
+  "lines": [
+   "Where is the wind?",
+   "Where is the lightning?",
+   "Where is the fire?",
+   "Where is the rock?",
+   "Where is the cactus?",
+   "Where is the volcano?",
+   "Where is the earth?",
+   "Where is the beach?"
+  ],
+  "prompt": "Where is the wind?\nWhere is the lightning?\nWhere is the fire?\nWhere is the rock?\nWhere is the cactus?\nWhere is the volcano?\nWhere is the earth?\nWhere is the beach?"
+ },
+ {
+  "file": "en/actions-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "actions",
+  "ids": [
+   "drink",
+   "bath",
+   "write",
+   "laugh",
+   "hug",
+   "think",
+   "sneeze",
+   "shake"
+  ],
+  "lines": [
+   "Drink.",
+   "Take a bath.",
+   "Write.",
+   "Laugh.",
+   "Hug.",
+   "Think.",
+   "Sneeze.",
+   "Shake hands."
+  ],
+  "prompt": "Drink.\nTake a bath.\nWrite.\nLaugh.\nHug.\nThink.\nSneeze.\nShake hands."
+ },
+ {
+  "file": "en/q-actions-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "actions",
+  "ids": [
+   "q-drink",
+   "q-bath",
+   "q-write",
+   "q-laugh",
+   "q-hug",
+   "q-think",
+   "q-sneeze",
+   "q-shake"
+  ],
+  "lines": [
+   "Who is drinking?",
+   "Who is taking a bath?",
+   "Who is writing?",
+   "Who is laughing?",
+   "Who is hugging?",
+   "Who is thinking?",
+   "Who is sneezing?",
+   "Who is shaking hands?"
+  ],
+  "prompt": "Who is drinking?\nWho is taking a bath?\nWho is writing?\nWho is laughing?\nWho is hugging?\nWho is thinking?\nWho is sneezing?\nWho is shaking hands?"
+ },
+ {
+  "file": "en/feelings-2.mp3",
+  "lang": "en",
+  "kind": "word",
+  "topic": "feelings",
+  "ids": [
+   "hungry",
+   "excited",
+   "worried",
+   "confused",
+   "bored",
+   "hurt",
+   "cool",
+   "calm"
+  ],
+  "lines": [
+   "Hungry.",
+   "Excited.",
+   "Worried.",
+   "Confused.",
+   "Bored.",
+   "Hurt.",
+   "Cool.",
+   "Calm."
+  ],
+  "prompt": "Hungry.\nExcited.\nWorried.\nConfused.\nBored.\nHurt.\nCool.\nCalm."
+ },
+ {
+  "file": "en/q-feelings-2.mp3",
+  "lang": "en",
+  "kind": "q",
+  "topic": "feelings",
+  "ids": [
+   "q-hungry",
+   "q-excited",
+   "q-worried",
+   "q-confused",
+   "q-bored",
+   "q-hurt",
+   "q-cool",
+   "q-calm"
+  ],
+  "lines": [
+   "Who is hungry?",
+   "Who is excited?",
+   "Who is worried?",
+   "Who is confused?",
+   "Who is bored?",
+   "Who is hurt?",
+   "Who is cool?",
+   "Who is calm?"
+  ],
+  "prompt": "Who is hungry?\nWho is excited?\nWho is worried?\nWho is confused?\nWho is bored?\nWho is hurt?\nWho is cool?\nWho is calm?"
+ },
+ {
+  "file": "vi/farm-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "farm",
-  "lines": [
-   "Con bò.",
-   "Con heo.",
-   "Con ngựa.",
-   "Con cừu.",
-   "Con dê.",
-   "Con gà.",
-   "Con vịt.",
-   "Con chó.",
-   "Con mèo.",
-   "Con thỏ.",
-   "Con lừa.",
-   "Con gà tây."
+  "ids": [
+   "rooster",
+   "chick",
+   "goose",
+   "buffalo",
+   "llama",
+   "mouse",
+   "hamster",
+   "parrot"
   ],
-  "prompt": "Con bò.\nCon heo.\nCon ngựa.\nCon cừu.\nCon dê.\nCon gà.\nCon vịt.\nCon chó.\nCon mèo.\nCon thỏ.\nCon lừa.\nCon gà tây."
+  "lines": [
+   "Con gà trống.",
+   "Gà con.",
+   "Con ngỗng.",
+   "Con trâu.",
+   "Lạc đà không bướu.",
+   "Con chuột.",
+   "Chuột hamster.",
+   "Con vẹt."
+  ],
+  "prompt": "Con gà trống.\nGà con.\nCon ngỗng.\nCon trâu.\nLạc đà không bướu.\nCon chuột.\nChuột hamster.\nCon vẹt."
  },
  {
-  "file": "vi/wild.mp3",
+  "file": "vi/wild-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "wild",
-  "lines": [
-   "Con sư tử.",
-   "Con hổ.",
-   "Con voi.",
-   "Con khỉ.",
-   "Con hươu cao cổ.",
-   "Con ngựa vằn.",
-   "Con gấu.",
-   "Con gấu trúc.",
-   "Con hà mã.",
-   "Con chuột túi.",
-   "Con cáo.",
-   "Con hươu."
+  "ids": [
+   "rhino",
+   "camel",
+   "koala",
+   "gorilla",
+   "crocodile",
+   "owl",
+   "squirrel",
+   "polarbear"
   ],
-  "prompt": "Con sư tử.\nCon hổ.\nCon voi.\nCon khỉ.\nCon hươu cao cổ.\nCon ngựa vằn.\nCon gấu.\nCon gấu trúc.\nCon hà mã.\nCon chuột túi.\nCon cáo.\nCon hươu."
+  "lines": [
+   "Con tê giác.",
+   "Con lạc đà.",
+   "Gấu túi.",
+   "Khỉ đột.",
+   "Cá sấu.",
+   "Cú mèo.",
+   "Con sóc.",
+   "Gấu Bắc Cực."
+  ],
+  "prompt": "Con tê giác.\nCon lạc đà.\nGấu túi.\nKhỉ đột.\nCá sấu.\nCú mèo.\nCon sóc.\nGấu Bắc Cực."
  },
  {
-  "file": "vi/sea.mp3",
+  "file": "vi/sea-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "sea",
-  "lines": [
-   "Con cá.",
-   "Cá voi.",
-   "Cá heo.",
-   "Cá mập.",
-   "Con bạch tuộc.",
-   "Con cua.",
-   "Con rùa.",
-   "Con tôm.",
-   "Con sứa.",
-   "Hải cẩu.",
-   "Con mực.",
-   "Tôm hùm."
+  "ids": [
+   "penguin",
+   "pufferfish",
+   "shell",
+   "coral",
+   "oyster",
+   "otter"
   ],
-  "prompt": "Con cá.\nCá voi.\nCá heo.\nCá mập.\nCon bạch tuộc.\nCon cua.\nCon rùa.\nCon tôm.\nCon sứa.\nHải cẩu.\nCon mực.\nTôm hùm."
+  "lines": [
+   "Chim cánh cụt.",
+   "Cá nóc.",
+   "Vỏ ốc.",
+   "San hô.",
+   "Con hàu.",
+   "Rái cá."
+  ],
+  "prompt": "Chim cánh cụt.\nCá nóc.\nVỏ ốc.\nSan hô.\nCon hàu.\nRái cá."
  },
  {
-  "file": "vi/bugs.mp3",
+  "file": "vi/bugs-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "bugs",
-  "lines": [
-   "Con ong.",
-   "Con bướm.",
-   "Con kiến.",
-   "Con bọ rùa.",
-   "Con ốc sên.",
-   "Con nhện.",
-   "Con giun.",
-   "Con sâu.",
-   "Con bọ cánh cứng.",
-   "Con dế.",
-   "Con ếch.",
-   "Con rắn."
+  "ids": [
+   "fly",
+   "mosquito",
+   "lizard",
+   "scorpion",
+   "hedgehog",
+   "cockroach",
+   "bat",
+   "germ"
   ],
-  "prompt": "Con ong.\nCon bướm.\nCon kiến.\nCon bọ rùa.\nCon ốc sên.\nCon nhện.\nCon giun.\nCon sâu.\nCon bọ cánh cứng.\nCon dế.\nCon ếch.\nCon rắn."
+  "lines": [
+   "Con ruồi.",
+   "Con muỗi.",
+   "Thằn lằn.",
+   "Bọ cạp.",
+   "Con nhím.",
+   "Con gián.",
+   "Con dơi.",
+   "Vi khuẩn."
+  ],
+  "prompt": "Con ruồi.\nCon muỗi.\nThằn lằn.\nBọ cạp.\nCon nhím.\nCon gián.\nCon dơi.\nVi khuẩn."
  },
  {
-  "file": "vi/fruits.mp3",
+  "file": "vi/fruits-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "fruits",
-  "lines": [
-   "Quả táo.",
-   "Quả chuối.",
-   "Quả cam.",
-   "Chùm nho.",
-   "Quả dưa hấu.",
-   "Quả dâu tây.",
-   "Quả xoài.",
-   "Quả dứa.",
-   "Quả anh đào.",
-   "Quả lê.",
-   "Quả chanh.",
-   "Quả dừa."
+  "ids": [
+   "peach",
+   "kiwi",
+   "melon",
+   "blueberries",
+   "avocado",
+   "greenapple",
+   "olive"
   ],
-  "prompt": "Quả táo.\nQuả chuối.\nQuả cam.\nChùm nho.\nQuả dưa hấu.\nQuả dâu tây.\nQuả xoài.\nQuả dứa.\nQuả anh đào.\nQuả lê.\nQuả chanh.\nQuả dừa."
+  "lines": [
+   "Quả đào.",
+   "Quả kiwi.",
+   "Dưa lưới.",
+   "Quả việt quất.",
+   "Quả bơ.",
+   "Táo xanh.",
+   "Quả ô liu."
+  ],
+  "prompt": "Quả đào.\nQuả kiwi.\nDưa lưới.\nQuả việt quất.\nQuả bơ.\nTáo xanh.\nQuả ô liu."
  },
  {
-  "file": "vi/veg.mp3",
+  "file": "vi/veg-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "veg",
-  "lines": [
-   "Củ cà rốt.",
-   "Bắp ngô.",
-   "Quả cà chua.",
-   "Củ khoai tây.",
-   "Bông cải xanh.",
-   "Quả dưa leo.",
-   "Củ hành.",
-   "Củ tỏi.",
-   "Cây nấm.",
-   "Quả ớt chuông.",
-   "Quả cà tím.",
-   "Quả bí ngô."
+  "ids": [
+   "chili",
+   "sweetpotato",
+   "lettuce",
+   "peas",
+   "beans",
+   "ginger",
+   "peanuts",
+   "chestnut"
   ],
-  "prompt": "Củ cà rốt.\nBắp ngô.\nQuả cà chua.\nCủ khoai tây.\nBông cải xanh.\nQuả dưa leo.\nCủ hành.\nCủ tỏi.\nCây nấm.\nQuả ớt chuông.\nQuả cà tím.\nQuả bí ngô."
+  "lines": [
+   "Quả ớt.",
+   "Khoai lang.",
+   "Rau xà lách.",
+   "Đậu Hà Lan.",
+   "Hạt đậu.",
+   "Củ gừng.",
+   "Đậu phộng.",
+   "Hạt dẻ."
+  ],
+  "prompt": "Quả ớt.\nKhoai lang.\nRau xà lách.\nĐậu Hà Lan.\nHạt đậu.\nCủ gừng.\nĐậu phộng.\nHạt dẻ."
  },
  {
-  "file": "vi/food.mp3",
+  "file": "vi/food-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "food",
-  "lines": [
-   "Cơm.",
-   "Bánh mì.",
-   "Quả trứng.",
-   "Sữa.",
-   "Nước.",
-   "Bánh kem.",
-   "Bánh quy.",
-   "Kem.",
-   "Mì, phở.",
-   "Canh, súp.",
-   "Phô mai.",
-   "Nước ép."
+  "ids": [
+   "pizza",
+   "hamburger",
+   "fries",
+   "candy",
+   "chocolate",
+   "honey",
+   "donut",
+   "meat"
   ],
-  "prompt": "Cơm.\nBánh mì.\nQuả trứng.\nSữa.\nNước.\nBánh kem.\nBánh quy.\nKem.\nMì, phở.\nCanh, súp.\nPhô mai.\nNước ép."
+  "lines": [
+   "Bánh pizza.",
+   "Bánh hamburger.",
+   "Khoai tây chiên.",
+   "Cái kẹo.",
+   "Sô cô la.",
+   "Mật ong.",
+   "Bánh vòng.",
+   "Thịt."
+  ],
+  "prompt": "Bánh pizza.\nBánh hamburger.\nKhoai tây chiên.\nCái kẹo.\nSô cô la.\nMật ong.\nBánh vòng.\nThịt."
  },
  {
-  "file": "vi/colors.mp3",
+  "file": "vi/colors-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "colors",
-  "lines": [
-   "Màu đỏ.",
-   "Màu xanh dương.",
-   "Màu vàng.",
-   "Màu xanh lá.",
-   "Màu cam.",
-   "Màu tím.",
-   "Màu hồng.",
-   "Màu nâu.",
-   "Màu đen.",
-   "Màu trắng.",
-   "Màu xám.",
-   "Màu vàng kim."
+  "ids": [
+   "c-silver",
+   "c-lightblue",
+   "c-darkblue",
+   "c-beige"
   ],
-  "prompt": "Màu đỏ.\nMàu xanh dương.\nMàu vàng.\nMàu xanh lá.\nMàu cam.\nMàu tím.\nMàu hồng.\nMàu nâu.\nMàu đen.\nMàu trắng.\nMàu xám.\nMàu vàng kim."
+  "lines": [
+   "Màu bạc.",
+   "Màu xanh dương nhạt.",
+   "Màu xanh dương đậm.",
+   "Màu be."
+  ],
+  "prompt": "Màu bạc.\nMàu xanh dương nhạt.\nMàu xanh dương đậm.\nMàu be."
  },
  {
-  "file": "vi/numbers.mp3",
+  "file": "vi/numbers-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "numbers",
-  "lines": [
-   "Số một.",
-   "Số hai.",
-   "Số ba.",
-   "Số bốn.",
-   "Số năm.",
-   "Số sáu.",
-   "Số bảy.",
-   "Số tám.",
-   "Số chín.",
-   "Số mười.",
-   "Số mười một.",
-   "Số mười hai."
+  "ids": [
+   "n-13",
+   "n-14",
+   "n-15",
+   "n-16",
+   "n-17",
+   "n-18",
+   "n-19",
+   "n-20"
   ],
-  "prompt": "Số một.\nSố hai.\nSố ba.\nSố bốn.\nSố năm.\nSố sáu.\nSố bảy.\nSố tám.\nSố chín.\nSố mười.\nSố mười một.\nSố mười hai."
+  "lines": [
+   "Số mười ba.",
+   "Số mười bốn.",
+   "Số mười lăm.",
+   "Số mười sáu.",
+   "Số mười bảy.",
+   "Số mười tám.",
+   "Số mười chín.",
+   "Số hai mươi."
+  ],
+  "prompt": "Số mười ba.\nSố mười bốn.\nSố mười lăm.\nSố mười sáu.\nSố mười bảy.\nSố mười tám.\nSố mười chín.\nSố hai mươi."
  },
  {
-  "file": "vi/shapes.mp3",
+  "file": "vi/shapes-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "shapes",
-  "lines": [
-   "Hình tròn.",
-   "Hình vuông.",
-   "Hình tam giác.",
-   "Hình chữ nhật.",
-   "Ngôi sao.",
-   "Trái tim.",
-   "Hình bầu dục.",
-   "Hình thoi.",
-   "Hình chữ thập.",
-   "Mũi tên.",
-   "Hình ngũ giác.",
-   "Hình lục giác."
+  "ids": [
+   "s-octagon",
+   "s-crescent",
+   "s-semicircle",
+   "s-trapezoid"
   ],
-  "prompt": "Hình tròn.\nHình vuông.\nHình tam giác.\nHình chữ nhật.\nNgôi sao.\nTrái tim.\nHình bầu dục.\nHình thoi.\nHình chữ thập.\nMũi tên.\nHình ngũ giác.\nHình lục giác."
+  "lines": [
+   "Hình bát giác.",
+   "Hình lưỡi liềm.",
+   "Hình bán nguyệt.",
+   "Hình thang."
+  ],
+  "prompt": "Hình bát giác.\nHình lưỡi liềm.\nHình bán nguyệt.\nHình thang."
  },
  {
-  "file": "vi/body.mp3",
+  "file": "vi/body-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "body",
-  "lines": [
-   "Con mắt.",
-   "Cái tai.",
-   "Cái mũi.",
-   "Cái miệng.",
-   "Cái răng.",
-   "Cái lưỡi.",
-   "Bàn tay.",
-   "Ngón tay.",
-   "Ngón cái.",
-   "Cánh tay.",
-   "Cái chân.",
-   "Bàn chân."
+  "ids": [
+   "brain",
+   "heart",
+   "bone",
+   "lungs",
+   "nails",
+   "hair"
   ],
-  "prompt": "Con mắt.\nCái tai.\nCái mũi.\nCái miệng.\nCái răng.\nCái lưỡi.\nBàn tay.\nNgón tay.\nNgón cái.\nCánh tay.\nCái chân.\nBàn chân."
+  "lines": [
+   "Bộ não.",
+   "Trái tim.",
+   "Khúc xương.",
+   "Lá phổi.",
+   "Móng tay.",
+   "Mái tóc."
+  ],
+  "prompt": "Bộ não.\nTrái tim.\nKhúc xương.\nLá phổi.\nMóng tay.\nMái tóc."
  },
  {
-  "file": "vi/people.mp3",
+  "file": "vi/people-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "people",
-  "lines": [
-   "Mẹ.",
-   "Bố.",
-   "Em bé.",
-   "Anh, em trai.",
-   "Chị, em gái.",
-   "Bà.",
-   "Ông.",
-   "Gia đình.",
-   "Chú lính cứu hỏa.",
-   "Cô giáo.",
-   "Bác sĩ.",
-   "Chú công an."
+  "ids": [
+   "farmer",
+   "cook",
+   "pilot",
+   "astronaut",
+   "builder",
+   "artist",
+   "student",
+   "princess"
   ],
-  "prompt": "Mẹ.\nBố.\nEm bé.\nAnh, em trai.\nChị, em gái.\nBà.\nÔng.\nGia đình.\nChú lính cứu hỏa.\nCô giáo.\nBác sĩ.\nChú công an."
+  "lines": [
+   "Bác nông dân.",
+   "Đầu bếp.",
+   "Phi công.",
+   "Phi hành gia.",
+   "Chú thợ xây.",
+   "Họa sĩ.",
+   "Học sinh.",
+   "Công chúa."
+  ],
+  "prompt": "Bác nông dân.\nĐầu bếp.\nPhi công.\nPhi hành gia.\nChú thợ xây.\nHọa sĩ.\nHọc sinh.\nCông chúa."
  },
  {
-  "file": "vi/clothes.mp3",
+  "file": "vi/clothes-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "clothes",
-  "lines": [
-   "Cái áo.",
-   "Cái quần.",
-   "Cái váy.",
-   "Đôi giày.",
-   "Đôi tất.",
-   "Cái mũ.",
-   "Áo khoác.",
-   "Khăn quàng.",
-   "Găng tay.",
-   "Cái kính.",
-   "Cái cặp.",
-   "Đồ bơi."
+  "ids": [
+   "boots",
+   "sandals",
+   "shorts",
+   "tie",
+   "sunglasses",
+   "crown",
+   "ribbon",
+   "watch"
   ],
-  "prompt": "Cái áo.\nCái quần.\nCái váy.\nĐôi giày.\nĐôi tất.\nCái mũ.\nÁo khoác.\nKhăn quàng.\nGăng tay.\nCái kính.\nCái cặp.\nĐồ bơi."
+  "lines": [
+   "Đôi ủng.",
+   "Đôi dép.",
+   "Quần đùi.",
+   "Cà vạt.",
+   "Kính râm.",
+   "Vương miện.",
+   "Cái nơ.",
+   "Đồng hồ đeo tay."
+  ],
+  "prompt": "Đôi ủng.\nĐôi dép.\nQuần đùi.\nCà vạt.\nKính râm.\nVương miện.\nCái nơ.\nĐồng hồ đeo tay."
  },
  {
-  "file": "vi/toys.mp3",
+  "file": "vi/toys-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "toys",
-  "lines": [
-   "Quả bóng.",
-   "Gấu bông.",
-   "Búp bê.",
-   "Con diều.",
-   "Bóng bay.",
-   "Cầu trượt.",
-   "Xếp hình.",
-   "Cái trống.",
-   "Người máy.",
-   "Con quay yo-yo.",
-   "Bút sáp màu.",
-   "Bong bóng xà phòng."
+  "ids": [
+   "dice",
+   "guitar",
+   "piano",
+   "trumpet",
+   "scooter",
+   "skateboard",
+   "wand",
+   "basketball"
   ],
-  "prompt": "Quả bóng.\nGấu bông.\nBúp bê.\nCon diều.\nBóng bay.\nCầu trượt.\nXếp hình.\nCái trống.\nNgười máy.\nCon quay yo-yo.\nBút sáp màu.\nBong bóng xà phòng."
+  "lines": [
+   "Xúc xắc.",
+   "Đàn ghi ta.",
+   "Đàn piano.",
+   "Kèn trumpet.",
+   "Xe trượt scooter.",
+   "Ván trượt.",
+   "Đũa phép.",
+   "Bóng rổ."
+  ],
+  "prompt": "Xúc xắc.\nĐàn ghi ta.\nĐàn piano.\nKèn trumpet.\nXe trượt scooter.\nVán trượt.\nĐũa phép.\nBóng rổ."
  },
  {
-  "file": "vi/vehicles.mp3",
+  "file": "vi/vehicles-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "vehicles",
-  "lines": [
-   "Xe ô tô.",
-   "Xe buýt.",
-   "Xe tải.",
-   "Tàu hỏa.",
-   "Máy bay.",
-   "Con thuyền.",
-   "Xe đạp.",
-   "Xe máy.",
-   "Trực thăng.",
-   "Tên lửa.",
-   "Xe cứu thương.",
-   "Xe cứu hỏa."
+  "ids": [
+   "policecar",
+   "taxi",
+   "tractor",
+   "ship",
+   "racecar",
+   "speedboat",
+   "cablecar",
+   "ufo"
   ],
-  "prompt": "Xe ô tô.\nXe buýt.\nXe tải.\nTàu hỏa.\nMáy bay.\nCon thuyền.\nXe đạp.\nXe máy.\nTrực thăng.\nTên lửa.\nXe cứu thương.\nXe cứu hỏa."
+  "lines": [
+   "Xe cảnh sát.",
+   "Xe taxi.",
+   "Máy cày.",
+   "Con tàu.",
+   "Xe đua.",
+   "Ca nô.",
+   "Cáp treo.",
+   "Đĩa bay."
+  ],
+  "prompt": "Xe cảnh sát.\nXe taxi.\nMáy cày.\nCon tàu.\nXe đua.\nCa nô.\nCáp treo.\nĐĩa bay."
  },
  {
-  "file": "vi/house.mp3",
+  "file": "vi/house-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "house",
-  "lines": [
-   "Ngôi nhà.",
-   "Cái cửa.",
-   "Cửa sổ.",
-   "Cái giường.",
-   "Cái ghế.",
-   "Ghế sô pha.",
-   "Bóng đèn.",
-   "Ti vi.",
-   "Đồng hồ.",
-   "Bồn tắm.",
-   "Bồn cầu.",
-   "Cái gương."
+  "ids": [
+   "shower",
+   "ladder",
+   "broom",
+   "bucket",
+   "trashcan",
+   "picture",
+   "computer",
+   "basket"
   ],
-  "prompt": "Ngôi nhà.\nCái cửa.\nCửa sổ.\nCái giường.\nCái ghế.\nGhế sô pha.\nBóng đèn.\nTi vi.\nĐồng hồ.\nBồn tắm.\nBồn cầu.\nCái gương."
+  "lines": [
+   "Vòi sen.",
+   "Cái thang.",
+   "Cái chổi.",
+   "Cái xô.",
+   "Thùng rác.",
+   "Bức tranh.",
+   "Máy tính.",
+   "Cái giỏ."
+  ],
+  "prompt": "Vòi sen.\nCái thang.\nCái chổi.\nCái xô.\nThùng rác.\nBức tranh.\nMáy tính.\nCái giỏ."
  },
  {
-  "file": "vi/things.mp3",
+  "file": "vi/things-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "things",
-  "lines": [
-   "Cái cốc.",
-   "Cái đĩa.",
-   "Cái thìa.",
-   "Cái bát.",
-   "Bình sữa.",
-   "Bàn chải đánh răng.",
-   "Xà phòng.",
-   "Chìa khóa.",
-   "Điện thoại.",
-   "Quyển sách.",
-   "Cái ô.",
-   "Bút chì."
+  "ids": [
+   "chopsticks",
+   "fork",
+   "scissors",
+   "paintbrush",
+   "ruler",
+   "hammer",
+   "box",
+   "bell"
   ],
-  "prompt": "Cái cốc.\nCái đĩa.\nCái thìa.\nCái bát.\nBình sữa.\nBàn chải đánh răng.\nXà phòng.\nChìa khóa.\nĐiện thoại.\nQuyển sách.\nCái ô.\nBút chì."
+  "lines": [
+   "Đôi đũa.",
+   "Cái nĩa.",
+   "Cái kéo.",
+   "Cây cọ vẽ.",
+   "Cái thước.",
+   "Cái búa.",
+   "Cái hộp.",
+   "Cái chuông."
+  ],
+  "prompt": "Đôi đũa.\nCái nĩa.\nCái kéo.\nCây cọ vẽ.\nCái thước.\nCái búa.\nCái hộp.\nCái chuông."
  },
  {
-  "file": "vi/nature.mp3",
+  "file": "vi/nature-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "nature",
-  "lines": [
-   "Mặt trời.",
-   "Mặt trăng.",
-   "Ngôi sao.",
-   "Đám mây.",
-   "Mưa.",
-   "Tuyết.",
-   "Cầu vồng.",
-   "Cái cây.",
-   "Bông hoa.",
-   "Chiếc lá.",
-   "Ngọn núi.",
-   "Biển."
+  "ids": [
+   "wind",
+   "lightning",
+   "fire",
+   "rock",
+   "cactus",
+   "volcano",
+   "earth",
+   "beach"
   ],
-  "prompt": "Mặt trời.\nMặt trăng.\nNgôi sao.\nĐám mây.\nMưa.\nTuyết.\nCầu vồng.\nCái cây.\nBông hoa.\nChiếc lá.\nNgọn núi.\nBiển."
+  "lines": [
+   "Gió.",
+   "Tia chớp.",
+   "Ngọn lửa.",
+   "Hòn đá.",
+   "Cây xương rồng.",
+   "Núi lửa.",
+   "Trái đất.",
+   "Bãi biển."
+  ],
+  "prompt": "Gió.\nTia chớp.\nNgọn lửa.\nHòn đá.\nCây xương rồng.\nNúi lửa.\nTrái đất.\nBãi biển."
  },
  {
-  "file": "vi/actions.mp3",
+  "file": "vi/actions-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "actions",
-  "lines": [
-   "Ăn.",
-   "Ngủ.",
-   "Chạy.",
-   "Đi bộ.",
-   "Bơi.",
-   "Nhảy múa.",
-   "Hát.",
-   "Vỗ tay.",
-   "Vẫy tay.",
-   "Leo trèo.",
-   "Đạp xe.",
-   "Hôn."
+  "ids": [
+   "drink",
+   "bath",
+   "write",
+   "laugh",
+   "hug",
+   "think",
+   "sneeze",
+   "shake"
   ],
-  "prompt": "Ăn.\nNgủ.\nChạy.\nĐi bộ.\nBơi.\nNhảy múa.\nHát.\nVỗ tay.\nVẫy tay.\nLeo trèo.\nĐạp xe.\nHôn."
+  "lines": [
+   "Uống.",
+   "Tắm.",
+   "Viết.",
+   "Cười.",
+   "Ôm.",
+   "Suy nghĩ.",
+   "Hắt xì.",
+   "Bắt tay."
+  ],
+  "prompt": "Uống.\nTắm.\nViết.\nCười.\nÔm.\nSuy nghĩ.\nHắt xì.\nBắt tay."
  },
  {
-  "file": "vi/feelings.mp3",
+  "file": "vi/feelings-2.mp3",
   "lang": "vi",
   "kind": "word",
   "topic": "feelings",
-  "lines": [
-   "Vui.",
-   "Buồn.",
-   "Giận.",
-   "Sợ.",
-   "Ngạc nhiên.",
-   "Buồn ngủ.",
-   "Bị ốm.",
-   "Tinh nghịch.",
-   "Lạnh.",
-   "Nóng.",
-   "Xấu hổ.",
-   "Mệt."
+  "ids": [
+   "hungry",
+   "excited",
+   "worried",
+   "confused",
+   "bored",
+   "hurt",
+   "cool",
+   "calm"
   ],
-  "prompt": "Vui.\nBuồn.\nGiận.\nSợ.\nNgạc nhiên.\nBuồn ngủ.\nBị ốm.\nTinh nghịch.\nLạnh.\nNóng.\nXấu hổ.\nMệt."
+  "lines": [
+   "Đói.",
+   "Háo hức.",
+   "Lo lắng.",
+   "Bối rối.",
+   "Chán.",
+   "Bị đau.",
+   "Thật ngầu.",
+   "Bình tĩnh."
+  ],
+  "prompt": "Đói.\nHáo hức.\nLo lắng.\nBối rối.\nChán.\nBị đau.\nThật ngầu.\nBình tĩnh."
  }
 ]
