@@ -1,8 +1,10 @@
-// Một chủ đề: lưới 12 thẻ (Xem thẻ), chạm để phóng to và nghe; nút vào Tìm hình và Lật thẻ.
+// Một chủ đề: lưới thẻ (Xem thẻ), chạm để phóng to và nghe; nút vào Tìm hình và Lật thẻ.
+// Chủ đề trộn có thêm nút xúc xắc để lấy bộ từ khác.
 
 import { say, sfx, stop } from '../audio.js';
-import { data } from '../data.js';
+import { data, shuffleMix } from '../data.js';
 import { go, home } from '../nav.js';
+import { store } from '../store.js';
 import { sayWord } from '../speech.js';
 import { h, icon, img, onTap, pic, replayAnim } from '../ui.js';
 
@@ -27,10 +29,16 @@ export function topic({ params }) {
   onTap(matchBtn, () => { sfx('pop'); go('memory', { id: t.id }); });
 
   el.append(
-    h('header', { class: 'bar' }, backBtn, titleBtn, h('div', { class: 'spacer' })),
+    h('header', { class: 'bar' }, backBtn, titleBtn, t.id === 'mix' ? reshuffleBtn() : h('div', { class: 'spacer' })),
     h('div', { class: 'scroll has-dock' }, grid),
     h('nav', { class: 'dock' }, findBtn, matchBtn),
   );
+
+  function reshuffleBtn() {
+    const b = h('button', { class: 'btn-round pressable', 'aria-label': 'Đổi bộ từ khác' }, img('dice'));
+    onTap(b, () => { sfx('flip'); shuffleMix(store.s.hidden); go('topic', { id: 'mix' }, true); });
+    return b;
+  }
 
   // ---------- Xem thẻ phóng to ----------
   function openViewer(start) {

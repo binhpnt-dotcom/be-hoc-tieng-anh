@@ -70,7 +70,7 @@ export function find({ params }) {
     target = pickTarget();
     used.add(target.id);
     locked = false;
-    const others = shuffle(t.words.filter((w) => w.id !== target.id)).slice(0, n - 1);
+    const others = shuffle(t.words.filter((w) => w.id !== target.id && w.en !== target.en)).slice(0, n - 1);
     const options = shuffle([target, ...others]);
 
     grid.className = `choices n${n}`;

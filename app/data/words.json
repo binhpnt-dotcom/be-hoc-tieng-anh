@@ -1,6 +1,11 @@
 {
   "version": 1,
   "note": "Danh sách từ của app. Mỗi từ có id (không trùng), en (tiếng Anh), vi (nghĩa tiếng Việt), q (câu hỏi trong trò Tìm hình, nếu khác mẫu của chủ đề), fluent (tên thư mục hình trong bộ Microsoft Fluent Emoji) hoặc draw (hình app tự vẽ).",
+  "mix": {
+    "id": "mix", "en": "Mix it up", "vi": "Trộn tất cả", "tint": "#EDE4FF", "size": 20,
+    "icons": ["cow", "apple", "car", "ball"],
+    "note": "Chủ đề trộn: mỗi lần mở lấy ngẫu nhiên size từ, lần lượt mỗi chủ đề đang hiện một từ, không trùng tên tiếng Anh."
+  },
   "topics": [
     {
       "id": "farm", "en": "Farm animals", "vi": "Con vật nông trại", "icon": "cow", "tint": "#FFE7C2",

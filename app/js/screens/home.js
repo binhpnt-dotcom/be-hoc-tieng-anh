@@ -1,12 +1,12 @@
-// Màn mở đầu và màn hình chính (20 chủ đề).
+// Màn mở đầu và màn hình chính (20 chủ đề, cộng ô "Mix it up" trộn từ của mọi chủ đề).
 
 import { say, sfx } from '../audio.js';
-import { data } from '../data.js';
+import { data, shuffleMix } from '../data.js';
 import { go, reset } from '../nav.js';
 import { offlineText, onOffline } from '../offline.js';
 import { sayHello } from '../speech.js';
 import { store, timeIsUp } from '../store.js';
-import { h, holdButton, icon, img, onTap, replayAnim, toast, topicIcon } from '../ui.js';
+import { h, holdButton, icon, img, onTap, pic, replayAnim, toast, topicIcon } from '../ui.js';
 
 export function splash() {
   const name = store.s.name.trim();
@@ -55,22 +55,31 @@ export function home() {
     onShort: () => toast(el, 'Bố mẹ giữ nút này 3 giây để mở khu phụ huynh'),
   });
 
-  const grid = h('div', { class: 'grid2' }, topics.map((t) => {
+  function tileFor(t, art, cls = '', before = null) {
     const tile = h('button', {
-      class: 'tile pressable',
+      class: `tile pressable ${cls}`,
       '--tint': t.tint,
       'aria-label': `${t.en} – ${t.vi}`,
-    }, topicIcon(t), h('div', { class: 'label' }, t.en));
+    }, art, h('div', { class: 'label' }, t.en));
     onTap(tile, () => {
       if (leaving) return;
       leaving = true;
       replayAnim(tile);
       sfx('tap');
+      before?.();
       say([{ id: `t-${t.id}`, text: t.en, lang: 'en' }]);
       navTimer = setTimeout(() => go('topic', { id: t.id }), 380);
     });
     return tile;
-  }));
+  }
+
+  // Ô trộn chỉ có nghĩa khi đang hiện từ hai chủ đề trở lên. Mỗi lần chạm vào lấy bộ từ mới.
+  const mix = data.mix;
+  const mixTile = mix && topics.length >= 2
+    ? tileFor(mix, h('div', { class: 'mosaic' }, mix.icons.map((id) => pic(data.word(id)))), 'mix', () => shuffleMix(s.hidden))
+    : null;
+
+  const grid = h('div', { class: 'grid2' }, mixTile, topics.map((t) => tileFor(t, topicIcon(t))));
 
   el.append(
     h('header', { class: 'bar' }, stickerBtn, h('div', { class: 'title' }, 'Bé học tiếng Anh'), parentBtn),

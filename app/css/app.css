@@ -199,6 +199,12 @@ button {
 
 .tile.card { background: var(--card); }
 
+/* Ô "Mix it up": rộng cả hàng, bốn hình nhỏ của bốn chủ đề */
+.tile.mix { grid-column: 1 / -1; min-height: 0; padding: 14px 12px 12px; }
+.tile.mix .mosaic { display: flex; justify-content: center; gap: 4%; width: 100%; }
+.tile.mix .mosaic .pic { width: 20%; }
+.tile.mix.tapped .mosaic .pic { animation: pop 0.45s ease; }
+
 .tile.tapped .pic { animation: pop 0.45s ease; }
 
 .hello {

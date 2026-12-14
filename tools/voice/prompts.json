@@ -1028,6 +1028,18 @@
   "prompt": "Who is hungry?\nWho is excited?\nWho is worried?\nWho is confused?\nWho is bored?\nWho is hurt?\nWho is cool?\nWho is calm?"
  },
  {
+  "file": "en/topics-2.mp3",
+  "lang": "en",
+  "kind": "topic",
+  "ids": [
+   "t-mix"
+  ],
+  "lines": [
+   "Mix it up."
+  ],
+  "prompt": "Mix it up."
+ },
+ {
   "file": "vi/farm-2.mp3",
   "lang": "vi",
   "kind": "word",

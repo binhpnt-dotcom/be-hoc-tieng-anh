@@ -44,7 +44,7 @@ for (const t of W.topics) {
   add('en', 'word', t.id, t.id, t.words.filter((w) => !recorded.en.has(w.id)).map((w) => ({ id: w.id, text: line(cap(w.en)) })));
   add('en', 'q', t.id, `q-${t.id}`, t.words.filter((w) => !recorded.en.has('q-' + w.id)).map((w) => ({ id: 'q-' + w.id, text: q(t, w) })));
 }
-add('en', 'topic', null, 'topics', W.topics.filter((t) => !recorded.en.has('t-' + t.id)).map((t) => ({ id: 't-' + t.id, text: line(t.en) })));
+add('en', 'topic', null, 'topics', [...W.topics, ...(W.mix ? [W.mix] : [])].filter((t) => !recorded.en.has('t-' + t.id)).map((t) => ({ id: 't-' + t.id, text: line(t.en) })));
 add('en', 'phrase', null, 'phrases', USED.filter((k) => !recorded.en.has('p-' + k)).map((k) => ({ id: 'p-' + k, text: PHRASES[k] })));
 for (const t of W.topics) {
   add('vi', 'word', t.id, t.id, t.words.filter((w) => !recorded.vi.has(w.id)).map((w) => ({ id: w.id, text: line(cap(w.vi)) })));

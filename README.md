@@ -1,6 +1,6 @@
 # Bé học tiếng Anh
 
-App web cho bé 3–4 tuổi học 387 từ tiếng Anh trong 20 chủ đề: hình to, chạm vào là đọc. Cài vào màn hình chính của iPhone và chơi được khi không có mạng.
+App web cho bé 3–4 tuổi học 387 từ tiếng Anh trong 20 chủ đề, cộng chủ đề "Mix it up" trộn ngẫu nhiên 20 từ của mọi chủ đề: hình to, chạm vào là đọc. Cài vào màn hình chính của iPhone và chơi được khi không có mạng.
 
 - **Xem thẻ**: chạm thẻ để nghe từ, đọc chậm lại, có thể bật thêm nghĩa tiếng Việt.
 - **Tìm hình**: nghe "Where is the …?" rồi chạm đúng hình. Số hình tăng dần khi bé làm tốt.
