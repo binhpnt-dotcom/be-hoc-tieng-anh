@@ -1,7 +1,7 @@
 // Lưu hình và giọng đọc vào máy để bé chơi được khi không có mạng.
 //
 // sw.js lưu phần khung app (HTML, JS, dữ liệu, khoảng 0,3 MB) ngay khi cài. Phần nặng (hình và mp3,
-// khoảng 16 MB) tải dần ở đây, từng file một: tắt app giữa chừng thì lần sau chỉ tải tiếp phần còn
+// khoảng 20 MB) tải dần ở đây, từng file một: tắt app giữa chừng thì lần sau chỉ tải tiếp phần còn
 // thiếu. Danh sách file kèm mã băm lấy từ offline.json (do tools/build-sw.mjs sinh ra); file nào đổi
 // nội dung thì mã băm đổi, bản cũ bị xóa và bản mới được tải về.
 

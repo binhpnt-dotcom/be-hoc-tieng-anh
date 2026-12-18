@@ -12,7 +12,7 @@ Mọi cài đặt và tiến độ chỉ lưu trên máy, không gửi đi đâu
 
 ## Cài lên iPhone
 
-Mở trang bằng Safari, bấm nút Chia sẻ, chọn **Thêm vào Màn hình chính**. Mở app từ màn hình chính khi có mạng và giữ app mở đến khi màn hình đầu hiện "Đã sẵn sàng chơi khi không có mạng" (app tải khoảng 16 MB hình và giọng đọc, tắt giữa chừng thì lần sau tải tiếp). Sau đó chơi được khi tắt mạng.
+Mở trang bằng Safari, bấm nút Chia sẻ, chọn **Thêm vào Màn hình chính**. Mở app từ màn hình chính khi có mạng và giữ app mở đến khi màn hình đầu hiện "Đã sẵn sàng chơi khi không có mạng" (app tải khoảng 20 MB hình và giọng đọc, tắt giữa chừng thì lần sau tải tiếp). Sau đó chơi được khi tắt mạng.
 
 ## Sửa app
 
@@ -26,8 +26,8 @@ Sau mỗi lần sửa file trong `app/`, chạy `node tools/build-sw.mjs` để 
 
 Chơi offline: `sw.js` lưu phần khung (HTML, JS, dữ liệu) khi cài; `js/offline.js` tải dần hình và mp3 theo `offline.json` vào bộ nhớ riêng, từng file một.
 
-Giọng đọc: mỗi chủ đề là một file mp3 đọc liền các câu. `tools/voice/manifest.json` ghi mốc thời gian từng câu, `tools/build-sw.mjs` sinh ra `app/audio/index.json`. Cách làm lại một file giọng: xem đầu các file `tools/voice/fetch-audio.mjs` và `tools/voice/split-lines.mjs`. Thêm từ mới: ghi vào `app/data/words.json`, chạy `python tools/fetch_emoji.py <thư mục tạm> app` (chỉ tải hình còn thiếu), rồi `node tools/voice/make-prompts.mjs` để ra danh sách câu chưa có giọng (gom thành file riêng như `en/farm-2.mp3`). Khi chưa thu giọng, app đọc các từ đó bằng giọng của máy.
+Giọng đọc: mỗi chủ đề là một file mp3 đọc liền các câu. `tools/voice/manifest.json` ghi mốc thời gian từng câu, `tools/build-sw.mjs` sinh ra `app/audio/index.json`. Cách làm lại một file giọng: xem đầu các file `tools/voice/fetch-audio.mjs` và `tools/voice/split-lines.mjs`. Thêm từ mới: ghi vào `app/data/words.json`, chạy `python tools/fetch_emoji.py <thư mục tạm> app` (chỉ tải hình còn thiếu), rồi `node tools/voice/make-prompts.mjs` để ra danh sách câu chưa có giọng (gom thành file riêng như `en/farm-2.mp3`). Khi chưa thu bằng ElevenLabs, chạy `python tools/voice/giong-tam.py` để đọc tạm bằng giọng Microsoft (cần gói `edge-tts`); lô tạm ghi `"temp": true` trong manifest và sẽ bị ghi đè khi thu bằng ElevenLabs. Câu chưa có file nào thì app đọc bằng giọng của máy.
 
 ## Nguồn
 
-Hình: [Microsoft Fluent Emoji](https://github.com/microsoft/fluentui-emoji) (MIT). Giọng đọc: [ElevenLabs](https://elevenlabs.io). Chi tiết trong `app/THIRD-PARTY-NOTICES.txt`.
+Hình: [Microsoft Fluent Emoji](https://github.com/microsoft/fluentui-emoji) (MIT). Giọng đọc: [ElevenLabs](https://elevenlabs.io), một số từ mới tạm dùng giọng đọc của Microsoft. Chi tiết trong `app/THIRD-PARTY-NOTICES.txt`.

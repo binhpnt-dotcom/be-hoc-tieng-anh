@@ -27,3 +27,5 @@ Bé học tiếng Anh dùng các tài nguyên sau của bên thứ ba.
 
 2. Giọng đọc: tạo bằng ElevenLabs (https://elevenlabs.io), giọng "Gift" (tiếng Anh)
    và "Linh" (tiếng Việt). Dùng cho mục đích cá nhân, không thương mại.
+   Một số từ mới thêm (các file audio/*-2.mp3) tạm đọc bằng giọng Microsoft "Ava" (tiếng Anh) và
+   "HoaiMy" (tiếng Việt) qua tính năng đọc to của trình duyệt Edge, cho tới khi thu lại bằng ElevenLabs.

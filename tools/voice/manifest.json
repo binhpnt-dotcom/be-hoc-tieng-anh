@@ -1,5 +1,5 @@
 {
-  "note": "Danh mục file giọng thu sẵn. Mỗi lô là một file mp3 đọc nhiều câu liền nhau; t là mốc [bắt đầu, kết thúc] (giây) của từng câu, do ElevenLabs trả về. kind: word = từ trong chủ đề, q = câu hỏi của từ, topic = tên chủ đề, phrase = câu khen/nhắc (cần ids). use: false = bản thử, không dùng trong app. session = mã lần tạo trên ElevenLabs. Tải lại/ghi mốc: node tools/voice/fetch-audio.mjs <kết quả get_flow_run_status>.json. Sửa xong chạy: node tools/build-sw.mjs Lô kind word/q ghi sẵn ids (danh sách từ được đọc trong file), nên thêm từ mới vào chủ đề không làm lệch giọng đã thu; từ chưa thu giọng thì app đọc bằng giọng của máy.",
+  "note": "Danh mục file giọng thu sẵn. Mỗi lô là một file mp3 đọc nhiều câu liền nhau; t là mốc [bắt đầu, kết thúc] (giây) của từng câu, do ElevenLabs trả về. kind: word = từ trong chủ đề, q = câu hỏi của từ, topic = tên chủ đề, phrase = câu khen/nhắc (cần ids). use: false = bản thử, không dùng trong app. session = mã lần tạo trên ElevenLabs. Tải lại/ghi mốc: node tools/voice/fetch-audio.mjs <kết quả get_flow_run_status>.json. Sửa xong chạy: node tools/build-sw.mjs Lô kind word/q ghi sẵn ids (danh sách từ được đọc trong file), nên thêm từ mới vào chủ đề không làm lệch giọng đã thu; từ chưa thu giọng thì app đọc bằng giọng của máy. temp: true = giọng tạm (Microsoft, tools/voice/giong-tam.py), thu bằng ElevenLabs thì thay.",
   "voices": {
     "en": {
       "name": "Gift - Bright, Crystal-Clear & Friendly",
@@ -4609,6 +4609,3130 @@
         "climb",
         "ride",
         "kiss"
+      ]
+    },
+    {
+      "file": "en/farm-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "farm",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 9.336,
+      "t": [
+        [
+          0.1,
+          0.878
+        ],
+        [
+          1.348,
+          1.945
+        ],
+        [
+          2.404,
+          3.085
+        ],
+        [
+          3.556,
+          4.25
+        ],
+        [
+          4.708,
+          5.402
+        ],
+        [
+          5.86,
+          6.638
+        ],
+        [
+          7.108,
+          7.858
+        ],
+        [
+          8.308,
+          8.975
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "rooster",
+        "chick",
+        "goose",
+        "buffalo",
+        "llama",
+        "mouse",
+        "hamster",
+        "parrot"
+      ]
+    },
+    {
+      "file": "en/q-farm-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "farm",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 12.336,
+      "t": [
+        [
+          0.1,
+          1.225
+        ],
+        [
+          1.684,
+          2.726
+        ],
+        [
+          3.196,
+          4.279
+        ],
+        [
+          4.732,
+          5.885
+        ],
+        [
+          6.34,
+          7.354
+        ],
+        [
+          7.804,
+          8.915
+        ],
+        [
+          9.388,
+          10.471
+        ],
+        [
+          10.924,
+          11.966
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-rooster",
+        "q-chick",
+        "q-goose",
+        "q-buffalo",
+        "q-llama",
+        "q-mouse",
+        "q-hamster",
+        "q-parrot"
+      ]
+    },
+    {
+      "file": "en/wild-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "wild",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 9.576,
+      "t": [
+        [
+          0.1,
+          0.794
+        ],
+        [
+          1.252,
+          1.877
+        ],
+        [
+          2.332,
+          3.04
+        ],
+        [
+          3.508,
+          4.216
+        ],
+        [
+          4.684,
+          5.531
+        ],
+        [
+          6.004,
+          6.629
+        ],
+        [
+          7.084,
+          7.945
+        ],
+        [
+          8.404,
+          9.21
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "rhino",
+        "camel",
+        "koala",
+        "gorilla",
+        "crocodile",
+        "owl",
+        "squirrel",
+        "polarbear"
+      ]
+    },
+    {
+      "file": "en/q-wild-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "wild",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 12.552,
+      "t": [
+        [
+          0.1,
+          1.142
+        ],
+        [
+          1.612,
+          2.64
+        ],
+        [
+          3.1,
+          4.225
+        ],
+        [
+          4.684,
+          5.74
+        ],
+        [
+          6.196,
+          7.502
+        ],
+        [
+          7.972,
+          8.916
+        ],
+        [
+          9.388,
+          10.555
+        ],
+        [
+          11.02,
+          12.187
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-rhino",
+        "q-camel",
+        "q-koala",
+        "q-gorilla",
+        "q-crocodile",
+        "q-owl",
+        "q-squirrel",
+        "q-polarbear"
+      ]
+    },
+    {
+      "file": "en/sea-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "sea",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 6.744,
+      "t": [
+        [
+          0.1,
+          0.781
+        ],
+        [
+          1.252,
+          2.169
+        ],
+        [
+          2.62,
+          3.162
+        ],
+        [
+          3.628,
+          4.225
+        ],
+        [
+          4.684,
+          5.378
+        ],
+        [
+          5.836,
+          6.378
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "penguin",
+        "pufferfish",
+        "shell",
+        "coral",
+        "oyster",
+        "otter"
+      ]
+    },
+    {
+      "file": "en/q-sea-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "sea",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 9.168,
+      "t": [
+        [
+          0.1,
+          1.1
+        ],
+        [
+          1.564,
+          2.842
+        ],
+        [
+          3.292,
+          4.306
+        ],
+        [
+          4.756,
+          5.853
+        ],
+        [
+          6.316,
+          7.372
+        ],
+        [
+          7.828,
+          8.8
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-penguin",
+        "q-pufferfish",
+        "q-shell",
+        "q-coral",
+        "q-oyster",
+        "q-otter"
+      ]
+    },
+    {
+      "file": "en/bugs-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "bugs",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 9.6,
+      "t": [
+        [
+          0.1,
+          0.794
+        ],
+        [
+          1.252,
+          2.141
+        ],
+        [
+          2.596,
+          3.221
+        ],
+        [
+          3.676,
+          4.551
+        ],
+        [
+          5.02,
+          5.839
+        ],
+        [
+          6.292,
+          7.098
+        ],
+        [
+          7.564,
+          8.05
+        ],
+        [
+          8.524,
+          9.232
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "fly",
+        "mosquito",
+        "lizard",
+        "scorpion",
+        "hedgehog",
+        "cockroach",
+        "bat",
+        "germ"
+      ]
+    },
+    {
+      "file": "en/q-bugs-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "bugs",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 12.72,
+      "t": [
+        [
+          0.1,
+          1.128
+        ],
+        [
+          1.588,
+          2.824
+        ],
+        [
+          3.292,
+          4.32
+        ],
+        [
+          4.78,
+          5.974
+        ],
+        [
+          6.436,
+          7.728
+        ],
+        [
+          8.188,
+          9.466
+        ],
+        [
+          9.916,
+          10.805
+        ],
+        [
+          11.26,
+          12.357
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-fly",
+        "q-mosquito",
+        "q-lizard",
+        "q-scorpion",
+        "q-hedgehog",
+        "q-cockroach",
+        "q-bat",
+        "q-germ"
+      ]
+    },
+    {
+      "file": "en/fruits-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "fruits",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 8.64,
+      "t": [
+        [
+          0.1,
+          0.753
+        ],
+        [
+          1.204,
+          1.829
+        ],
+        [
+          2.284,
+          2.937
+        ],
+        [
+          3.388,
+          4.444
+        ],
+        [
+          4.9,
+          5.789
+        ],
+        [
+          6.244,
+          7.147
+        ],
+        [
+          7.612,
+          8.279
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "peach",
+        "kiwi",
+        "melon",
+        "blueberries",
+        "avocado",
+        "greenapple",
+        "olive"
+      ]
+    },
+    {
+      "file": "en/q-fruits-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "fruits",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 11.328,
+      "t": [
+        [
+          0.1,
+          1.197
+        ],
+        [
+          1.66,
+          2.716
+        ],
+        [
+          3.172,
+          4.2
+        ],
+        [
+          4.66,
+          5.979
+        ],
+        [
+          6.436,
+          7.686
+        ],
+        [
+          8.14,
+          9.432
+        ],
+        [
+          9.892,
+          10.975
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-peach",
+        "q-kiwi",
+        "q-melon",
+        "q-blueberries",
+        "q-avocado",
+        "q-greenapple",
+        "q-olive"
+      ]
+    },
+    {
+      "file": "en/veg-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "veg",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 9.936,
+      "t": [
+        [
+          0.1,
+          0.725
+        ],
+        [
+          1.18,
+          2.305
+        ],
+        [
+          2.764,
+          3.556
+        ],
+        [
+          4.012,
+          4.734
+        ],
+        [
+          5.188,
+          5.924
+        ],
+        [
+          6.388,
+          7.096
+        ],
+        [
+          7.564,
+          8.3
+        ],
+        [
+          8.764,
+          9.57
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "chili",
+        "sweetpotato",
+        "lettuce",
+        "peas",
+        "beans",
+        "ginger",
+        "peanuts",
+        "chestnut"
+      ]
+    },
+    {
+      "file": "en/q-veg-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "veg",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 12.792,
+      "t": [
+        [
+          0.1,
+          1.183
+        ],
+        [
+          1.636,
+          3.08
+        ],
+        [
+          3.532,
+          4.643
+        ],
+        [
+          5.116,
+          6.102
+        ],
+        [
+          6.556,
+          7.653
+        ],
+        [
+          8.116,
+          9.227
+        ],
+        [
+          9.7,
+          10.756
+        ],
+        [
+          11.212,
+          12.434
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-chili",
+        "q-sweetpotato",
+        "q-lettuce",
+        "q-peas",
+        "q-beans",
+        "q-ginger",
+        "q-peanuts",
+        "q-chestnut"
+      ]
+    },
+    {
+      "file": "en/food-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "food",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 9.408,
+      "t": [
+        [
+          0.1,
+          0.767
+        ],
+        [
+          1.228,
+          2.075
+        ],
+        [
+          2.548,
+          3.645
+        ],
+        [
+          4.108,
+          4.733
+        ],
+        [
+          5.188,
+          5.91
+        ],
+        [
+          6.364,
+          6.92
+        ],
+        [
+          7.372,
+          8.025
+        ],
+        [
+          8.476,
+          9.045
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "pizza",
+        "hamburger",
+        "fries",
+        "candy",
+        "chocolate",
+        "honey",
+        "donut",
+        "meat"
+      ]
+    },
+    {
+      "file": "en/q-food-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "food",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 12.408,
+      "t": [
+        [
+          0.1,
+          1.086
+        ],
+        [
+          1.54,
+          2.665
+        ],
+        [
+          3.124,
+          4.541
+        ],
+        [
+          4.996,
+          5.996
+        ],
+        [
+          6.46,
+          7.668
+        ],
+        [
+          8.14,
+          9.057
+        ],
+        [
+          9.508,
+          10.633
+        ],
+        [
+          11.092,
+          12.05
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-pizza",
+        "q-hamburger",
+        "q-fries",
+        "q-candy",
+        "q-chocolate",
+        "q-honey",
+        "q-donut",
+        "q-meat"
+      ]
+    },
+    {
+      "file": "en/colors-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "colors",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 4.848,
+      "t": [
+        [
+          0.1,
+          0.794
+        ],
+        [
+          1.252,
+          2.113
+        ],
+        [
+          2.572,
+          3.419
+        ],
+        [
+          3.892,
+          4.475
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "c-silver",
+        "c-lightblue",
+        "c-darkblue",
+        "c-beige"
+      ]
+    },
+    {
+      "file": "en/q-colors-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "colors",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 6.816,
+      "t": [
+        [
+          0.1,
+          1.239
+        ],
+        [
+          1.708,
+          3.027
+        ],
+        [
+          3.484,
+          4.831
+        ],
+        [
+          5.284,
+          6.451
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-c-silver",
+        "q-c-lightblue",
+        "q-c-darkblue",
+        "q-c-beige"
+      ]
+    },
+    {
+      "file": "en/numbers-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "numbers",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 10.392,
+      "t": [
+        [
+          0.1,
+          0.892
+        ],
+        [
+          1.348,
+          2.181
+        ],
+        [
+          2.644,
+          3.491
+        ],
+        [
+          3.964,
+          4.853
+        ],
+        [
+          5.308,
+          6.308
+        ],
+        [
+          6.772,
+          7.536
+        ],
+        [
+          7.996,
+          8.899
+        ],
+        [
+          9.364,
+          10.031
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "n-13",
+        "n-14",
+        "n-15",
+        "n-16",
+        "n-17",
+        "n-18",
+        "n-19",
+        "n-20"
+      ]
+    },
+    {
+      "file": "en/q-numbers-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "numbers",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 14.304,
+      "t": [
+        [
+          0.1,
+          1.447
+        ],
+        [
+          1.9,
+          3.261
+        ],
+        [
+          3.724,
+          5.113
+        ],
+        [
+          5.572,
+          6.919
+        ],
+        [
+          7.372,
+          8.816
+        ],
+        [
+          9.268,
+          10.504
+        ],
+        [
+          10.972,
+          12.333
+        ],
+        [
+          12.796,
+          13.935
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-n-13",
+        "q-n-14",
+        "q-n-15",
+        "q-n-16",
+        "q-n-17",
+        "q-n-18",
+        "q-n-19",
+        "q-n-20"
+      ]
+    },
+    {
+      "file": "en/shapes-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "shapes",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 5.376,
+      "t": [
+        [
+          0.1,
+          0.933
+        ],
+        [
+          1.396,
+          2.188
+        ],
+        [
+          2.644,
+          3.672
+        ],
+        [
+          4.132,
+          5.021
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "s-octagon",
+        "s-crescent",
+        "s-semicircle",
+        "s-trapezoid"
+      ]
+    },
+    {
+      "file": "en/q-shapes-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "shapes",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 6.864,
+      "t": [
+        [
+          0.1,
+          1.322
+        ],
+        [
+          1.78,
+          2.933
+        ],
+        [
+          3.388,
+          4.735
+        ],
+        [
+          5.188,
+          6.507
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-s-octagon",
+        "q-s-crescent",
+        "q-s-semicircle",
+        "q-s-trapezoid"
+      ]
+    },
+    {
+      "file": "en/body-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "body",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 6.576,
+      "t": [
+        [
+          0.1,
+          0.739
+        ],
+        [
+          1.204,
+          1.787
+        ],
+        [
+          2.26,
+          2.871
+        ],
+        [
+          3.34,
+          4.048
+        ],
+        [
+          4.516,
+          5.294
+        ],
+        [
+          5.764,
+          6.222
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "brain",
+        "heart",
+        "bone",
+        "lungs",
+        "nails",
+        "hair"
+      ]
+    },
+    {
+      "file": "en/q-body-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "body",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 8.928,
+      "t": [
+        [
+          0.1,
+          1.128
+        ],
+        [
+          1.588,
+          2.588
+        ],
+        [
+          3.052,
+          4.052
+        ],
+        [
+          4.516,
+          5.655
+        ],
+        [
+          6.124,
+          7.18
+        ],
+        [
+          7.636,
+          8.567
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-brain",
+        "q-heart",
+        "q-bone",
+        "q-lungs",
+        "q-nails",
+        "q-hair"
+      ]
+    },
+    {
+      "file": "en/people-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "people",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 9.384,
+      "t": [
+        [
+          0.1,
+          0.794
+        ],
+        [
+          1.252,
+          1.794
+        ],
+        [
+          2.26,
+          2.899
+        ],
+        [
+          3.364,
+          4.253
+        ],
+        [
+          4.708,
+          5.305
+        ],
+        [
+          5.764,
+          6.458
+        ],
+        [
+          6.916,
+          7.763
+        ],
+        [
+          8.236,
+          9.028
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "farmer",
+        "cook",
+        "pilot",
+        "astronaut",
+        "builder",
+        "artist",
+        "student",
+        "princess"
+      ]
+    },
+    {
+      "file": "en/q-people-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "people",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 12.528,
+      "t": [
+        [
+          0.1,
+          1.156
+        ],
+        [
+          1.612,
+          2.612
+        ],
+        [
+          3.076,
+          4.187
+        ],
+        [
+          4.66,
+          5.882
+        ],
+        [
+          6.34,
+          7.368
+        ],
+        [
+          7.828,
+          8.939
+        ],
+        [
+          9.412,
+          10.579
+        ],
+        [
+          11.044,
+          12.169
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-farmer",
+        "q-cook",
+        "q-pilot",
+        "q-astronaut",
+        "q-builder",
+        "q-artist",
+        "q-student",
+        "q-princess"
+      ]
+    },
+    {
+      "file": "en/clothes-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "clothes",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 9.552,
+      "t": [
+        [
+          0.1,
+          0.739
+        ],
+        [
+          1.204,
+          2.037
+        ],
+        [
+          2.5,
+          3.222
+        ],
+        [
+          3.676,
+          4.204
+        ],
+        [
+          4.66,
+          5.813
+        ],
+        [
+          6.268,
+          6.893
+        ],
+        [
+          7.348,
+          7.987
+        ],
+        [
+          8.452,
+          9.202
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "boots",
+        "sandals",
+        "shorts",
+        "tie",
+        "sunglasses",
+        "crown",
+        "ribbon",
+        "watch"
+      ]
+    },
+    {
+      "file": "en/q-clothes-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "clothes",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 12.528,
+      "t": [
+        [
+          0.1,
+          1.142
+        ],
+        [
+          1.612,
+          2.751
+        ],
+        [
+          3.22,
+          4.359
+        ],
+        [
+          4.828,
+          5.772
+        ],
+        [
+          6.244,
+          7.591
+        ],
+        [
+          8.044,
+          9.113
+        ],
+        [
+          9.58,
+          10.566
+        ],
+        [
+          11.02,
+          12.173
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-boots",
+        "q-sandals",
+        "q-shorts",
+        "q-tie",
+        "q-sunglasses",
+        "q-crown",
+        "q-ribbon",
+        "q-watch"
+      ]
+    },
+    {
+      "file": "en/toys-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "toys",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 10.32,
+      "t": [
+        [
+          0.1,
+          0.767
+        ],
+        [
+          1.228,
+          1.964
+        ],
+        [
+          2.428,
+          3.15
+        ],
+        [
+          3.604,
+          4.34
+        ],
+        [
+          4.804,
+          5.512
+        ],
+        [
+          5.98,
+          6.855
+        ],
+        [
+          7.324,
+          8.588
+        ],
+        [
+          9.052,
+          9.955
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "dice",
+        "guitar",
+        "piano",
+        "trumpet",
+        "scooter",
+        "skateboard",
+        "wand",
+        "basketball"
+      ]
+    },
+    {
+      "file": "en/q-toys-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "toys",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 13.176,
+      "t": [
+        [
+          0.1,
+          1.142
+        ],
+        [
+          1.612,
+          2.654
+        ],
+        [
+          3.124,
+          4.221
+        ],
+        [
+          4.684,
+          5.865
+        ],
+        [
+          6.316,
+          7.385
+        ],
+        [
+          7.852,
+          9.06
+        ],
+        [
+          9.532,
+          11.032
+        ],
+        [
+          11.5,
+          12.819
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-dice",
+        "q-guitar",
+        "q-piano",
+        "q-trumpet",
+        "q-scooter",
+        "q-skateboard",
+        "q-wand",
+        "q-basketball"
+      ]
+    },
+    {
+      "file": "en/vehicles-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "vehicles",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 10.296,
+      "t": [
+        [
+          0.1,
+          0.961
+        ],
+        [
+          1.42,
+          2.114
+        ],
+        [
+          2.572,
+          3.253
+        ],
+        [
+          3.724,
+          4.349
+        ],
+        [
+          4.804,
+          5.651
+        ],
+        [
+          6.124,
+          6.971
+        ],
+        [
+          7.444,
+          8.333
+        ],
+        [
+          8.788,
+          9.927
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "policecar",
+        "taxi",
+        "tractor",
+        "ship",
+        "racecar",
+        "speedboat",
+        "cablecar",
+        "ufo"
+      ]
+    },
+    {
+      "file": "en/q-vehicles-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "vehicles",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 13.392,
+      "t": [
+        [
+          0.1,
+          1.433
+        ],
+        [
+          1.9,
+          2.956
+        ],
+        [
+          3.412,
+          4.523
+        ],
+        [
+          4.996,
+          6.065
+        ],
+        [
+          6.532,
+          7.726
+        ],
+        [
+          8.188,
+          9.369
+        ],
+        [
+          9.82,
+          11.098
+        ],
+        [
+          11.548,
+          13.034
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-policecar",
+        "q-taxi",
+        "q-tractor",
+        "q-ship",
+        "q-racecar",
+        "q-speedboat",
+        "q-cablecar",
+        "q-ufo"
+      ]
+    },
+    {
+      "file": "en/house-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "house",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 9.312,
+      "t": [
+        [
+          0.1,
+          0.767
+        ],
+        [
+          1.228,
+          1.867
+        ],
+        [
+          2.332,
+          2.999
+        ],
+        [
+          3.46,
+          4.071
+        ],
+        [
+          4.54,
+          5.443
+        ],
+        [
+          5.908,
+          6.547
+        ],
+        [
+          7.012,
+          7.776
+        ],
+        [
+          8.236,
+          8.958
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "shower",
+        "ladder",
+        "broom",
+        "bucket",
+        "trashcan",
+        "picture",
+        "computer",
+        "basket"
+      ]
+    },
+    {
+      "file": "en/q-house-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "house",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 12.456,
+      "t": [
+        [
+          0.1,
+          1.156
+        ],
+        [
+          1.612,
+          2.626
+        ],
+        [
+          3.076,
+          4.145
+        ],
+        [
+          4.612,
+          5.668
+        ],
+        [
+          6.124,
+          7.388
+        ],
+        [
+          7.852,
+          8.838
+        ],
+        [
+          9.292,
+          10.459
+        ],
+        [
+          10.924,
+          12.091
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-shower",
+        "q-ladder",
+        "q-broom",
+        "q-bucket",
+        "q-trashcan",
+        "q-picture",
+        "q-computer",
+        "q-basket"
+      ]
+    },
+    {
+      "file": "en/things-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "things",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 9.36,
+      "t": [
+        [
+          0.1,
+          1.044
+        ],
+        [
+          1.516,
+          2.155
+        ],
+        [
+          2.62,
+          3.412
+        ],
+        [
+          3.868,
+          4.66
+        ],
+        [
+          5.116,
+          5.81
+        ],
+        [
+          6.268,
+          6.907
+        ],
+        [
+          7.372,
+          8.039
+        ],
+        [
+          8.5,
+          9.0
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "chopsticks",
+        "fork",
+        "scissors",
+        "paintbrush",
+        "ruler",
+        "hammer",
+        "box",
+        "bell"
+      ]
+    },
+    {
+      "file": "en/q-things-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "things",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 12.552,
+      "t": [
+        [
+          0.1,
+          1.35
+        ],
+        [
+          1.804,
+          2.915
+        ],
+        [
+          3.388,
+          4.444
+        ],
+        [
+          4.9,
+          6.192
+        ],
+        [
+          6.652,
+          7.735
+        ],
+        [
+          8.188,
+          9.174
+        ],
+        [
+          9.628,
+          10.767
+        ],
+        [
+          11.236,
+          12.18
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-chopsticks",
+        "q-fork",
+        "q-scissors",
+        "q-paintbrush",
+        "q-ruler",
+        "q-hammer",
+        "q-box",
+        "q-bell"
+      ]
+    },
+    {
+      "file": "en/nature-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "nature",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 9.504,
+      "t": [
+        [
+          0.1,
+          0.767
+        ],
+        [
+          1.228,
+          2.006
+        ],
+        [
+          2.476,
+          3.17
+        ],
+        [
+          3.628,
+          4.211
+        ],
+        [
+          4.684,
+          5.517
+        ],
+        [
+          5.98,
+          6.841
+        ],
+        [
+          7.3,
+          7.981
+        ],
+        [
+          8.452,
+          9.146
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "wind",
+        "lightning",
+        "fire",
+        "rock",
+        "cactus",
+        "volcano",
+        "earth",
+        "beach"
+      ]
+    },
+    {
+      "file": "en/q-nature-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "nature",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 12.576,
+      "t": [
+        [
+          0.1,
+          1.142
+        ],
+        [
+          1.612,
+          2.765
+        ],
+        [
+          3.22,
+          4.276
+        ],
+        [
+          4.732,
+          5.704
+        ],
+        [
+          6.172,
+          7.436
+        ],
+        [
+          7.9,
+          9.178
+        ],
+        [
+          9.628,
+          10.656
+        ],
+        [
+          11.116,
+          12.213
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-wind",
+        "q-lightning",
+        "q-fire",
+        "q-rock",
+        "q-cactus",
+        "q-volcano",
+        "q-earth",
+        "q-beach"
+      ]
+    },
+    {
+      "file": "en/actions-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "actions",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 9.528,
+      "t": [
+        [
+          0.1,
+          0.711
+        ],
+        [
+          1.18,
+          2.069
+        ],
+        [
+          2.524,
+          3.052
+        ],
+        [
+          3.508,
+          4.202
+        ],
+        [
+          4.66,
+          5.285
+        ],
+        [
+          5.74,
+          6.309
+        ],
+        [
+          6.772,
+          7.689
+        ],
+        [
+          8.14,
+          9.168
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "drink",
+        "bath",
+        "write",
+        "laugh",
+        "hug",
+        "think",
+        "sneeze",
+        "shake"
+      ]
+    },
+    {
+      "file": "en/q-actions-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "actions",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 12.096,
+      "t": [
+        [
+          0.1,
+          1.072
+        ],
+        [
+          1.54,
+          2.804
+        ],
+        [
+          3.268,
+          4.185
+        ],
+        [
+          4.636,
+          5.622
+        ],
+        [
+          6.076,
+          6.993
+        ],
+        [
+          7.444,
+          8.416
+        ],
+        [
+          8.884,
+          9.912
+        ],
+        [
+          10.372,
+          11.733
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-drink",
+        "q-bath",
+        "q-write",
+        "q-laugh",
+        "q-hug",
+        "q-think",
+        "q-sneeze",
+        "q-shake"
+      ]
+    },
+    {
+      "file": "en/feelings-2.mp3",
+      "lang": "en",
+      "kind": "word",
+      "topic": "feelings",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 9.12,
+      "t": [
+        [
+          0.1,
+          0.781
+        ],
+        [
+          1.252,
+          2.113
+        ],
+        [
+          2.572,
+          3.211
+        ],
+        [
+          3.676,
+          4.579
+        ],
+        [
+          5.044,
+          5.544
+        ],
+        [
+          6.004,
+          6.657
+        ],
+        [
+          7.108,
+          7.636
+        ],
+        [
+          8.092,
+          8.759
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "hungry",
+        "excited",
+        "worried",
+        "confused",
+        "bored",
+        "hurt",
+        "cool",
+        "calm"
+      ]
+    },
+    {
+      "file": "en/q-feelings-2.mp3",
+      "lang": "en",
+      "kind": "q",
+      "topic": "feelings",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 11.136,
+      "t": [
+        [
+          0.1,
+          1.1
+        ],
+        [
+          1.564,
+          2.592
+        ],
+        [
+          3.052,
+          3.941
+        ],
+        [
+          4.396,
+          5.618
+        ],
+        [
+          6.076,
+          6.895
+        ],
+        [
+          7.348,
+          8.195
+        ],
+        [
+          8.668,
+          9.501
+        ],
+        [
+          9.964,
+          10.783
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "q-hungry",
+        "q-excited",
+        "q-worried",
+        "q-confused",
+        "q-bored",
+        "q-hurt",
+        "q-cool",
+        "q-calm"
+      ]
+    },
+    {
+      "file": "en/topics-2.mp3",
+      "lang": "en",
+      "kind": "topic",
+      "model": "edge-tts",
+      "voice": "en-US-AvaNeural",
+      "temp": true,
+      "dur": 1.2,
+      "t": [
+        [
+          0.1,
+          0.85
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "t-mix"
+      ]
+    },
+    {
+      "file": "vi/farm-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "farm",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 10.248,
+      "t": [
+        [
+          0.161,
+          1.092
+        ],
+        [
+          1.597,
+          2.236
+        ],
+        [
+          2.739,
+          3.364
+        ],
+        [
+          3.867,
+          4.478
+        ],
+        [
+          4.981,
+          6.176
+        ],
+        [
+          6.675,
+          7.259
+        ],
+        [
+          7.765,
+          8.779
+        ],
+        [
+          9.291,
+          9.875
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "rooster",
+        "chick",
+        "goose",
+        "buffalo",
+        "llama",
+        "mouse",
+        "hamster",
+        "parrot"
+      ]
+    },
+    {
+      "file": "vi/wild-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "wild",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 9.384,
+      "t": [
+        [
+          0.147,
+          0.994
+        ],
+        [
+          1.529,
+          2.474
+        ],
+        [
+          2.979,
+          3.604
+        ],
+        [
+          4.093,
+          4.593
+        ],
+        [
+          5.091,
+          5.661
+        ],
+        [
+          6.171,
+          6.727
+        ],
+        [
+          7.227,
+          7.797
+        ],
+        [
+          8.293,
+          9.029
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "rhino",
+        "camel",
+        "koala",
+        "gorilla",
+        "crocodile",
+        "owl",
+        "squirrel",
+        "polarbear"
+      ]
+    },
+    {
+      "file": "vi/sea-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "sea",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 6.792,
+      "t": [
+        [
+          0.133,
+          0.967
+        ],
+        [
+          1.467,
+          1.939
+        ],
+        [
+          2.451,
+          2.993
+        ],
+        [
+          3.493,
+          4.174
+        ],
+        [
+          4.683,
+          5.308
+        ],
+        [
+          5.811,
+          6.422
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "penguin",
+        "pufferfish",
+        "shell",
+        "coral",
+        "oyster",
+        "otter"
+      ]
+    },
+    {
+      "file": "vi/fruits-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "fruits",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 8.616,
+      "t": [
+        [
+          0.133,
+          0.758
+        ],
+        [
+          1.261,
+          2.206
+        ],
+        [
+          2.701,
+          3.312
+        ],
+        [
+          3.805,
+          4.597
+        ],
+        [
+          5.115,
+          5.74
+        ],
+        [
+          6.257,
+          6.84
+        ],
+        [
+          7.347,
+          8.25
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "peach",
+        "kiwi",
+        "melon",
+        "blueberries",
+        "avocado",
+        "greenapple",
+        "olive"
+      ]
+    },
+    {
+      "file": "vi/veg-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "veg",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 9.624,
+      "t": [
+        [
+          0.147,
+          0.703
+        ],
+        [
+          1.189,
+          1.828
+        ],
+        [
+          2.331,
+          3.123
+        ],
+        [
+          3.613,
+          4.627
+        ],
+        [
+          5.111,
+          5.736
+        ],
+        [
+          6.243,
+          6.827
+        ],
+        [
+          7.333,
+          8.042
+        ],
+        [
+          8.519,
+          9.256
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "chili",
+        "sweetpotato",
+        "lettuce",
+        "peas",
+        "beans",
+        "ginger",
+        "peanuts",
+        "chestnut"
+      ]
+    },
+    {
+      "file": "vi/food-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "food",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 10.056,
+      "t": [
+        [
+          0.147,
+          1.106
+        ],
+        [
+          1.611,
+          2.82
+        ],
+        [
+          3.325,
+          4.242
+        ],
+        [
+          4.755,
+          5.339
+        ],
+        [
+          5.845,
+          6.734
+        ],
+        [
+          7.237,
+          7.835
+        ],
+        [
+          8.355,
+          8.98
+        ],
+        [
+          9.469,
+          9.692
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "pizza",
+        "hamburger",
+        "fries",
+        "candy",
+        "chocolate",
+        "honey",
+        "donut",
+        "meat"
+      ]
+    },
+    {
+      "file": "vi/colors-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "colors",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 5.664,
+      "t": [
+        [
+          0.133,
+          0.744
+        ],
+        [
+          1.237,
+          2.404
+        ],
+        [
+          2.893,
+          4.143
+        ],
+        [
+          4.645,
+          5.312
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "c-silver",
+        "c-lightblue",
+        "c-darkblue",
+        "c-beige"
+      ]
+    },
+    {
+      "file": "vi/numbers-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "numbers",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 11.472,
+      "t": [
+        [
+          0.133,
+          1.05
+        ],
+        [
+          1.549,
+          2.494
+        ],
+        [
+          3.003,
+          3.934
+        ],
+        [
+          4.429,
+          5.374
+        ],
+        [
+          5.883,
+          6.842
+        ],
+        [
+          7.333,
+          8.278
+        ],
+        [
+          8.773,
+          9.704
+        ],
+        [
+          10.203,
+          11.12
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "n-13",
+        "n-14",
+        "n-15",
+        "n-16",
+        "n-17",
+        "n-18",
+        "n-19",
+        "n-20"
+      ]
+    },
+    {
+      "file": "vi/shapes-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "shapes",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 5.4,
+      "t": [
+        [
+          0.133,
+          0.994
+        ],
+        [
+          1.487,
+          2.46
+        ],
+        [
+          2.951,
+          3.896
+        ],
+        [
+          4.367,
+          5.048
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "s-octagon",
+        "s-crescent",
+        "s-semicircle",
+        "s-trapezoid"
+      ]
+    },
+    {
+      "file": "vi/body-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "body",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 6.792,
+      "t": [
+        [
+          0.133,
+          0.828
+        ],
+        [
+          1.347,
+          1.944
+        ],
+        [
+          2.437,
+          3.062
+        ],
+        [
+          3.565,
+          4.246
+        ],
+        [
+          4.741,
+          5.394
+        ],
+        [
+          5.893,
+          6.435
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "brain",
+        "heart",
+        "bone",
+        "lungs",
+        "nails",
+        "hair"
+      ]
+    },
+    {
+      "file": "vi/people-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "people",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 9.744,
+      "t": [
+        [
+          0.133,
+          1.008
+        ],
+        [
+          1.501,
+          2.085
+        ],
+        [
+          2.581,
+          3.137
+        ],
+        [
+          3.637,
+          4.596
+        ],
+        [
+          5.115,
+          5.99
+        ],
+        [
+          6.479,
+          7.188
+        ],
+        [
+          7.679,
+          8.277
+        ],
+        [
+          8.787,
+          9.384
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "farmer",
+        "cook",
+        "pilot",
+        "astronaut",
+        "builder",
+        "artist",
+        "student",
+        "princess"
+      ]
+    },
+    {
+      "file": "vi/clothes-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "clothes",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 9.528,
+      "t": [
+        [
+          0.133,
+          0.772
+        ],
+        [
+          1.261,
+          1.845
+        ],
+        [
+          2.355,
+          3.022
+        ],
+        [
+          3.531,
+          4.059
+        ],
+        [
+          4.563,
+          5.16
+        ],
+        [
+          5.653,
+          6.292
+        ],
+        [
+          6.795,
+          7.42
+        ],
+        [
+          7.909,
+          9.159
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "boots",
+        "sandals",
+        "shorts",
+        "tie",
+        "sunglasses",
+        "crown",
+        "ribbon",
+        "watch"
+      ]
+    },
+    {
+      "file": "vi/toys-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "toys",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 10.68,
+      "t": [
+        [
+          0.133,
+          0.675
+        ],
+        [
+          1.165,
+          2.165
+        ],
+        [
+          2.667,
+          3.778
+        ],
+        [
+          4.299,
+          5.188
+        ],
+        [
+          5.677,
+          6.927
+        ],
+        [
+          7.443,
+          8.027
+        ],
+        [
+          8.533,
+          9.117
+        ],
+        [
+          9.613,
+          10.322
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "dice",
+        "guitar",
+        "piano",
+        "trumpet",
+        "scooter",
+        "skateboard",
+        "wand",
+        "basketball"
+      ]
+    },
+    {
+      "file": "vi/house-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "house",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 9.0,
+      "t": [
+        [
+          0.133,
+          0.814
+        ],
+        [
+          1.323,
+          1.907
+        ],
+        [
+          2.427,
+          3.08
+        ],
+        [
+          3.579,
+          4.149
+        ],
+        [
+          4.645,
+          5.229
+        ],
+        [
+          5.739,
+          6.323
+        ],
+        [
+          6.829,
+          7.482
+        ],
+        [
+          7.995,
+          8.648
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "shower",
+        "ladder",
+        "broom",
+        "bucket",
+        "trashcan",
+        "picture",
+        "computer",
+        "basket"
+      ]
+    },
+    {
+      "file": "vi/nature-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "nature",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 9.072,
+      "t": [
+        [
+          0.119,
+          0.467
+        ],
+        [
+          1.001,
+          1.543
+        ],
+        [
+          2.029,
+          2.765
+        ],
+        [
+          3.226,
+          3.948
+        ],
+        [
+          4.467,
+          5.426
+        ],
+        [
+          5.917,
+          6.556
+        ],
+        [
+          7.059,
+          7.545
+        ],
+        [
+          8.043,
+          8.71
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "wind",
+        "lightning",
+        "fire",
+        "rock",
+        "cactus",
+        "volcano",
+        "earth",
+        "beach"
+      ]
+    },
+    {
+      "file": "vi/actions-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "actions",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 7.344,
+      "t": [
+        [
+          0.119,
+          0.439
+        ],
+        [
+          0.939,
+          1.231
+        ],
+        [
+          1.717,
+          1.981
+        ],
+        [
+          2.485,
+          2.805
+        ],
+        [
+          3.301,
+          3.565
+        ],
+        [
+          4.069,
+          4.764
+        ],
+        [
+          5.255,
+          5.853
+        ],
+        [
+          6.363,
+          6.974
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "drink",
+        "bath",
+        "write",
+        "laugh",
+        "hug",
+        "think",
+        "sneeze",
+        "shake"
+      ]
+    },
+    {
+      "file": "vi/bugs-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "bugs",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 9.264,
+      "t": [
+        [
+          0.161,
+          0.828
+        ],
+        [
+          1.347,
+          2.042
+        ],
+        [
+          2.533,
+          3.186
+        ],
+        [
+          3.699,
+          4.324
+        ],
+        [
+          4.827,
+          5.424
+        ],
+        [
+          5.931,
+          6.57
+        ],
+        [
+          7.083,
+          7.722
+        ],
+        [
+          8.221,
+          8.902
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "fly",
+        "mosquito",
+        "lizard",
+        "scorpion",
+        "hedgehog",
+        "cockroach",
+        "bat",
+        "germ"
+      ]
+    },
+    {
+      "file": "vi/things-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "things",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 9.048,
+      "t": [
+        [
+          0.133,
+          0.814
+        ],
+        [
+          1.323,
+          1.907
+        ],
+        [
+          2.427,
+          3.024
+        ],
+        [
+          3.531,
+          4.49
+        ],
+        [
+          4.995,
+          5.523
+        ],
+        [
+          6.027,
+          6.597
+        ],
+        [
+          7.107,
+          7.579
+        ],
+        [
+          8.091,
+          8.688
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "chopsticks",
+        "fork",
+        "scissors",
+        "paintbrush",
+        "ruler",
+        "hammer",
+        "box",
+        "bell"
+      ]
+    },
+    {
+      "file": "vi/vehicles-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "vehicles",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 9.528,
+      "t": [
+        [
+          0.133,
+          1.036
+        ],
+        [
+          1.525,
+          2.498
+        ],
+        [
+          2.989,
+          3.628
+        ],
+        [
+          4.131,
+          4.742
+        ],
+        [
+          5.245,
+          5.856
+        ],
+        [
+          6.363,
+          6.947
+        ],
+        [
+          7.467,
+          8.078
+        ],
+        [
+          8.581,
+          9.165
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "policecar",
+        "taxi",
+        "tractor",
+        "ship",
+        "racecar",
+        "speedboat",
+        "cablecar",
+        "ufo"
+      ]
+    },
+    {
+      "file": "vi/feelings-2.mp3",
+      "lang": "vi",
+      "kind": "word",
+      "topic": "feelings",
+      "model": "edge-tts",
+      "voice": "vi-VN-HoaiMyNeural",
+      "temp": true,
+      "dur": 8.352,
+      "t": [
+        [
+          0.133,
+          0.494
+        ],
+        [
+          0.983,
+          1.511
+        ],
+        [
+          2.005,
+          2.644
+        ],
+        [
+          3.133,
+          3.772
+        ],
+        [
+          4.261,
+          4.595
+        ],
+        [
+          5.101,
+          5.726
+        ],
+        [
+          6.229,
+          6.84
+        ],
+        [
+          7.333,
+          7.986
+        ]
+      ],
+      "cut": "boundary",
+      "ids": [
+        "hungry",
+        "excited",
+        "worried",
+        "confused",
+        "bored",
+        "hurt",
+        "cool",
+        "calm"
       ]
     }
   ]

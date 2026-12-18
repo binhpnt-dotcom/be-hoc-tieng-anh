@@ -15,14 +15,15 @@ const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 const line = (s) => (/[.!?]$/.test(s) ? s : s + '.');
 const q = (t, w) => w.q || (t.ask || 'Where is the {w}?').replace('{w}', w.en);
 
-// Câu nào đã có giọng (theo manifest)
+// Câu nào đã có giọng (theo manifest). Lô giọng tạm (temp, xem giong-tam.py) vẫn tính là chưa thu,
+// và lô thu mới dùng lại đúng tên file của lô tạm để ghi đè lên.
 const recorded = { en: new Set(), vi: new Set() };
 for (const b of M.batches) {
-  if (b.use === false) continue;
+  if (b.use === false || b.temp) continue;
   const ids = b.ids || (b.kind === 'topic' ? W.topics.map((t) => 't-' + t.id) : []);
   for (const id of ids) recorded[b.lang].add(id);
 }
-const files = new Set(M.batches.map((b) => b.file));
+const files = new Set(M.batches.filter((b) => !b.temp).map((b) => b.file));
 const nextFile = (dir, name) => {
   for (let i = 2; ; i++) {
     const f = `${dir}/${name}-${i}.mp3`;
